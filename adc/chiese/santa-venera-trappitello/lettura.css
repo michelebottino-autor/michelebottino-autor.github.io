@@ -1,0 +1,11 @@
+/* Storie ADC: lettura mobile, senza sovrapposizione di cornici. */
+body.adc-story-sv:has(#adc-unified-header):not(.adc-archive-home):not(:has(.adc-lux-elena-hero)) main#contenuto > article{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;max-width:760px;margin:0 auto!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto .crumb{color:#e9e5d7!important;font-size:.86rem!important;line-height:1.55!important;margin:12px 0 24px!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto .crumb a{color:#f5dc9b!important;text-decoration:underline!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto article .eyebrow{font-size:.77rem!important;line-height:1.5!important;letter-spacing:.065em!important;color:#e5cc98!important;margin:0 0 10px!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto article h1{max-width:100%!important;font-size:clamp(2rem,6.7vw,3.8rem)!important;line-height:1.13!important;margin:.18em 0 .45em!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto article .lead{font-size:1.08rem!important;line-height:1.67!important}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto .sv-share-jump{display:inline-flex!important;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid #d6bd82;border-radius:10px;background:#194b46;color:#ffedc1!important;font-size:.92rem!important;text-decoration:none!important;margin:0 0 14px;font-weight:650}
+body.adc-story-sv:has(#adc-unified-header) main#contenuto .sv-share-jump:focus-visible{outline:3px solid #f5dc9b;outline-offset:3px}
+#sv-condividi{scroll-margin-top:100px}
+@media(max-width:700px){body.adc-story-sv:has(#adc-unified-header) main#contenuto{padding-inline:16px!important;max-width:calc(100% - 20px)!important;margin-inline:auto!important}body.adc-story-sv:has(#adc-unified-header) main#contenuto article h1{font-size:clamp(1.95rem,7vw,2.55rem)!important}body.adc-story-sv:has(#adc-unified-header) main#contenuto article figure{margin:22px 0!important}body.adc-story-sv:has(#adc-unified-header) main#contenuto article .related{padding-top:10px!important}}
