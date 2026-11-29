@@ -39,6 +39,11 @@ function ready(){
   var hashtags=tags.join(" ");
   var description=document.querySelector('meta[name="adc-share-text"]');
   var shareText=title+" — "+credit+(description&&description.content?"\n\n"+description.content.trim():"");
+  var creditMeta=document.querySelector('meta[name="adc-share-credit"]');
+  var imageCredit=creditMeta&&creditMeta.content?creditMeta.content.trim():"";
+  var licenseMeta=document.querySelector('meta[name="adc-share-license-url"]');
+  var sourceMeta=document.querySelector('meta[name="adc-share-image-source"]');
+  if(imageCredit)shareText+="\n\n"+imageCredit+(sourceMeta&&sourceMeta.content?"\n"+sourceMeta.content:"")+(licenseMeta&&licenseMeta.content?"\n"+licenseMeta.content:"");
   var imageMeta=document.querySelector('meta[name="adc-share-image"]');
   var shareImage=null;
   if(imageMeta&&imageMeta.content){
@@ -54,7 +59,7 @@ function ready(){
     var img=document.createElement("img");img.src=shareImage.href;img.loading="lazy";
     var alt=document.querySelector('meta[property="og:image:alt"]');
     img.alt=alt&&alt.content?alt.content:title;photo.appendChild(img);
-    var cap=document.createElement("figcaption");cap.textContent="Immagine per la condivisione";photo.appendChild(cap);box.appendChild(photo);
+    var cap=document.createElement("figcaption");cap.textContent=imageCredit||"Immagine per la condivisione";photo.appendChild(cap);box.appendChild(photo);
   }
   var tagNote=document.createElement("p");tagNote.textContent=hashtags;tagNote.className="adc-share-hashtags";box.appendChild(tagNote);
   var links=document.createElement("div");links.className="adc-share-actions";
@@ -86,7 +91,7 @@ function ready(){
     var download=document.createElement("a");download.textContent="Scarica immagine";download.href=shareImage.href;
     download.download=shareImage.pathname.split("/").pop();decorate(download,"copy");links.appendChild(download);
     var instructions=document.createElement("p");instructions.className="adc-share-author";
-    instructions.textContent="Per Instagram o per un post con foto allegata, scarica l’immagine e copia il testo con gli hashtag. Su Facebook e LinkedIn l’anteprima del link dipende dalla piattaforma.";
+    instructions.textContent=imageCredit?"Condividi il collegamento alla storia. Per riutilizzare la fotografia, rispetta la licenza indicata e conserva la didascalia; la licenza non autorizza usi commerciali o modifiche.":"Per Instagram o per un post con foto allegata, scarica l’immagine e copia il testo con gli hashtag. Su Facebook e LinkedIn l’anteprima del link dipende dalla piattaforma.";
     box.appendChild(instructions);
   }
   var attribution=document.createElement("button");attribution.type="button";attribution.textContent="Copia testo e hashtag";attribution.addEventListener("click",function(){var message=shareText+"\n"+url+"\n\n"+hashtags;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(function(){setLabel(attribution,"Testo copiato");setTimeout(function(){setLabel(attribution,"Copia testo e hashtag")},2400)},function(){window.prompt("Copia il testo:",message)})}else window.prompt("Copia il testo:",message)});attribution.className="adc-share-copy";decorate(attribution,"quote");links.appendChild(attribution);
