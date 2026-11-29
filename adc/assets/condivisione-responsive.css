@@ -138,3 +138,5 @@
     .adc-share .adc-share-actions {grid-template-columns:1fr!important}
   }
 }
+
+.adc-share-preview{margin:0 0 16px;max-width:480px}.adc-share-preview img{display:block;width:100%;height:auto;border-radius:12px;object-fit:contain}.adc-share-preview figcaption{font-size:.84rem;margin-top:5px;color:inherit}
