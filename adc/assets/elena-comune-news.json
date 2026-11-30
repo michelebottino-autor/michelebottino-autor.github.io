@@ -1,9 +1,19 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-11-30T00:06:29+00:00",
+  "checked_at": "2026-11-30T19:01:59+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
+    {
+      "date": "2026-11-30",
+      "title": "Raccolta porta a porta degli indumenti usati",
+      "url": "https://comune.calatabiano.ct.it/it/news/raccolta-porta-a-porta-degli-indumenti-usati"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Salute e prevenzione – Screening oncologici gratuiti a Calatabiano",
+      "url": "https://comune.calatabiano.ct.it/it/news/salute-e-prevenzione-screening-oncologici-gratuiti-a-calatabiano"
+    },
     {
       "date": "2026-11-20",
       "title": "Convocazione seduta del Consiglio Comunale in sessione ordinaria del giorno 25/11/2026 ore 17:30",
@@ -53,16 +63,6 @@
       "date": "2026-09-25",
       "title": "Servizio di pulizia e disotturazione delle caditoie, dei griglioni stradali e delle bocche di lupo",
       "url": "https://comune.calatabiano.ct.it/it/news/servizio-pulizia-e-disostruzione-caditoie-stradali"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "Modalità di conferimento carta e cartone",
-      "url": "https://comune.calatabiano.ct.it/it/news/modalita-di-conferimento-carta-e-cartone"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "Servizio di raccolta porta a porta indumenti usati",
-      "url": "https://comune.calatabiano.ct.it/it/news/servizio-di-raccolta-porta-a-porta-indumenti-usati-2040425"
     }
   ]
 }

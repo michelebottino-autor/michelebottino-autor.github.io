@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T00:06:41+00:00",
+  "checked_at": "2026-11-30T19:02:13+00:00",
   "meaning": "Controllo tecnico URL; non attesta validita' giuridica, aggiornamento degli orari o correttezza dei recapiti.",
   "entries": [
     {
       "id": "contacts:municipio",
       "url": "https://comune.calatabiano.ct.it/it/vivere/758920",
-      "status": "raggiungibile"
+      "status": "errore_http"
     },
     {
       "id": "office_hours:0",
@@ -21,7 +21,7 @@
     {
       "id": "office_contact:0",
       "url": "https://comune.calatabiano.ct.it/it/unita_organizzative/servizi-demografici",
-      "status": "raggiungibile"
+      "status": "errore_http"
     },
     {
       "id": "office_contact:1",
@@ -31,7 +31,7 @@
     {
       "id": "office_contact:2",
       "url": "https://comune.calatabiano.ct.it/it/unita_organizzative/servizio-tributi",
-      "status": "raggiungibile"
+      "status": "errore_http"
     },
     {
       "id": "office_contact:3",
