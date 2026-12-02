@@ -33,7 +33,7 @@ class Archive(HTMLParser):
             self.field = "desc"
         elif tag == "span" and "category-pill" in cls:
             self.field = "category"
-        elif tag == "a" and "card-link" in cls:
+        elif tag == "a" and "card-link" in cls and "mb-publication-share" not in cls:
             self.card["href"] = a.get("href", "")
         if self.field and self.field not in self.card:
             self.card[self.field] = ""
