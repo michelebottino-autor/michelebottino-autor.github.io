@@ -22,7 +22,7 @@ class Archive(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         cls = a.get("class", "").split()
-        if tag == "article" and "card" in cls:
+        if tag == "article" and "card" in cls and a.get("data-publication-status") != "in-review":
             self.card = {}
             self.field = None
         if self.card is None:

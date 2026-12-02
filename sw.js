@@ -1,9 +1,11 @@
 /* App installabile Michele Bottino: rete prioritaria, archivio pubblico offline. ADC ha un'app separata. */
-const CACHE='mb-static-v15';
+const CACHE='mb-static-v16-review';
 const CORE=['/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
 const MAX_PAGES=35;
 const MAX_ASSETS=100;
-const publicPage=url=>!url.pathname.startsWith('/adc/')&&!/(?:^|\/)(?:contatti|privacy|cookie|rettifiche-e-diritti)(?:\/|$)/i.test(url.pathname);
+const suspendedPaths=new Set(["/articoli/mostro-di-firenze/","/articoli/avetrana/","/articoli/cogne/","/articoli/erba/","/articoli/yara/","/articoli/montagnareale/","/articoli/contessa-carini/","/articoli/jack-lo-squartatore/","/articoli/riposto-noemi-impellizzeri/","/en/articoli/mostro-di-firenze/","/en/articoli/avetrana/","/en/articoli/cogne/","/en/articoli/erba/","/en/articoli/yara/","/en/articoli/montagnareale/","/en/articoli/contessa-carini/","/en/articoli/jack-lo-squartatore/","/en/articoli/riposto-noemi-impellizzeri/","/de/articoli/mostro-di-firenze/","/de/articoli/avetrana/","/de/articoli/cogne/","/de/articoli/erba/","/de/articoli/yara/","/de/articoli/montagnareale/","/de/articoli/contessa-carini/","/de/articoli/jack-lo-squartatore/","/de/articoli/riposto-noemi-impellizzeri/","/es/articoli/mostro-di-firenze/","/es/articoli/avetrana/","/es/articoli/cogne/","/es/articoli/erba/","/es/articoli/yara/","/es/articoli/montagnareale/","/es/articoli/contessa-carini/","/es/articoli/jack-lo-squartatore/","/es/articoli/riposto-noemi-impellizzeri/"]);
+const isSuspended=url=>suspendedPaths.has(url.pathname.replace(/index\.html$/,'').replace(/\/?$/,'/'));
+const publicPage=url=>!isSuspended(url)&&!url.pathname.startsWith('/adc/')&&!/(?:^|\/)(?:contatti|privacy|cookie|rettifiche-e-diritti)(?:\/|$)/i.test(url.pathname);
 const staticAsset=url=>/\.(?:css|js|json|webmanifest|png|jpe?g|webp|avif|svg|woff2?)$/i.test(url.pathname);
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(async cache=>{
@@ -27,6 +29,10 @@ self.addEventListener('fetch',event=>{
   const url=new URL(req.url);
   if(url.origin!==self.location.origin)return;
   if(url.pathname.startsWith('/adc/'))return;
+  if(req.mode==='navigate'&&isSuspended(url)){
+    event.respondWith(fetch(req,{cache:'reload'}).catch(()=>caches.match('/offline.html').then(r=>r||Response.error())));
+    return;
+  }
   if(req.mode==='navigate'){
     event.respondWith((async()=>{
       try{

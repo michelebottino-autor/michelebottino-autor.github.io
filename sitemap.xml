@@ -63,27 +63,7 @@
 
   <!-- ARTICOLI -->
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/avetrana/</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://michelebottino-autor.github.io/articoli/mostro-di-firenze/</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://michelebottino-autor.github.io/articoli/garlasco/</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://michelebottino-autor.github.io/articoli/cogne/</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://michelebottino-autor.github.io/articoli/yara/</loc>
     <priority>0.8</priority>
   </url>
 
@@ -93,17 +73,9 @@
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/erba/</loc>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://michelebottino-autor.github.io/articoli/orlandi/</loc>
     <priority>0.8</priority>
   </url>
-
-  <url><loc>https://michelebottino-autor.github.io/articoli/jack-lo-squartatore/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/contessa-carini/</loc><priority>0.7</priority></url>
 
   <url><loc>https://michelebottino-autor.github.io/metodo/</loc></url>
   <url><loc>https://michelebottino-autor.github.io/indagini/</loc></url>
@@ -169,7 +141,6 @@
   <url><loc>https://michelebottino-autor.github.io/adc/infrastrutture-novecento/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://michelebottino-autor.github.io/articoli/angela-celentano/</loc></url>
   <url><loc>https://michelebottino-autor.github.io/articoli/cristina-golinucci/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/montagnareale/</loc></url>
   <url><loc>https://michelebottino-autor.github.io/adc/incorpora/</loc></url>
   <url><loc>https://michelebottino-autor.github.io/corso/en/</loc></url>
   <url>
@@ -555,33 +526,6 @@
     <loc>https://michelebottino-autor.github.io/es/articoli/angela-celentano/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/avetrana/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/avetrana/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/avetrana/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/cogne/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/cogne/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/cogne/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/contessa-carini/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/contessa-carini/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/contessa-carini/</loc>
-  </url>
-  <url>
     <loc>https://michelebottino-autor.github.io/en/articoli/cristina-golinucci/</loc>
   </url>
   <url>
@@ -609,15 +553,6 @@
     <loc>https://michelebottino-autor.github.io/es/articoli/denise/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/erba/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/erba/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/erba/</loc>
-  </url>
-  <url>
     <loc>https://michelebottino-autor.github.io/en/articoli/garlasco/</loc>
   </url>
   <url>
@@ -627,33 +562,6 @@
     <loc>https://michelebottino-autor.github.io/es/articoli/garlasco/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/jack-lo-squartatore/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/jack-lo-squartatore/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/jack-lo-squartatore/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/montagnareale/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/montagnareale/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/montagnareale/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/mostro-di-firenze/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/mostro-di-firenze/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/mostro-di-firenze/</loc>
-  </url>
-  <url>
     <loc>https://michelebottino-autor.github.io/en/articoli/orlandi/</loc>
   </url>
   <url>
@@ -661,15 +569,6 @@
   </url>
   <url>
     <loc>https://michelebottino-autor.github.io/es/articoli/orlandi/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/yara/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/yara/</loc>
-  </url>
-  <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/yara/</loc>
   </url>
   <url>
     <loc>https://michelebottino-autor.github.io/de/</loc>
@@ -875,8 +774,4 @@
   <url>
     <loc>https://michelebottino-autor.github.io/es/voci-senza-registratore/</loc>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
-</urlset>
+  </urlset>
