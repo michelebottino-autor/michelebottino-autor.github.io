@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-11-30T19:01:59+00:00",
+  "checked_at": "2026-12-02T02:10:54+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
     {
@@ -18,11 +18,6 @@
       "date": "2026-11-20",
       "title": "Convocazione seduta del Consiglio Comunale in sessione ordinaria del giorno 25/11/2026 ore 17:30",
       "url": "https://comune.calatabiano.ct.it/it/news/convocazione-seduta-del-consiglio-comunale-in-sessione-ordinaria-del-giorno-25-11-2026-ore-17-30"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Contributi Per il SOSTEGNO ALL’ACCESSO DELLE ABITAZIONI IN LOCAZIONE PER L’ANNO 2025",
-      "url": "https://comune.calatabiano.ct.it/it/news/contributi-per-il-sostegno-allaccesso-delle-abitazioni-in-locazione-per-lanno-2025"
     },
     {
       "date": "2026-11-04",
@@ -63,6 +58,11 @@
       "date": "2026-09-25",
       "title": "Servizio di pulizia e disotturazione delle caditoie, dei griglioni stradali e delle bocche di lupo",
       "url": "https://comune.calatabiano.ct.it/it/news/servizio-pulizia-e-disostruzione-caditoie-stradali"
+    },
+    {
+      "date": "2026-09-10",
+      "title": "Modalità di conferimento carta e cartone",
+      "url": "https://comune.calatabiano.ct.it/it/news/modalita-di-conferimento-carta-e-cartone"
     }
   ]
 }
