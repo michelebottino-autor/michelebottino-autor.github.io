@@ -41,4 +41,31 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- articoli/feed.xml
           git commit -m "Aggiorna feed RSS editoriale"
-          git push origin HEAD:main
+          # A concurrent ADC update can advance main between checkout and push.
+          # Rebuild from the latest main rather than force-pushing stale content.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "RSS push failed after three attempts" >&2
+              exit 1
+            fi
+            previous_base=$(git rev-parse HEAD^)
+            git fetch --depth=1 origin main
+            latest=$(git rev-parse FETCH_HEAD)
+            if [ "$latest" = "$previous_base" ]; then
+              echo "Push failed without a concurrent update" >&2
+              exit 1
+            fi
+            # This is the disposable CI checkout; no user working tree is touched.
+            git reset --hard "$latest"
+            python3 .github/scripts/generate_article_feed.py
+            python3 .github/scripts/generate_article_feed.py --check
+            if git diff --quiet -- articoli/feed.xml; then
+              echo "RSS already updated"
+              exit 0
+            fi
+            git add -- articoli/feed.xml
+            git commit -m "Aggiorna feed RSS editoriale"
+          done
