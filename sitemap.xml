@@ -774,4 +774,21 @@
   <url>
     <loc>https://michelebottino-autor.github.io/es/voci-senza-registratore/</loc>
   </url>
-  </urlset>
+  <url>
+    <loc>https://michelebottino-autor.github.io/articoli/avetrana/</loc>
+    <priority>0.8</priority>
+  </url>
+<url>
+    <loc>https://michelebottino-autor.github.io/en/articoli/avetrana/</loc>
+  </url>
+<url>
+    <loc>https://michelebottino-autor.github.io/de/articoli/avetrana/</loc>
+  </url>
+<url>
+    <loc>https://michelebottino-autor.github.io/es/articoli/avetrana/</loc>
+  </url>
+<url><loc>https://michelebottino-autor.github.io/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/en/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/de/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/es/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-02</lastmod></url>
+</urlset>
