@@ -513,7 +513,7 @@
   <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-dell-imperio/galleria/</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority></url>
 <url><loc>https://michelebottino-autor.github.io/adc/chiese/donazioni/</loc><lastmod>2026-11-22</lastmod></url>
 <url><loc>https://michelebottino-autor.github.io/adc/fumetti/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/de-gennaro-contorno/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://michelebottino-autor.github.io/articoli/de-gennaro-contorno/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://michelebottino-autor.github.io/segui/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://michelebottino-autor.github.io/lettori/</loc><lastmod>2026-11-27</lastmod></url>
   <url>
@@ -536,13 +536,13 @@
   </url>
   <url>
     <loc>https://michelebottino-autor.github.io/en/articoli/de-gennaro-contorno/</loc>
-  </url>
+  <lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://michelebottino-autor.github.io/de/articoli/de-gennaro-contorno/</loc>
-  </url>
+  <lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://michelebottino-autor.github.io/es/articoli/de-gennaro-contorno/</loc>
-  </url>
+  <lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://michelebottino-autor.github.io/en/articoli/denise/</loc>
   </url>
@@ -811,4 +811,8 @@
 <url><loc>https://michelebottino-autor.github.io/de/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://michelebottino-autor.github.io/es/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://michelebottino-autor.github.io/es/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/en/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/de/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino-autor.github.io/es/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
