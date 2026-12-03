@@ -49,12 +49,18 @@
       <description>2007–2026. Le sentenze, le nuove indagini e le istanze di revisione.</description>
       <category>Caso reale</category>
     </item>
-    <lastBuildDate>Wed, 02 Dec 2026 18:36:16 GMT</lastBuildDate>
-      <item>
+    <item>
       <title>Il delitto di Avetrana — La morte di Sarah Scazzi</title>
       <link>https://michelebottino-autor.github.io/articoli/avetrana/</link>
       <guid isPermaLink="true">https://michelebottino-autor.github.io/articoli/avetrana/</guid>
       <description>La ricostruzione delle indagini, delle prove e delle decisioni giudiziarie sul caso Sarah Scazzi.</description>
+      <category>Caso reale</category>
+    </item>
+    <item>
+      <title>Il delitto di Cogne</title>
+      <link>https://michelebottino-autor.github.io/articoli/cogne/</link>
+      <guid isPermaLink="true">https://michelebottino-autor.github.io/articoli/cogne/</guid>
+      <description>Cosa sappiamo davvero e cosa non sapremo mai.</description>
       <category>Caso reale</category>
     </item>
     <item>
@@ -64,5 +70,6 @@
       <description>Le indagini sulla morte di Noemi Impellizzeri e gli accertamenti ancora in corso.</description>
       <category>Caso reale</category>
     </item>
+    <lastBuildDate>Thu, 03 Dec 2026 10:54:24 GMT</lastBuildDate>
   </channel>
 </rss>
