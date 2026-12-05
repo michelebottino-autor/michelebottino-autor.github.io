@@ -9,7 +9,7 @@ for(const file of ['scrittura-investigativa/index.html',...Array.from({length:10
 }
 const xmlPath=path.join(root,'sitemap.xml');
 let xml=fs.readFileSync(xmlPath,'utf8');
-const loc='https://michelebottino-autor.github.io/scrittura-investigativa/caso-pilota/';
+const loc='https://michelebottino.it/scrittura-investigativa/caso-pilota/';
 if(!xml.includes(loc)){
  if(!xml.includes('</urlset>'))throw Error('Invalid sitemap');
  xml=xml.replace('</urlset>','  <url>\n    <loc>'+loc+'</loc>\n    <lastmod>2026-10-18</lastmod>\n    <priority>0.7</priority>\n  </url>\n</urlset>');

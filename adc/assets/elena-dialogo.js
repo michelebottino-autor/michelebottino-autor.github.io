@@ -159,7 +159,7 @@
         text:asksIdentity
           ? 'DarkAronte cura lo sviluppo tecnologico e software di Elena, nata da un’idea di Michele Bottino per l’Archivio Documentale Calatabiano.'
           : 'Elena nasce da un’idea di Michele Bottino, che cura l’Archivio Documentale Calatabiano. Lo sviluppo tecnologico e software è affidato a DarkAronte. Elena è uno strumento indipendente dell’Archivio, non un servizio del Comune.',
-        links:[{title:'Archivio Documentale Calatabiano',url:'/adc/'},{title:'Sito di Michele Bottino',url:'https://michelebottino-autor.github.io/'},{title:'DarkAronte',url:'https://dark-aronte.github.io/'}]};
+        links:[{title:'Archivio Documentale Calatabiano',url:'/adc/'},{title:'Sito di Michele Bottino',url:'https://michelebottino.it/'},{title:'DarkAronte',url:'https://dark-aronte.github.io/'}]};
     }
     const asksAbilities=/(?:cosa|che cosa|quali cose|come).*(?:puoi fare|sai fare|mi puoi aiutare|aiutarmi|funzioni|funziona elena)|(?:chi sei|presentati|a cosa servi|cosa sei|sei una intelligenza artificiale)/.test(n);
     if(asksAbilities){
@@ -294,7 +294,7 @@
           if (!Array.isArray(data.pages)) throw Error('Indice delle pagine non valido');
           return data.pages.flatMap(page => {
             const url = typeof page?.url === 'string'
-              ? page.url.replace(/^https:\/\/michelebottino-autor\.github\.io(?=\/)/, '') : '';
+              ? page.url.replace(/^https:\/\/michelebottino\.it(?=\/)/, '') : '';
             if (!safeUrl(url) || !url.startsWith('/adc/') || url === '/adc/' || url.startsWith('/adc/elena/')
               || typeof page.title !== 'string' || typeof page.text !== 'string') return [];
             const titleWords = new Set(normalize(page.title).match(/[a-z0-9]+/g));

@@ -61,7 +61,7 @@ const doc={
 };
 const ctx={
   document:doc,URL,URLSearchParams,
-  location:{origin:'https://michelebottino-autor.github.io',href:'https://michelebottino-autor.github.io/adc/cerca/',search:''},
+  location:{origin:'https://michelebottino.it',href:'https://michelebottino.it/adc/cerca/',search:''},
   history:{replaceState(){}},
   fetch:async url=>{
     const s=String(url);

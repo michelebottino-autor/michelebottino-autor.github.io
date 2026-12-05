@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises';
 
 const config=JSON.parse(await readFile(new URL('../../adc/memorie/config.json',import.meta.url),'utf8'));
 const endpoint=new URL(config.endpoint);
-const expectedOrigin='https://michelebottino-autor.github.io';
+const expectedOrigin='https://michelebottino.it';
 assert.equal(endpoint.protocol,'https:','HTTPS obbligatorio');
 assert.equal(config.enabled,false,'Non abilitare la raccolta pubblica prima del collaudo completo');
 assert.equal(endpoint.pathname,'/','Endpoint Worker atteso senza percorso');

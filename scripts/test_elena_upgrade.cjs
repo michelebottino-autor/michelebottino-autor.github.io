@@ -22,7 +22,7 @@ t('guides are not fake historical proofs',()=>assert.notEqual(ask('Come posso ai
 t('approved history still works',()=>assert.equal(ask('Chi possedeva il castello di Calatabiano nel 1213?').kind,'documentary'));
 t('municipal administration still works',()=>assert.match(ask('Chi è il sindaco di Calatabiano?').text,/Antonio Filippo Petralia/));
 t('no fabricated unrelated question',()=>assert.notEqual(ask('Puntata televisiva su Marte').kind,'documentary'));
-t('external domains strictly safelisted',()=>{assert.equal(engine.safeUrl('https://dark-aronte.github.io/'),true);assert.equal(engine.safeUrl('https://michelebottino-autor.github.io/'),true);assert.equal(engine.safeUrl('https://evil.example/'),false);assert.equal(engine.safeUrl('https://dark-aronte.github.io.evil.example/'),false)});
+t('external domains strictly safelisted',()=>{assert.equal(engine.safeUrl('https://dark-aronte.github.io/'),true);assert.equal(engine.safeUrl('https://michelebottino.it/'),true);assert.equal(engine.safeUrl('https://evil.example/'),false);assert.equal(engine.safeUrl('https://dark-aronte.github.io.evil.example/'),false)});
 t('source routes safe',()=>{for(const a of ['Cosa sai fare?','Chi è Dark Aronte?','Chi ha realizzato Elena?']){const r=ask(a);assert.ok(r.links.length);assert.ok(r.links.every(l=>engine.safeUrl(l.url))) }});
 t('bounded continuation',()=>assert.match(engine.contextualQuery('E le fonti?','Castello di Calatabiano nel 1213'),/castello/));
 t('independent new question',()=>assert.equal(engine.contextualQuery('Chi è il sindaco?','Castello di Calatabiano'), 'Chi è il sindaco?'));

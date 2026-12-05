@@ -16,7 +16,7 @@ const html=[
 '<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
 '<title>'+esc(d.title)+' · Caso pilota | Michele Bottino</title>',
 '<meta name="description" content="Esempio di scrittura investigativa su un documento giornalistico storico: fonti, dieci passaggi, articolo e tracciabilità.">',
-'<link rel="canonical" href="https://michelebottino-autor.github.io/scrittura-investigativa/caso-pilota/">',
+'<link rel="canonical" href="https://michelebottino.it/scrittura-investigativa/caso-pilota/">',
 '<link rel="stylesheet" href="./style.css"></head><body><a class="pilot-skip" href="#contenuto">Salta al contenuto</a>',
 '<header>'+nav+'</header><main id="contenuto">',
 '<section class="pilot-hero"><p class="pilot-kicker">Officina dell’autore · fonte storica autentica</p><h1>'+esc(d.title)+'</h1><p class="pilot-lead">'+esc(d.subtitle)+'</p>',

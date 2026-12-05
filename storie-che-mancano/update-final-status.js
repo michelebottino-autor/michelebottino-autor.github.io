@@ -18,8 +18,8 @@
 '- Tre proposte di riscrittura sono registrate come proposte, non come modifiche già effettuate.',
 '- Stato invariato: in_development nel catalogo e in_review per la lingua italiana. Nessuna iscrizione o attestazione attiva, nessuno studente reale collaudato.',
 '','Fonti LOC: https://www.loc.gov/item/97500102/ ; https://www.loc.gov/item/mss425490004/ ; https://www.loc.gov/item/mss425490031/ ; https://www.loc.gov/collections/mary-church-terrell-papers/about-this-collection/',
-'','Laboratorio: https://michelebottino-autor.github.io/storie-che-mancano/laboratorio-autentico/',
-'Valutazione: https://michelebottino-autor.github.io/storie-che-mancano/caso-modello/valutazione/',''];
+'','Laboratorio: https://michelebottino.it/storie-che-mancano/laboratorio-autentico/',
+'Valutazione: https://michelebottino.it/storie-che-mancano/caso-modello/valutazione/',''];
   fs.writeFileSync(status,text+lines.join('\n'),'utf8');
  }
  console.log('BIOGRAPHY_EDITORIAL_STATUS_AND_REVISION_LOG_READY');

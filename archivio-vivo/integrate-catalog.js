@@ -28,7 +28,7 @@
  const routes=['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-A01/','laboratorio-storico/'];
  let count=0;
  for(const route of routes){
-  const loc='https://michelebottino-autor.github.io/archivio-vivo/'+route;
+  const loc='https://michelebottino.it/archivio-vivo/'+route;
   if(!xml.includes('<loc>'+loc+'</loc>')){
    if(!xml.includes('</urlset>'))throw Error('Invalid sitemap');
    xml=xml.replace('</urlset>','  <url>\n    <loc>'+loc+'</loc>\n    <lastmod>2026-10-18</lastmod>\n    <priority>'+(route?'0.5':'0.7')+'</priority>\n  </url>\n</urlset>');count++;

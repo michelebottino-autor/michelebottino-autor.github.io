@@ -13,7 +13,7 @@ assert.equal(dossier.sources.length,5);assert.equal(dossier.assertions.length,7)
 assert.ok(dossier.word_count>=550&&dossier.word_count<=850);
 assert.ok(dossier.sources.every(s=>/simulat|immaginari|immaginar/i.test(s.type+' '+s.description)));
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-for(const uri of ['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-modello/'])assert.ok(sitemap.includes('https://michelebottino-autor.github.io/storie-che-mancano/'+uri));
+for(const uri of ['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-modello/'])assert.ok(sitemap.includes('https://michelebottino.it/storie-che-mancano/'+uri));
 const server=http.createServer((req,res)=>{
  try{
   const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);

@@ -19,7 +19,7 @@ assert.equal(lab.materials.length,3);assert.equal(lab.panel_proposal.length,4);
 assert.ok(lab.materials.every(x=>x.url.startsWith('https://www.loc.gov/')));
 assert.equal(c.status,'in_development');assert.equal(c.level,'Intermedio');assert.equal(c.enrollment.enabled,false);assert.equal(c.pricing.payment_enabled,false);
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
-for(const loc of ['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-A01/','laboratorio-storico/'])assert.ok(xml.includes('https://michelebottino-autor.github.io/archivio-vivo/'+loc));
+for(const loc of ['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-A01/','laboratorio-storico/'])assert.ok(xml.includes('https://michelebottino.it/archivio-vivo/'+loc));
 const server=http.createServer((req,res)=>{
  try{
   let f=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));

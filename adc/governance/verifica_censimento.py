@@ -7,7 +7,7 @@ from xml.etree import ElementTree as ET
 root = pathlib.Path(__file__).resolve().parents[2]
 sitemap = ET.parse(root / "sitemap.xml").getroot()
 namespace = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-urls = [node.text.strip() for node in sitemap.findall(".//s:loc", namespace) if node.text and node.text.strip().startswith("https://michelebottino-autor.github.io/adc/")]
+urls = [node.text.strip() for node in sitemap.findall(".//s:loc", namespace) if node.text and node.text.strip().startswith("https://michelebottino.it/adc/")]
 catalog = json.loads((root / "adc/governance/censimento-sitemap.json").read_text(encoding="utf-8"))
 records = catalog["records"]
 actual = [item["identifier"] for item in records]
@@ -49,7 +49,7 @@ for page in sorted((root / "adc").rglob("*.html")):
     parser = HeadMetadata()
     parser.feed(page.read_text(encoding="utf-8", errors="replace"))
     suffix = relative[:-10] if relative.endswith("/index.html") else relative
-    file_url = "https://michelebottino-autor.github.io/" + suffix
+    file_url = "https://michelebottino.it/" + suffix
     robots_value = parser.robots.lower()
     canonical_url = parser.canonical or file_url
     if "noindex" in robots_value:

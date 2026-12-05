@@ -9,7 +9,7 @@ import argparse
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
-BASE = "https://michelebottino-autor.github.io/articoli/"
+BASE = "https://michelebottino.it/articoli/"
 ATOM = "http://www.w3.org/2005/Atom"
 ET.register_namespace("atom", ATOM)
 
@@ -73,6 +73,14 @@ def build():
                        ("language", "it-IT")]:
         ET.SubElement(channel, tag).text = value
     ET.SubElement(channel, "{"+ATOM+"}link", href=BASE+"feed.xml", rel="self", type="application/rss+xml")
+
+    # Keep identifiers already issued to RSS readers across domain changes.
+    previous_guids = {}
+    previous_feed = ROOT / "articoli/feed.xml"
+    if previous_feed.exists():
+        for previous in ET.parse(previous_feed).findall("./channel/item/guid"):
+            if previous.text:
+                previous_guids[urlsplit(previous.text).path] = previous.text
     seen = set()
     for c in parser.cards:
         if not all(c.get(k) for k in ("title", "desc", "href")):
@@ -88,7 +96,7 @@ def build():
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = c["title"]
         ET.SubElement(item, "link").text = url
-        ET.SubElement(item, "guid", isPermaLink="true").text = url
+        ET.SubElement(item, "guid", isPermaLink="true").text = previous_guids.get(u.path, url)
         ET.SubElement(item, "description").text = c["desc"]
         if c.get("category"):
             ET.SubElement(item, "category").text = c["category"]

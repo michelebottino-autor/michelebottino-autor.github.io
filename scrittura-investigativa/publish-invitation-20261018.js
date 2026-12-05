@@ -20,7 +20,7 @@ if(!formation.includes('id="livello-scrittura-formazione-20261018"')){
 }
 const s=path.join(root,'sitemap.xml');
 let xml=fs.readFileSync(s,'utf8');
-const url='https://michelebottino-autor.github.io/scrittura-investigativa/sperimentazione/';
+const url='https://michelebottino.it/scrittura-investigativa/sperimentazione/';
 if(!xml.includes(url)){
  if(!xml.includes('</urlset>'))throw Error('Sitemap invalid');
  xml=xml.replace('</urlset>','  <url>\n    <loc>'+url+'</loc>\n    <lastmod>2026-10-18</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>');

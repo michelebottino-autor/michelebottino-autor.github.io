@@ -97,7 +97,7 @@ def collect(html,clock=None):
     return valid[:12]
 
 def main():
-    req=Request(HOME,headers={"User-Agent":"ElenaADC-PublicNewsMetadata/1.0 (+https://michelebottino-autor.github.io/adc/elena/)"})
+    req=Request(HOME,headers={"User-Agent":"ElenaADC-PublicNewsMetadata/1.0 (+https://michelebottino.it/adc/elena/)"})
     with urlopen(req,timeout=20) as res:
         final=urlsplit(res.geturl())
         if final.scheme!="https" or final.hostname!="comune.calatabiano.ct.it":

@@ -7,25 +7,25 @@
       "title": "Archivio Documentale",
       "description": "Calatabiano: storia, tradizioni e fonti",
       "symbol": "▤",
-      "url": "https://michelebottino-autor.github.io/adc/"
+      "url": "https://michelebottino.it/adc/"
     },
     {
       "title": "Area per studiosi",
       "description": "Documenti e dossier scientifici",
       "symbol": "⌑",
-      "url": "https://michelebottino-autor.github.io/adc/fonti/"
+      "url": "https://michelebottino.it/adc/fonti/"
     },
     {
       "title": "Opere e pubblicazioni",
       "description": "Libri e scritti dell'autore",
       "symbol": "▣",
-      "url": "https://michelebottino-autor.github.io/opere/"
+      "url": "https://michelebottino.it/opere/"
     },
     {
       "title": "Cerca nell'ADC",
       "description": "Ricerca documentaria",
       "symbol": "⌕",
-      "url": "https://michelebottino-autor.github.io/adc/cerca/"
+      "url": "https://michelebottino.it/adc/cerca/"
     }
   ]
 }

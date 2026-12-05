@@ -5,7 +5,7 @@ const {default:app}=await import('data:text/javascript,'+encodeURIComponent(src)
 const original=globalThis.fetch;
 const approved={answers:[{question:'Prova attestazione',answer:'Testo di collaudo, non attestazione storica.',status:'APPROVED_FOR_PUBLICATION',reviewer:'Revisore di prova',reviewed_at:'2026-10-30',review_rationale:'Validazione del testo di prova',evidence_status:'EDITION_TEXT_CHECKED',evidence_limitations:'Verifica su edizione a stampa',sources:[{title:'Scheda di prova',page:'1',url:'/adc/fonti/',source_type:'printed_edition'}]}]};
 globalThis.fetch=async()=>new Response(JSON.stringify(approved));
-const ask=(q,origin='https://michelebottino-autor.github.io')=>app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:origin,'content-type':'application/json'},body:JSON.stringify({question:q})}),{});
+const ask=(q,origin='https://michelebottino.it')=>app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:origin,'content-type':'application/json'},body:JSON.stringify({question:q})}),{});
 let result=await ask('prova attestazione');assert.equal(result.status,200);let data=await result.json();assert.equal(data.kind,'documentary');assert.equal(data.sources[0].page,'1');
 data=await (await ask('Domanda senza verifica')).json();assert.equal(data.kind,'unverified');assert.equal(data.sources.length,0);
 result=await ask('Prova attestazione','https://sito-estraneo.invalid');assert.equal(result.status,403);
@@ -30,9 +30,9 @@ result=await app.fetch(new Request('https://elena.example/api/elena',{method:'GE
 assert.equal(result.status,405,'GET non ammesso');
 result=await ask('x'.repeat(161));
 assert.equal(result.status,400,'Domande oltre 160 caratteri respinte');
-result=await app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:'https://michelebottino-autor.github.io','content-type':'application/json'},body:'{invalid'}),{});
+result=await app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:'https://michelebottino.it','content-type':'application/json'},body:'{invalid'}),{});
 assert.equal(result.status,400,'JSON non valido');
-result=await app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:'https://michelebottino-autor.github.io','content-type':'application/json'},body:JSON.stringify({question:'Prova attestazione'})}),{ELENA_PRIVATE_TOKEN:'test-only-private-token'});
+result=await app.fetch(new Request('https://elena.example/api/elena',{method:'POST',headers:{Origin:'https://michelebottino.it','content-type':'application/json'},body:JSON.stringify({question:'Prova attestazione'})}),{ELENA_PRIVATE_TOKEN:'test-only-private-token'});
 assert.equal(result.status,401,'Token amministrativo richiesto se configurato');
 
 globalThis.fetch=original;

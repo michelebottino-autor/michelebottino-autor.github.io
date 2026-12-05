@@ -5,7 +5,7 @@
     "tested_urls": 123,
     "http_200": 123,
     "http_errors": 0,
-    "base": "https://michelebottino-autor.github.io",
+    "base": "https://michelebottino.it",
     "local_audit": "Documents/ADC_RECONCILIATION_RUN/audit_sito_live_20261022.json"
   },
   "elena_static": {

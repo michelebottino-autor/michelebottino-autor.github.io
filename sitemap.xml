@@ -3,880 +3,880 @@
 
   <!-- ROOT -->
   <url>
-    <loc>https://michelebottino-autor.github.io/</loc>
+    <loc>https://michelebottino.it/</loc>
     <lastmod>2026-11-27</lastmod>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/en/</loc>
+    <loc>https://michelebottino.it/en/</loc>
     <lastmod>2026-11-16</lastmod>
     <priority>0.9</priority>
   </url>
 
   <!-- PAGINE PRINCIPALI -->
   <url>
-    <loc>https://michelebottino-autor.github.io/biografia/</loc>
+    <loc>https://michelebottino.it/biografia/</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/opere/</loc>
+    <loc>https://michelebottino.it/opere/</loc>
     <lastmod>2026-11-13</lastmod>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/poetica/</loc>
+    <loc>https://michelebottino.it/poetica/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/ricerca/</loc>
+    <loc>https://michelebottino.it/ricerca/</loc>
     <lastmod>2026-11-17</lastmod>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/analisi-documentaria/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/analisi-documentaria/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/testi-musicali/</loc>
+    <loc>https://michelebottino.it/testi-musicali/</loc>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/media/</loc>
+    <loc>https://michelebottino.it/media/</loc>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/contatti/</loc>
+    <loc>https://michelebottino.it/contatti/</loc>
     <priority>0.7</priority>
   </url>
 
   <!-- SEZIONE ARTICOLI -->
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/</loc><lastmod>2026-11-27</lastmod>
+    <loc>https://michelebottino.it/articoli/</loc><lastmod>2026-11-27</lastmod>
     <priority>0.9</priority>
   </url>
 
   <!-- ARTICOLI -->
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/garlasco/</loc>
+    <loc>https://michelebottino.it/articoli/garlasco/</loc>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/denise/</loc>
+    <loc>https://michelebottino.it/articoli/denise/</loc>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/orlandi/</loc>
+    <loc>https://michelebottino.it/articoli/orlandi/</loc>
     <priority>0.8</priority>
   </url>
 
-  <url><loc>https://michelebottino-autor.github.io/metodo/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/indagini/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/strutture-irrisolto/</loc></url>
+  <url><loc>https://michelebottino.it/metodo/</loc></url>
+  <url><loc>https://michelebottino.it/indagini/</loc></url>
+  <url><loc>https://michelebottino.it/strutture-irrisolto/</loc></url>
 
   <!-- LEGALI -->
   <url>
-    <loc>https://michelebottino-autor.github.io/privacy/</loc>
+    <loc>https://michelebottino.it/privacy/</loc>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/cookie/</loc>
+    <loc>https://michelebottino.it/cookie/</loc>
     <priority>0.4</priority>
   </url>
 
   <url>
-    <loc>https://michelebottino-autor.github.io/disclaimer/</loc>
+    <loc>https://michelebottino.it/disclaimer/</loc>
     <priority>0.4</priority>
   </url>
 
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-1/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-2/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-3/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-4/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-5/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-6/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-7/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-8/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-9/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/unita-10/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/gioco/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/carta/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/formazione/</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/catalogo/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/corso/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-1/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-2/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-3/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-4/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-5/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-6/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-7/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-8/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-9/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/unita-10/</loc></url>
+  <url><loc>https://michelebottino.it/adc/</loc><lastmod>2026-11-24</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/gioco/</loc></url>
+  <url><loc>https://michelebottino.it/adc/carta/</loc></url>
+  <url><loc>https://michelebottino.it/formazione/</loc><lastmod>2026-11-13</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/catalogo/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/corso/</loc><priority>0.8</priority></url>
 
   <!-- DOSSIER E PAGINE DEL LABORATORIO ADC -->
-  <url><loc>https://michelebottino-autor.github.io/adc/calatabiano-1922-1943/</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/lapicidi-epigrafi/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/acque-mulini-confini/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/contribuisci/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/dossier-1213-1537/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/studi/rationes/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/dossier-zucchero/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/opere-pubbliche-1860-1866/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/ponte-alcantara-medievale/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/processo-334/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/programma/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/storia/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/terremoto-1818/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/crocifisso-1502/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/percorsi.html</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/fonti/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/cerca/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/atlante/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/economia-storica/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/atlante/mortillaro-113/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/atlante/collazione/</loc><priority>0.6</priority></url>
-<url><loc>https://michelebottino-autor.github.io/adc/scritture/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/infrastrutture-novecento/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/angela-celentano/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/cristina-golinucci/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/incorpora/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/corso/en/</loc></url>
+  <url><loc>https://michelebottino.it/adc/calatabiano-1922-1943/</loc><lastmod>2026-11-17</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/lapicidi-epigrafi/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/acque-mulini-confini/</loc></url>
+  <url><loc>https://michelebottino.it/adc/contribuisci/</loc></url>
+  <url><loc>https://michelebottino.it/adc/dossier-1213-1537/</loc></url>
+  <url><loc>https://michelebottino.it/adc/chiese/studi/rationes/</loc></url>
+  <url><loc>https://michelebottino.it/adc/dossier-zucchero/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/opere-pubbliche-1860-1866/</loc></url>
+  <url><loc>https://michelebottino.it/adc/ponte-alcantara-medievale/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/processo-334/</loc></url>
+  <url><loc>https://michelebottino.it/adc/programma/</loc></url>
+  <url><loc>https://michelebottino.it/adc/storia/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/terremoto-1818/</loc></url>
+  <url><loc>https://michelebottino.it/adc/crocifisso-1502/</loc></url>
+  <url><loc>https://michelebottino.it/adc/percorsi.html</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/fonti/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/cerca/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/atlante/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/economia-storica/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/atlante/mortillaro-113/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/atlante/collazione/</loc><priority>0.6</priority></url>
+<url><loc>https://michelebottino.it/adc/scritture/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/infrastrutture-novecento/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/angela-celentano/</loc></url>
+  <url><loc>https://michelebottino.it/articoli/cristina-golinucci/</loc></url>
+  <url><loc>https://michelebottino.it/adc/incorpora/</loc></url>
+  <url><loc>https://michelebottino.it/corso/en/</loc></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/inventario/</loc>
+    <loc>https://michelebottino.it/adc/inventario/</loc>
     <priority>0.8</priority>
   </url>
 
-  <url><loc>https://michelebottino-autor.github.io/adc/elena/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/mediateca/</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/installa/</loc><priority>0.5</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/notai-medievali/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/studi/cinquecento/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/archivio-gravina-cruillas/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/elena/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/mediateca/</loc><lastmod>2026-11-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/installa/</loc><priority>0.5</priority></url>
+  <url><loc>https://michelebottino.it/adc/notai-medievali/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/studi/cinquecento/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/archivio-gravina-cruillas/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/scrittura-investigativa/caso-pilota/</loc>
+    <loc>https://michelebottino.it/scrittura-investigativa/caso-pilota/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/scrittura-investigativa/sperimentazione/</loc>
+    <loc>https://michelebottino.it/scrittura-investigativa/sperimentazione/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/scrittura-investigativa/caso-pilota/revisione/</loc>
+    <loc>https://michelebottino.it/scrittura-investigativa/caso-pilota/revisione/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-1/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-1/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-2/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-2/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-3/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-3/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-4/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-4/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-5/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-5/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-6/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-6/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-7/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-7/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-8/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-8/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-9/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-9/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/unita-10/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/unita-10/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/caso-modello/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/caso-modello/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/laboratorio-autentico/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/laboratorio-autentico/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/storie-che-mancano/caso-modello/valutazione/</loc>
+    <loc>https://michelebottino.it/storie-che-mancano/caso-modello/valutazione/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-1/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-1/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-2/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-2/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-3/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-3/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-4/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-4/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-5/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-5/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-6/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-6/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-7/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-7/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-8/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-8/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-9/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-9/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/unita-10/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/unita-10/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/caso-A01/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/caso-A01/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/archivio-vivo/laboratorio-storico/</loc>
+    <loc>https://michelebottino.it/archivio-vivo/laboratorio-storico/</loc>
     <lastmod>2026-10-18</lastmod>
     <priority>0.5</priority>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/adc/patrimonio-edilizio/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/patrimonio-edilizio/palazzo-gravina/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/patrimonio-edilizio/san-marco/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/patrimonio-edilizio/fonti.html</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/patrimonio-edilizio/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/patrimonio-edilizio/palazzo-gravina/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/patrimonio-edilizio/san-marco/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/patrimonio-edilizio/fonti.html</loc><priority>0.7</priority></url>
 
   <!-- Integrazione sezioni pubbliche gia presenti nel repository -->
-  <url><loc>https://michelebottino-autor.github.io/dicono-i-media/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/pubblicazioni-ricerca/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/indagini/la-stanza-vuota/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/catalogo/standard-formativo.html</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/calatabiano-1922-1943/ricostruzione-1943.html</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/documenti/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/documenti/laboratorio-date/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/documenti/protocollo/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/glossario/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/scrittura-investigativa/laboratorio/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/pianotta/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/fonti-amministrative-paesaggistiche/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/fotografie-senza-nome/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/cronologie-impossibili/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/museo-in-una-stanza/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/lettere-oltre-la-grafia/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/albero-che-racconta/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/voci-senza-registratore/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/voci-da-salvare/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/atlante-delle-storie/</loc><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/rettifiche-e-diritti/</loc><priority>0.5</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/stige/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/deposito/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/intrighi/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/oniro/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/vita/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/europa/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/uomo-consapevole/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/opere/calatabiano-sacra/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/dicono-i-media/</loc></url>
+  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/</loc></url>
+  <url><loc>https://michelebottino.it/indagini/la-stanza-vuota/</loc></url>
+  <url><loc>https://michelebottino.it/catalogo/standard-formativo.html</loc></url>
+  <url><loc>https://michelebottino.it/adc/calatabiano-1922-1943/ricostruzione-1943.html</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/documenti/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/documenti/laboratorio-date/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/documenti/protocollo/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/glossario/</loc></url>
+  <url><loc>https://michelebottino.it/scrittura-investigativa/laboratorio/</loc></url>
+  <url><loc>https://michelebottino.it/adc/pianotta/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/fonti-amministrative-paesaggistiche/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/fotografie-senza-nome/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/cronologie-impossibili/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/museo-in-una-stanza/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/lettere-oltre-la-grafia/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/albero-che-racconta/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/voci-senza-registratore/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/voci-da-salvare/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/atlante-delle-storie/</loc><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/rettifiche-e-diritti/</loc><priority>0.5</priority></url>
+  <url><loc>https://michelebottino.it/opere/stige/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/deposito/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/intrighi/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/oniro/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/vita/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/europa/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/uomo-consapevole/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/calatabiano-sacra/</loc><priority>0.7</priority></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/materiali-patrimonio/</loc>
+    <loc>https://michelebottino.it/adc/materiali-patrimonio/</loc>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/adc/epigrafe-santissimo-crocifisso/</loc><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/calata-san-filippo/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/dragut-calatabiano/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/rivolta-1879/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/stampa-ricerca/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/storia-per-tutti/</loc><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/dizionario-biografico/</loc><lastmod>2026-11-13</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/epigrafe-santissimo-crocifisso/</loc><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/calata-san-filippo/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/dragut-calatabiano/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/rivolta-1879/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/stampa-ricerca/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/storia-per-tutti/</loc><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/dizionario-biografico/</loc><lastmod>2026-11-13</lastmod><priority>0.7</priority></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/osservatorio/</loc>
+    <loc>https://michelebottino.it/osservatorio/</loc>
     <lastmod>2026-11-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/osservatorio/dossier/email-minatorie-europa-2026/</loc>
+    <loc>https://michelebottino.it/osservatorio/dossier/email-minatorie-europa-2026/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/guide/digital-fairness-act-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/guide/acquisti-extra-ue-2026-2028/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/guide/clima-salute-mentale-europa-2026/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/curriculum/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/verifica-riproduzioni-184-334/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/notizie/g7-attivita-ibride-infrastrutture-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/guide/false-multe-phishing-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/osservatorio/analisi/nis2-chi-controlla-attuazione-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/about/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/books/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/research/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/contact/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/studies/calatabiano-1213/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/studies/image-provenance-184-334/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/en/studies/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/castello-sopralluogo/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/castello-murature-restauri/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/guide/digital-fairness-act-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/guide/acquisti-extra-ue-2026-2028/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/guide/clima-salute-mentale-europa-2026/</loc><lastmod>2026-11-12</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/curriculum/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/verifica-riproduzioni-184-334/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/notizie/g7-attivita-ibride-infrastrutture-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/guide/false-multe-phishing-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/osservatorio/analisi/nis2-chi-controlla-attuazione-2026/</loc><lastmod>2026-11-15</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/about/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/books/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/research/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/contact/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/studies/calatabiano-1213/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/studies/image-provenance-184-334/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/en/studies/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/castello-sopralluogo/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/castello-murature-restauri/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority></url>
 
   <!-- CHIESE DI CALATABIANO -->
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/gesu-e-maria/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-del-carmine/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-dell-imperio/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-di-lourdes/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-di-valverde/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/maria-santissima-annunziata/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/san-giuseppe-centro/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/san-giuseppe-pasteria/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/sant-antonio-da-padova-san-marco/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/santissimo-crocifisso/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/studi/medievali/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/palazzo-abbadotto/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/gesu-e-maria/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-del-carmine/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-dell-imperio/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-di-lourdes/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-di-valverde/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/maria-santissima-annunziata/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-centro/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-pasteria/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/sant-antonio-da-padova-san-marco/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/santissimo-crocifisso/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/studi/medievali/</loc><lastmod>2026-11-18</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/palazzo-abbadotto/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <!-- ADC: repertorio stampa storica -->
-  <url><loc>https://michelebottino-autor.github.io/adc/stampa/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/stampa/autori/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino-autor.github.io/adc/esplora/</loc><lastmod>2026-11-18</lastmod><priority>0.9</priority></url>
+  <url><loc>https://michelebottino.it/adc/stampa/</loc><lastmod>2026-11-18</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/stampa/autori/</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/esplora/</loc><lastmod>2026-11-18</lastmod><priority>0.9</priority></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-001/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-001/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-002/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-002/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-003/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-003/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-004/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-004/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-005/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-005/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-006/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-006/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-007/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-007/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-008/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-008/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-009/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-009/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/studi/ecc-014/</loc>
+    <loc>https://michelebottino.it/adc/chiese/studi/ecc-014/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/persone/</loc>
+    <loc>https://michelebottino.it/adc/persone/</loc>
     <lastmod>2026-11-18</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/locali-storici/</loc>
+    <loc>https://michelebottino.it/adc/locali-storici/</loc>
     <lastmod>2026-11-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/atti-parlamentari/</loc>
+    <loc>https://michelebottino.it/adc/atti-parlamentari/</loc>
     <lastmod>2026-11-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/chiese/schede/maria-santissima-annunziata/galleria/</loc>
+    <loc>https://michelebottino.it/adc/chiese/schede/maria-santissima-annunziata/galleria/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/carmelitani-calatabiano/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/carmelitani-calatabiano/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/frati-minori-gesu-e-maria/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/frati-minori-gesu-e-maria/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/agostiniani-e-trappeti/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/agostiniani-e-trappeti/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/san-filippo-fragala/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/san-filippo-fragala/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/santa-maria-maniace/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/santa-maria-maniace/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/santa-croce-messina/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/santa-croce-messina/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/sant-anna/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/sant-anna/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/adc/monasteri/san-giovanni-fiumefreddo/</loc>
+    <loc>https://michelebottino.it/adc/monasteri/san-giovanni-fiumefreddo/</loc>
     <lastmod>2026-11-21</lastmod>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://michelebottino-autor.github.io/adc/chiese/schede/madonna-dell-imperio/galleria/</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority></url>
-<url><loc>https://michelebottino-autor.github.io/adc/chiese/donazioni/</loc><lastmod>2026-11-22</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/adc/fumetti/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/de-gennaro-contorno/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/segui/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/lettori/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-dell-imperio/galleria/</loc><lastmod>2026-11-22</lastmod><priority>0.6</priority></url>
+<url><loc>https://michelebottino.it/adc/chiese/donazioni/</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://michelebottino.it/adc/fumetti/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/de-gennaro-contorno/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/segui/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://michelebottino.it/lettori/</loc><lastmod>2026-11-27</lastmod></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/angela-celentano/</loc>
+    <loc>https://michelebottino.it/en/articoli/angela-celentano/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/angela-celentano/</loc>
+    <loc>https://michelebottino.it/de/articoli/angela-celentano/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/angela-celentano/</loc>
+    <loc>https://michelebottino.it/es/articoli/angela-celentano/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/cristina-golinucci/</loc>
+    <loc>https://michelebottino.it/en/articoli/cristina-golinucci/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/cristina-golinucci/</loc>
+    <loc>https://michelebottino.it/de/articoli/cristina-golinucci/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/cristina-golinucci/</loc>
+    <loc>https://michelebottino.it/es/articoli/cristina-golinucci/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/de-gennaro-contorno/</loc>
+    <loc>https://michelebottino.it/en/articoli/de-gennaro-contorno/</loc>
   <lastmod>2026-12-03</lastmod></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/de-gennaro-contorno/</loc>
+    <loc>https://michelebottino.it/de/articoli/de-gennaro-contorno/</loc>
   <lastmod>2026-12-03</lastmod></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/de-gennaro-contorno/</loc>
+    <loc>https://michelebottino.it/es/articoli/de-gennaro-contorno/</loc>
   <lastmod>2026-12-03</lastmod></url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/denise/</loc>
+    <loc>https://michelebottino.it/en/articoli/denise/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/denise/</loc>
+    <loc>https://michelebottino.it/de/articoli/denise/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/denise/</loc>
+    <loc>https://michelebottino.it/es/articoli/denise/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/garlasco/</loc>
+    <loc>https://michelebottino.it/en/articoli/garlasco/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/garlasco/</loc>
+    <loc>https://michelebottino.it/de/articoli/garlasco/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/garlasco/</loc>
+    <loc>https://michelebottino.it/es/articoli/garlasco/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/orlandi/</loc>
+    <loc>https://michelebottino.it/en/articoli/orlandi/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/orlandi/</loc>
+    <loc>https://michelebottino.it/de/articoli/orlandi/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/orlandi/</loc>
+    <loc>https://michelebottino.it/es/articoli/orlandi/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/</loc>
+    <loc>https://michelebottino.it/de/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/</loc>
+    <loc>https://michelebottino.it/es/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/biografie/</loc>
+    <loc>https://michelebottino.it/de/biografie/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/biografia/</loc>
+    <loc>https://michelebottino.it/es/biografia/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/werke/</loc>
+    <loc>https://michelebottino.it/de/werke/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/obras/</loc>
+    <loc>https://michelebottino.it/es/obras/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/articles/</loc>
+    <loc>https://michelebottino.it/en/articles/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/artikel/</loc>
+    <loc>https://michelebottino.it/de/artikel/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/articulos/</loc>
+    <loc>https://michelebottino.it/es/articulos/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/forschung/</loc>
+    <loc>https://michelebottino.it/de/forschung/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/investigacion/</loc>
+    <loc>https://michelebottino.it/es/investigacion/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/publications/</loc>
+    <loc>https://michelebottino.it/en/publications/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/publikationen/</loc>
+    <loc>https://michelebottino.it/de/publikationen/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/publicaciones/</loc>
+    <loc>https://michelebottino.it/es/publicaciones/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/method/</loc>
+    <loc>https://michelebottino.it/en/method/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/methode/</loc>
+    <loc>https://michelebottino.it/de/methode/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/metodo/</loc>
+    <loc>https://michelebottino.it/es/metodo/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/poetics/</loc>
+    <loc>https://michelebottino.it/en/poetics/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/poetik/</loc>
+    <loc>https://michelebottino.it/de/poetik/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/poetica/</loc>
+    <loc>https://michelebottino.it/es/poetica/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/music/</loc>
+    <loc>https://michelebottino.it/en/music/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/musik/</loc>
+    <loc>https://michelebottino.it/de/musik/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/musica/</loc>
+    <loc>https://michelebottino.it/es/musica/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/media/</loc>
+    <loc>https://michelebottino.it/en/media/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/medien/</loc>
+    <loc>https://michelebottino.it/de/medien/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/medios/</loc>
+    <loc>https://michelebottino.it/es/medios/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/kontakt/</loc>
+    <loc>https://michelebottino.it/de/kontakt/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/contacto/</loc>
+    <loc>https://michelebottino.it/es/contacto/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/readers/</loc>
+    <loc>https://michelebottino.it/en/readers/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/leser/</loc>
+    <loc>https://michelebottino.it/de/leser/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/lectores/</loc>
+    <loc>https://michelebottino.it/es/lectores/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/follow/</loc>
+    <loc>https://michelebottino.it/en/follow/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/folgen/</loc>
+    <loc>https://michelebottino.it/de/folgen/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/seguir/</loc>
+    <loc>https://michelebottino.it/es/seguir/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/install/</loc>
+    <loc>https://michelebottino.it/en/install/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/installieren/</loc>
+    <loc>https://michelebottino.it/de/installieren/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/instalar/</loc>
+    <loc>https://michelebottino.it/es/instalar/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/curriculum/</loc>
+    <loc>https://michelebottino.it/en/curriculum/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/lebenslauf/</loc>
+    <loc>https://michelebottino.it/de/lebenslauf/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/curriculum/</loc>
+    <loc>https://michelebottino.it/es/curriculum/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/informazioni/</loc>
+    <loc>https://michelebottino.it/informazioni/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/information/</loc>
+    <loc>https://michelebottino.it/en/information/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/informationen/</loc>
+    <loc>https://michelebottino.it/de/informationen/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/informacion/</loc>
+    <loc>https://michelebottino.it/es/informacion/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/albero-che-racconta/</loc>
+    <loc>https://michelebottino.it/en/albero-che-racconta/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/albero-che-racconta/</loc>
+    <loc>https://michelebottino.it/de/albero-che-racconta/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/albero-che-racconta/</loc>
+    <loc>https://michelebottino.it/es/albero-che-racconta/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/atlante-delle-storie/</loc>
+    <loc>https://michelebottino.it/en/atlante-delle-storie/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/atlante-delle-storie/</loc>
+    <loc>https://michelebottino.it/de/atlante-delle-storie/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/atlante-delle-storie/</loc>
+    <loc>https://michelebottino.it/es/atlante-delle-storie/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/cronologie-impossibili/</loc>
+    <loc>https://michelebottino.it/en/cronologie-impossibili/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/cronologie-impossibili/</loc>
+    <loc>https://michelebottino.it/de/cronologie-impossibili/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/cronologie-impossibili/</loc>
+    <loc>https://michelebottino.it/es/cronologie-impossibili/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/fotografie-senza-nome/</loc>
+    <loc>https://michelebottino.it/en/fotografie-senza-nome/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/fotografie-senza-nome/</loc>
+    <loc>https://michelebottino.it/de/fotografie-senza-nome/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/fotografie-senza-nome/</loc>
+    <loc>https://michelebottino.it/es/fotografie-senza-nome/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/lettere-oltre-la-grafia/</loc>
+    <loc>https://michelebottino.it/en/lettere-oltre-la-grafia/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/lettere-oltre-la-grafia/</loc>
+    <loc>https://michelebottino.it/de/lettere-oltre-la-grafia/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/lettere-oltre-la-grafia/</loc>
+    <loc>https://michelebottino.it/es/lettere-oltre-la-grafia/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/museo-in-una-stanza/</loc>
+    <loc>https://michelebottino.it/en/museo-in-una-stanza/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/museo-in-una-stanza/</loc>
+    <loc>https://michelebottino.it/de/museo-in-una-stanza/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/museo-in-una-stanza/</loc>
+    <loc>https://michelebottino.it/es/museo-in-una-stanza/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/voci-da-salvare/</loc>
+    <loc>https://michelebottino.it/en/voci-da-salvare/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/voci-da-salvare/</loc>
+    <loc>https://michelebottino.it/de/voci-da-salvare/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/voci-da-salvare/</loc>
+    <loc>https://michelebottino.it/es/voci-da-salvare/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/en/voci-senza-registratore/</loc>
+    <loc>https://michelebottino.it/en/voci-senza-registratore/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/de/voci-senza-registratore/</loc>
+    <loc>https://michelebottino.it/de/voci-senza-registratore/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/es/voci-senza-registratore/</loc>
+    <loc>https://michelebottino.it/es/voci-senza-registratore/</loc>
   </url>
   <url>
-    <loc>https://michelebottino-autor.github.io/articoli/avetrana/</loc>
+    <loc>https://michelebottino.it/articoli/avetrana/</loc>
     <priority>0.8</priority>
   </url>
 <url>
-    <loc>https://michelebottino-autor.github.io/en/articoli/avetrana/</loc>
+    <loc>https://michelebottino.it/en/articoli/avetrana/</loc>
   </url>
 <url>
-    <loc>https://michelebottino-autor.github.io/de/articoli/avetrana/</loc>
+    <loc>https://michelebottino.it/de/articoli/avetrana/</loc>
   </url>
 <url>
-    <loc>https://michelebottino-autor.github.io/es/articoli/avetrana/</loc>
+    <loc>https://michelebottino.it/es/articoli/avetrana/</loc>
   </url>
-<url><loc>https://michelebottino-autor.github.io/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/en/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/de/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://michelebottino-autor.github.io/es/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/ylenia-carrisi/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/ylenia-carrisi/narrazione/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/ylenia-carrisi/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/ylenia-carrisi/narrazione/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/ylenia-carrisi/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/ylenia-carrisi/narrazione/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/de/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/contessa-carini/storia-dei-fatti/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/en/articoli/contessa-carini/storia-dei-fatti/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/ylenia-carrisi/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/es/articoli/ylenia-carrisi/narrazione/</loc></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/jack-lo-squartatore/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://michelebottino-autor.github.io/articoli/jack-lo-squartatore/storia-dei-fatti/</loc><lastmod>2026-12-05</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/riposto-noemi-impellizzeri/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/cogne/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/cogne/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/riposto-noemi-impellizzeri/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/mostro-di-firenze/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/mostro-di-firenze/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/de-gennaro-contorno/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/denise/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/angela-celentano/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/orlandi/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/cristina-golinucci/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/garlasco/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/en/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/de/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://michelebottino.it/es/articoli/avetrana/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/erba/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/erba/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/yara/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/yara/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/montagnareale/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/montagnareale/narrazione/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/ylenia-carrisi/</loc></url>
+  <url><loc>https://michelebottino.it/articoli/ylenia-carrisi/narrazione/</loc></url>
+  <url><loc>https://michelebottino.it/en/articoli/ylenia-carrisi/</loc></url>
+  <url><loc>https://michelebottino.it/en/articoli/ylenia-carrisi/narrazione/</loc></url>
+  <url><loc>https://michelebottino.it/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/ylenia-carrisi/</loc></url>
+  <url><loc>https://michelebottino.it/de/articoli/ylenia-carrisi/narrazione/</loc></url>
+  <url><loc>https://michelebottino.it/en/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/de/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/contessa-carini/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/contessa-carini/storia-dei-fatti/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/en/articoli/contessa-carini/storia-dei-fatti/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://michelebottino.it/es/articoli/ylenia-carrisi/</loc></url>
+  <url><loc>https://michelebottino.it/es/articoli/ylenia-carrisi/narrazione/</loc></url>
+  <url><loc>https://michelebottino.it/articoli/jack-lo-squartatore/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://michelebottino.it/articoli/jack-lo-squartatore/storia-dei-fatti/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>

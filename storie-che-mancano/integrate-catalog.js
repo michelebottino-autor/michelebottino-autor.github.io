@@ -20,7 +20,7 @@
   const fragment='<section class="notice" id="storie-che-mancano-pilota-20261018"><h2>Le storie che mancano · livello introduttivo</h2><p>Un percorso pilota di dieci unità per trasformare fotografie, lettere e memorie incomplete in un ritratto biografico breve. Consultazione gratuita e taccuino locale. Non sono attivi iscrizioni, correzione ufficiale o attestati.</p><p><a href="/storie-che-mancano/">Consulta il programma e le lezioni</a></p></section>';
   h=h.replace('</main>',fragment+'</main>');fs.writeFileSync(formation,h,'utf8');
  }
- const sitemap=path.join(root,'sitemap.xml'),baseUrl='https://michelebottino-autor.github.io/storie-che-mancano/';
+ const sitemap=path.join(root,'sitemap.xml'),baseUrl='https://michelebottino.it/storie-che-mancano/';
  let xml=fs.readFileSync(sitemap,'utf8');
  const urls=['',...Array.from({length:10},(_,i)=>'unita-'+(i+1)+'/'),'caso-modello/'];let added=0;
  for(const rel of urls){

@@ -13,7 +13,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parent.parent
 SITEMAP = ROOT / "sitemap.xml"
 OUTPUT = ROOT / "adc" / "cerca" / "indice-pagine.json"
-SITE = "https://michelebottino-autor.github.io"
+SITE = "https://michelebottino.it"
 
 
 class Extract(HTMLParser):

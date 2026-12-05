@@ -9,4 +9,4 @@ Disallow: /catalogo/QUALITY_STANDARD.md
 Disallow: /corso/REPRODUCIBILITY.md
 Disallow: /corso/en/EQUIVALENCE_AUDIT.md
 
-Sitemap: https://michelebottino-autor.github.io/sitemap.xml
+Sitemap: https://michelebottino.it/sitemap.xml

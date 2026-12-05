@@ -27,7 +27,7 @@
  fs.writeFileSync(prog,JSON.stringify(syllabus,null,2)+'\n','utf8');
  const sitemap=path.join(root,'..','sitemap.xml');let xml=fs.readFileSync(sitemap,'utf8');
  for(const slug of ['laboratorio-autentico/','caso-modello/valutazione/']){
-  const loc='https://michelebottino-autor.github.io/storie-che-mancano/'+slug;
+  const loc='https://michelebottino.it/storie-che-mancano/'+slug;
   if(!xml.includes('<loc>'+loc+'</loc>')){
    if(!xml.includes('</urlset>'))throw Error('Invalid sitemap');
    xml=xml.replace('</urlset>','  <url>\n    <loc>'+loc+'</loc>\n    <lastmod>2026-10-18</lastmod>\n    <priority>0.5</priority>\n  </url>\n</urlset>');
