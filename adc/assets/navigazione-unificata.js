@@ -11,7 +11,7 @@
     var link = document.createElement('link');
     link.id = 'adc-visual-theme';
     link.rel = 'stylesheet';
-    link.href = '/adc/assets/identita-visiva-condivisa-2026.css?v=20261125-mobile';
+    link.href = '/adc/assets/identita-visiva-condivisa-2026.css?v=20261206-uniforme';
     document.head.appendChild(link);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadTheme, {once:true});
