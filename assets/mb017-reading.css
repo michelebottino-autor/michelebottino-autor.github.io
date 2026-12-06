@@ -25,3 +25,24 @@ article[data-publication-id="MB-017"] .mb-reading-body figcaption{font:.86rem/1.
 body.mb-edition-standard article[data-publication-id="MB-017"] .mb-reading-body p.mb-jm-source{font:.88rem/1.65 Arial,sans-serif!important;padding:12px 16px;border-left:2px solid var(--red,#a12c23);background:rgba(128,100,71,.055);overflow-wrap:anywhere}
 article[data-publication-id="MB-017"] .mb-reading-body p[id^="f"]{font-size:.98rem!important;overflow-wrap:anywhere}
 @media(max-width:600px){article[data-publication-id="MB-017"] .mb-article-toc ol{grid-template-columns:1fr}article[data-publication-id="MB-017"]>.mb-case-text dl{grid-template-columns:1fr;gap:4px}article[data-publication-id="MB-017"]>.mb-case-text dd{margin-bottom:10px!important}article[data-publication-id="MB-017"]>.mb-reading-choice>a{flex-basis:100%}article[data-publication-id="MB-017"] .mb-reading-body h2{margin-top:2.2rem!important}}
+
+/* Navigation and primary documents, MB-017 only. */
+article[data-publication-id="MB-017"] .mb-bicentenario{font:600 .85rem/1.5 Arial,sans-serif;color:var(--red,#a12c23);letter-spacing:.045em;margin-top:12px}
+article[data-publication-id="MB-017"]>.mb-reading-choice>a{border:1px solid currentColor;border-radius:4px;display:flex;align-items:center;justify-content:center;text-decoration:none}
+article[data-publication-id="MB-017"]>.mb-reading-choice>a[aria-current="page"]{background:var(--ink,#191a18);color:#fff!important}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document{margin:12px 0;padding:0;border:1px solid #d5d0c7;border-radius:4px;background:transparent;overflow-wrap:anywhere}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document>summary{cursor:pointer;padding:16px 18px;font:600 1rem/1.5 Arial,sans-serif;color:var(--ink,#191a18);min-height:44px}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document[open]>summary{border-bottom:1px solid #d5d0c7}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document> :not(summary){margin-inline:clamp(12px,3vw,24px)!important}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document h3{font:600 .9rem/1.5 Arial,sans-serif!important;letter-spacing:.04em;text-transform:uppercase;margin-block:24px 12px;color:var(--red,#a12c23)}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document blockquote{margin-block:12px 24px;padding:12px 16px;border-inline-start:3px solid #a12c23;background:rgba(255,255,255,.55);max-width:100%;box-sizing:border-box}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document blockquote[lang="en"]{border-inline-start-color:#777268;background:rgba(128,100,71,.055)}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document blockquote p{font-size:1.04rem!important;line-height:1.75!important}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document blockquote p:last-child{margin-bottom:0!important}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document>p{padding-top:12px;font:.88rem/1.6 Arial,sans-serif!important}
+article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-return{font: .85rem/1.5 Arial,sans-serif!important;margin:1.5rem 0 0!important;text-align:right!important}
+article[data-publication-id="MB-017"] .mb-jm-return a{display:inline-block;padding:8px 0;color:var(--red,#a12c23)}
+article[data-publication-id="MB-017"] .mb-reading-body figure:has(img[src$="elizabeth-gaskell-1851.jpg"]),article[data-publication-id="MB-017"] .mb-reading-body figure:has(img[src$="henry-morley.jpg"]){max-width:300px!important}
+article[data-publication-id="MB-017"] .mb-reading-body figure a{display:block}
+article[data-publication-id="MB-017"] .mb-jm-document summary:focus-visible,article[data-publication-id="MB-017"] .mb-reading-choice a:focus-visible{outline:2px solid #a12c23;outline-offset:3px}
+@media(max-width:600px){article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document>summary{padding:14px 12px}article[data-publication-id="MB-017"] .mb-reading-body .mb-jm-document blockquote{padding:10px 12px}}
