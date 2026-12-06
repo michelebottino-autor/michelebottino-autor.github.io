@@ -1,8 +1,8 @@
 /* Archivio Documentale Calatabiano: PWA autonoma e limitata a /adc/. */
 'use strict';
-const VERSION='adc-offline-v20-20261205-dominio';
+const VERSION='adc-offline-v21-20261206-grafica';
 const PREFIX='adc-offline-';
-const CORE=['/adc/','/adc/processo-334/','/adc/offline.html','/adc/manifest.webmanifest','/adc/app-init.js','/adc/app-shell.js','/adc/app-shell.css','/adc/reading-controls.js','/adc/reading-controls.css','/adc/assets/adc-utility-polish.css','/adc/assets/navigazione-unificata.css','/adc/assets/interfaccia-archivistica-interna-2026.css','/adc/tipografia.css','/adc/icons/adc-192.png','/adc/icons/adc-512.png','/adc/installa/'];
+const CORE=['/adc/','/adc/processo-334/','/adc/offline.html','/adc/manifest.webmanifest','/adc/app-init.js','/adc/app-shell.js','/adc/app-shell.css','/adc/reading-controls.js','/adc/reading-controls.css','/adc/assets/adc-utility-polish.css','/adc/assets/navigazione-unificata.css','/adc/assets/navigazione-unificata.js','/adc/assets/identita-visiva-condivisa-2026.css?v=20261206-uniforme-2','/adc/assets/interfaccia-archivistica-interna-2026.css','/adc/tipografia.css','/adc/icons/adc-192.png','/adc/icons/adc-512.png','/adc/installa/'];
 const PAGE_LIMIT=30;
 const isADC=url=>url.origin===self.location.origin&&url.pathname.startsWith('/adc/');
 const cacheablePage=url=>isADC(url)&&!url.search&&!/\/(?:cerca|contribuisci|custode|elena)(?:\/|$)/i.test(url.pathname);
@@ -47,7 +47,9 @@ self.addEventListener('fetch',event=>{
   return;
  }
  if(!/\.(?:css|js|json|webmanifest|png|jpe?g|webp|avif|svg|woff2?)$/i.test(url.pathname))return;
- event.respondWith(fetch(req).then(res=>{
+ // Revalidate executable and visual assets; preserve the offline fallback.
+ const revalidate=/\.(?:css|js)$/i.test(url.pathname);
+ event.respondWith(fetch(req,revalidate?{cache:'no-cache'}:undefined).then(res=>{
    if(res.ok&&res.type==='basic'&&!/\/(?:cerca|contribuisci|custode|elena)\//i.test(url.pathname)){
     const copy=res.clone();event.waitUntil(caches.open(VERSION).then(c=>c.put(req,copy)));
    }return res;
