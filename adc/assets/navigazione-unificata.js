@@ -11,7 +11,7 @@
     var link = document.createElement('link');
     link.id = 'adc-visual-theme';
     link.rel = 'stylesheet';
-    link.href = '/adc/assets/identita-visiva-condivisa-2026.css?v=20261206-uniforme';
+    link.href = '/adc/assets/identita-visiva-condivisa-2026.css?v=20261206-uniforme-2';
     document.head.appendChild(link);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', loadTheme, {once:true});
@@ -142,6 +142,36 @@
       el.hidden = true;
       el.style.setProperty('display','none','important');
     });
+    // Normalize editorial titles without copying, deleting or reordering historical text.
+    function normalizeEditorialTitle() {
+      if (!mainContent || body.classList.contains('adc-archive-home') || body.querySelector('.adc-lux-elena-hero')) return;
+      var title = mainContent.querySelector('h1');
+      var legacy = Array.from(body.children).find(function(el) {
+        return el.tagName === 'HEADER' && el.querySelector('h1') && !el.hidden;
+      });
+      if (!title && legacy) {
+        legacy.classList.add('adc-editorial-title');
+        mainContent.insertBefore(legacy,mainContent.firstChild);
+        return;
+      }
+      if (!title) return;
+      var holder = title.parentElement;
+      if (holder !== mainContent) {
+        if (holder.parentElement === mainContent && holder.querySelectorAll('h1').length === 1 &&
+            !holder.querySelector('h2,form,table,iframe,video,audio,canvas,figure,button')) {
+          holder.classList.add('adc-editorial-title');
+        }
+        return;
+      }
+      var block = document.createElement('header');
+      block.className = 'adc-editorial-title';
+      mainContent.insertBefore(block,title);
+      block.appendChild(title);
+      while (block.nextElementSibling && block.nextElementSibling.matches('p.lead,p.meta,p.subtitle,p.byline,p.intro-note')) {
+        block.appendChild(block.nextElementSibling);
+      }
+    }
+    normalizeEditorialTitle();
     body.insertBefore(header,body.firstChild);
     document.documentElement.classList.add('adc-unified-ready');
   }
