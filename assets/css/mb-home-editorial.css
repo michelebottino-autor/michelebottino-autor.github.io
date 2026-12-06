@@ -283,3 +283,22 @@ body.mb-home-editorial:is(.school-hub-unified,.school-catalog-unified) main :is(
   border-color:var(--mb-red)!important;
   border-radius:0!important;
 }
+
+/* Coordinated interior editorial system, approved December 2026.
+   Specialized catalogues and biography retain their dedicated refinements. */
+body.mb-home-editorial{--mb-paper:#f4efe6;--mb-ink:#191a18;--mb-red:#a12c23;--mb-line:#c8bfb2;--mb-muted:#514c46}
+body.mb-home-editorial:not(.mb-catalogue-premium):not(.mb-bio-editorial) main .mockup-hero{background:linear-gradient(110deg,#fffdfa,#e9dfd0)!important;padding:clamp(24px,4vw,48px)!important;border:0!important;border-bottom:1px solid var(--mb-line)!important}
+body.mb-home-editorial:not(.mb-catalogue-premium):not(.mb-bio-editorial) main .mockup-hero h1{font:500 clamp(2.4rem,5vw,5rem)/1.06 Georgia,serif!important;letter-spacing:-.045em!important}
+body.mb-home-editorial main .mockup-hero__visual img{object-fit:contain!important}
+body.mb-home-editorial main :is(.mockup-hero__eyebrow,.editorial-kicker,.contact-eyebrow,.eyebrow,.kicker){color:#8e2923!important;letter-spacing:.1em}
+body.mb-home-editorial main :is(.unified-book,.music-release,.school-course,.story,.contact-panel){background:#fffdfa!important;border:1px solid #d8d1c5!important;border-radius:4px!important;box-shadow:none!important;min-width:0}
+body.mb-home-editorial main :is(.unified-info,.music-release-body,.school-course,.contact-panel){padding:clamp(14px,2vw,24px)!important}
+body.mb-home-editorial main :is(.unified-cover,.music-release figure){background:#e8e1d6!important}
+body.mb-home-editorial main :is(.unified-cover img,.music-release img){object-fit:contain!important;max-width:100%}
+body.mb-home-editorial main :is(.unified-book,.music-release,.school-course,.story) h2,body.mb-home-editorial main :is(.unified-book,.music-release,.school-course,.story) h3{font-family:Georgia,serif!important;line-height:1.25!important}
+body.mb-home-editorial main :is(.contact-panel input,.contact-panel select,.contact-panel textarea){background:#fffdfa!important;color:#191a18!important;border:1px solid #bfb5a7!important;border-radius:4px!important;max-width:100%}
+body.mb-home-editorial main :is(.contact-panel button,.school-actions .button,.mockup-hero__link){background:#a12c23!important;color:#fff!important;border-color:#a12c23!important;border-radius:3px!important}
+body.mb-home-editorial>footer{background:#24221e!important;color:#f4efe6!important}
+body.mb-home-editorial>footer :is(h2,h3,.mb-footer-brand,.mb-edition-footer-brand){font-family:Georgia,serif!important}
+body.mb-home-editorial>footer :is(a,h2,h3,p){color:#f4efe6!important}
+@media(max-width:720px){body.mb-home-editorial:not(.mb-catalogue-premium):not(.mb-bio-editorial) main .mockup-hero{grid-template-columns:minmax(0,1fr)!important;padding:24px 18px!important}}
