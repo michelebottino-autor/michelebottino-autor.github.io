@@ -71,7 +71,7 @@ def clean(value):
 
 def document_for_url(url):
     parsed = urlsplit(url)
-    if parsed.scheme != "https" or parsed.netloc != "michelebottino-autor.github.io":
+    if parsed.scheme != "https" or parsed.netloc not in {urlsplit(SITE).netloc, "michelebottino-autor.github.io"}:
         return None
     if not parsed.path.startswith("/adc/") or parsed.path.startswith("/adc/cerca/"):
         return None
@@ -95,6 +95,8 @@ def run():
             continue
         url = item.text.strip()
         file = document_for_url(url)
+        if file is not None:
+            url = SITE + urlsplit(url).path
         if file is None or url in seen:
             continue
         seen.add(url)
