@@ -110,7 +110,14 @@ async function verifyChurchGuides(context) {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto(origin + '/adc/chiese/');
     const links = await page.locator('.card a[href$="#elena-audioguida"]').evaluateAll(anchors => anchors.map(anchor => anchor.href));
-    assert.equal(links.length, 10, 'Una audioguida per ogni scheda dell’indice delle chiese');
+    // La guida del Santissimo Crocifisso e' ritirata in attesa di revisione storica.
+    const expectedGuides = [
+      'maria-santissima-annunziata','gesu-e-maria','madonna-del-carmine',
+      'madonna-di-lourdes','madonna-di-valverde','san-giuseppe-centro',
+      'san-giuseppe-pasteria','madonna-dell-imperio','sant-antonio-da-padova-san-marco'
+    ].map(slug => origin + '/adc/chiese/schede/' + slug + '/#elena-audioguida');
+    assert.deepEqual([...links].sort(), expectedGuides.sort(), 'Audioguide autorizzate nell’indice delle chiese');
+    assert.equal(await page.locator('a[href*="santissimo-crocifisso/"][href$="#elena-audioguida"]').count(), 0, 'Non ripubblicare la guida ritirata');
     assert.equal(new Set(links).size, links.length);
     for (const link of links) {
       assert((await page.goto(link)).ok(), link);
