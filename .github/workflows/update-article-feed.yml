@@ -7,6 +7,16 @@ on:
     paths:
       - 'articoli/**/index.html'
       - 'articoli/feed.xml'
+      - 'en/articles/index.html'
+      - 'de/artikel/index.html'
+      - 'es/articulos/index.html'
+      - 'en/articoli/**/index.html'
+      - 'de/articoli/**/index.html'
+      - 'es/articoli/**/index.html'
+      - 'en/articles/feed.xml'
+      - 'de/artikel/feed.xml'
+      - 'es/articulos/feed.xml'
+      - '.github/scripts/generate_international_feed.cjs'
       - '.github/scripts/generate_article_feed.py'
       - '.github/workflows/update-article-feed.yml'
 
@@ -29,17 +39,18 @@ jobs:
         run: |
           python3 .github/scripts/generate_article_feed.py
           python3 .github/scripts/generate_article_feed.py --check
+          node .github/scripts/generate_international_feed.cjs
       - name: Salva soltanto il feed se modificato
         shell: bash
         run: |
           set -euo pipefail
-          if git diff --quiet -- articoli/feed.xml; then
+          if git diff --quiet -- articoli/feed.xml en/articles/feed.xml de/artikel/feed.xml es/articulos/feed.xml; then
             echo "RSS invariato"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- articoli/feed.xml
+          git add -- articoli/feed.xml en/articles/feed.xml de/artikel/feed.xml es/articulos/feed.xml
           git commit -m "Aggiorna feed RSS editoriale"
           # A concurrent ADC update can advance main between checkout and push.
           # Rebuild from the latest main rather than force-pushing stale content.
@@ -62,10 +73,11 @@ jobs:
             git reset --hard "$latest"
             python3 .github/scripts/generate_article_feed.py
             python3 .github/scripts/generate_article_feed.py --check
-            if git diff --quiet -- articoli/feed.xml; then
+            node .github/scripts/generate_international_feed.cjs
+            if git diff --quiet -- articoli/feed.xml en/articles/feed.xml de/artikel/feed.xml es/articulos/feed.xml; then
               echo "RSS already updated"
               exit 0
             fi
-            git add -- articoli/feed.xml
+            git add -- articoli/feed.xml en/articles/feed.xml de/artikel/feed.xml es/articulos/feed.xml
             git commit -m "Aggiorna feed RSS editoriale"
           done
