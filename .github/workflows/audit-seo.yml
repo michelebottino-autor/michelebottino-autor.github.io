@@ -49,6 +49,17 @@ jobs:
           name: nexus-report
           path: nexus-report.json
           if-no-files-found: warn
+      - name: Preview and apply bounded NEXUS repairs
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -z "$(git status --porcelain --untracked-files=no)"
+          node scripts/nexus.cjs preview > nexus-preview.json
+          node scripts/nexus.cjs repair > nexus-repair-report.json
+          git diff --check
+          node scripts/nexus.cjs check > nexus-after.json
+          node scripts/nexus-repair.cjs > nexus-idempotence.json
+          node -e 'if(JSON.parse(require("fs").readFileSync("nexus-idempotence.json","utf8")).files.length) process.exit(1)'
       - name: Configure Python
         uses: actions/setup-python@v5
         with:
@@ -76,3 +87,23 @@ jobs:
           node --check sw.js
           node --check pwa-init.js
           python -m json.tool manifest.webmanifest > /dev/null
+      - name: Record maintenance outcome
+        if: always()
+        shell: bash
+        run: |
+          git diff --stat > nexus-change-summary.txt
+          git diff --binary > nexus-repair.patch
+          printf 'Base commit: %s\nRun: %s\n' "$(git rev-parse HEAD)" "$GITHUB_RUN_ID" >> nexus-change-summary.txt
+      - name: Save maintenance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-maintenance
+          path: |
+            nexus-preview.json
+            nexus-repair-report.json
+            nexus-after.json
+            nexus-idempotence.json
+            nexus-change-summary.txt
+            nexus-repair.patch
+          if-no-files-found: warn
