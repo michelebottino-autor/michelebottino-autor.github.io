@@ -30,3 +30,22 @@ body.mb-bio-editorial>footer{background:#24221e!important;color:#f4efe6!importan
 body.mb-bio-editorial>footer :is(h2,h3,a,p){color:#f4efe6!important}
 body.mb-bio-editorial :focus-visible{outline:3px solid #a12c23!important;outline-offset:3px}
 @media(max-width:720px){body.mb-bio-editorial main .mockup-hero,body.mb-bio-editorial main .bio-grid,body.mb-bio-editorial main .info-grid{grid-template-columns:minmax(0,1fr)!important}body.mb-bio-editorial main .mockup-hero__visual img{max-height:280px!important}body.mb-bio-editorial main .bio-grid aside{grid-row:1}body.mb-bio-editorial main .bio-grid aside img{max-height:280px}}
+
+/* Refined biography after review of the public page, 7 December 2026. */
+body.mb-bio-editorial main#contenuto>section.container{min-height:0!important;padding:clamp(16px,2.4vw,32px) 0!important;margin:0!important}
+body.mb-bio-editorial main#contenuto>section.container>.content-box{max-width:960px!important;padding:0!important;margin-inline:auto!important}
+body.mb-bio-editorial main#contenuto>section.container>.content-box :is(.bio-flex,.bio-text){max-width:none!important;margin:0!important}
+body.mb-bio-editorial main#contenuto>section.container>.content-box p{max-width:82ch!important;font-size:clamp(1rem,1.3vw,1.13rem)!important;line-height:1.75!important}
+body.mb-bio-editorial main#contenuto>section.container>.content-box p:last-child{margin-bottom:0!important}
+body.mb-bio-editorial main#contenuto>section.page-header .page-header-box{max-width:960px!important;margin-inline:auto!important}
+body.mb-bio-editorial main#contenuto .mockup-hero{min-height:0!important;background:linear-gradient(110deg,#fffdfa 0%,#f4efe6 55%,#e8dfd1 100%)!important;padding:clamp(20px,3vw,36px)!important;margin:0 0 16px!important}
+body.mb-bio-editorial main#contenuto .mockup-hero__visual{background:transparent!important;display:flex!important;justify-content:center;align-items:end;min-height:0!important}
+body.mb-bio-editorial main#contenuto .mockup-hero__visual img{max-height:340px!important;width:auto!important;max-width:100%!important}
+body.mb-bio-editorial main#contenuto .mockup-hero__copy{padding:0!important}
+body.mb-bio-editorial main#contenuto #profilo-biografico .bio-text>p:first-child{font-size:clamp(1.18rem,1.8vw,1.45rem)!important;line-height:1.55!important}
+body.mb-bio-editorial main#contenuto .info-grid{align-items:stretch!important;gap:18px!important}
+body.mb-bio-editorial main#contenuto .info-grid .info-box{display:flex!important;flex-direction:column;min-width:0}
+body.mb-bio-editorial main#contenuto .info-grid .info-box .section-link{margin-top:auto!important;padding-top:12px!important}
+body.mb-bio-editorial main :is(.prose section,.section>.wrap){padding-block:20px!important}
+@media(min-width:1000px){body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box{display:grid!important;grid-template-columns:minmax(200px,1fr) minmax(0,2.3fr);column-gap:32px;align-items:start}body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box>h2{grid-column:1;grid-row:1/span 12;margin:0!important}body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box>p{grid-column:2}}
+@media(max-width:720px){body.mb-bio-editorial main#contenuto>section.container{padding:20px 0!important}body.mb-bio-editorial main#contenuto .mockup-hero__visual img{max-height:250px!important}}
