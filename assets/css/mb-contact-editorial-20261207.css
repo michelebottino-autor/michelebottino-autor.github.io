@@ -27,3 +27,10 @@ body.mb-contact-editorial>footer :is(a,h2,h3,p){color:#f4efe6!important}
 body.mb-contact-editorial :focus-visible{outline:3px solid #a12c23!important;outline-offset:3px}
 body.mb-contact-editorial [hidden]{display:none!important}
 @media(max-width:760px){body.mb-contact-editorial main .contact-layout,body.mb-contact-editorial #mb-contact-form .contact-form-row{grid-template-columns:minmax(0,1fr)!important}}
+
+/* General author correspondence, not an ADC-specific service. */
+body.mb-contact-editorial main#contenuto section.mockup-hero.mockup-hero--wide .mockup-hero__copy .mockup-hero__summary{color:#383631!important;opacity:1!important;visibility:visible!important;-webkit-text-fill-color:#383631!important}
+body.mb-contact-editorial main#contenuto section.mockup-hero.mockup-hero--wide .mockup-hero__copy .mockup-hero__eyebrow{color:#8e2923!important;opacity:1!important;-webkit-text-fill-color:#8e2923!important}
+body.mb-contact-editorial main#contenuto .mockup-hero--wide .mb-contact-monogram{display:flex!important;align-items:center;justify-content:center;min-height:120px;background:none!important;color:#857367!important;font:400 clamp(4rem,10vw,8rem)/1 Georgia,serif!important;letter-spacing:-.08em}
+body.mb-contact-editorial main#contenuto .mb-contact-monogram::before,body.mb-contact-editorial main#contenuto .mb-contact-monogram::after{content:none!important;display:none!important}
+@media(max-width:760px){body.mb-contact-editorial main#contenuto .mb-contact-monogram{display:none!important}}
