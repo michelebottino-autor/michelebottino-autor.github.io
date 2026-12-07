@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process');
+const root=path.resolve(__dirname,'..'),base='https://michelebottino.it';
+const errors=[],warnings=[],checks={};
+const read=f=>fs.readFileSync(path.join(root,f),'utf8');
+const attr=(t,k)=>t?.match(new RegExp('(?:^|\\s)'+k+'=["\\x27]([^"\\x27]*)["\\x27]','i'))?.[1]||null;
+const run=(name,args)=>{const r=cp.spawnSync(process.execPath,args,{cwd:root,encoding:'utf8',timeout:60000});checks[name]={exit:r.status,output:(r.stdout||'').trim(),error:(r.stderr||'').trim()};if(r.status!==0)errors.push(name+': check failed');return r;};
+const inv=run('editorialInventory',['scripts/nexus-inventory.cjs']);
+let inventory=null;try{inventory=JSON.parse(inv.stdout);warnings.push(...inventory.warnings);}catch{errors.push('Inventory JSON invalid');}
+const urls=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);const pages=new Map();
+for(const u of urls){try{const p=new URL(u);if(p.origin!==base||p.search||p.hash)throw Error('invalid sitemap URL');if(pages.has(u))throw Error('duplicate URL');const file=decodeURIComponent(p.pathname.slice(1))+(p.pathname.endsWith('/')?'index.html':'');if(!path.resolve(root,file).startsWith(root+path.sep))throw Error('invalid path');const h=read(file);const tags=[...h.matchAll(/<(?:meta|link)\b[^>]*>/gi)].map(m=>m[0]);const canonical=tags.filter(t=>attr(t,'rel')==='canonical').map(t=>attr(t,'href'));if(canonical.length!==1||canonical[0]!==u)errors.push(u+': canonical mismatch');if(tags.some(t=>['robots','googlebot'].includes((attr(t,'name')||'').toLowerCase())&&/noindex/i.test(attr(t,'content')||'')))errors.push(u+': noindex in sitemap');const title=h.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.trim();const desc=attr(tags.find(t=>attr(t,'name')==='description'),'content');if(!title||!desc)errors.push(u+': missing title or description');pages.set(u,{title,desc,alternates:tags.filter(t=>attr(t,'rel')==='alternate'&&attr(t,'hreflang')).map(t=>({lang:attr(t,'hreflang'),url:attr(t,'href')}))});}catch(e){errors.push(u+': '+e.message);}}
+const groups=k=>{const m=new Map();for(const [u,x] of pages){if(!x[k])continue;const a=m.get(x[k])||[];a.push(u);m.set(x[k],a);}return [...m.values()].filter(a=>a.length>1);};
+const missingAlternates=[],nonreciprocal=[];for(const [u,x] of pages)for(const a of x.alternates){if(!pages.has(a.url))missingAlternates.push({source:u,...a});else if(!pages.get(a.url).alternates.some(y=>y.url===u))nonreciprocal.push({source:u,...a});}
+checks.seo={sitemap:urls.length,verifiedPages:pages.size,duplicateTitleGroups:groups('title'),duplicateDescriptionGroups:groups('desc'),missingAlternates,nonreciprocal};
+const feeds={it:'articoli/feed.xml',en:'en/articles/feed.xml',de:'de/artikel/feed.xml',es:'es/articulos/feed.xml'};
+checks.feeds={};for(const [lang,f] of Object.entries(feeds)){const links=[...read(f).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/g)].map(m=>m[1].match(/<link>(.*?)<\/link>/)?.[1]);const expected=inventory?inventory.works.flatMap(w=>{const e=w.editions[lang];return e?.indexable&&e.url?[base+e.url]:[];}):[];const missing=expected.filter(x=>!links.includes(x)),unexpected=links.filter(x=>!expected.includes(x));if(missing.length||unexpected.length||new Set(links).size!==links.length)errors.push(lang+': RSS inventory mismatch');checks.feeds[lang]={entries:links.length,missing,unexpected};}
+const report={schema:1,mode:'read-only',checks,errors,warnings};console.log(JSON.stringify(report,null,2));if(errors.length)process.exitCode=1;
