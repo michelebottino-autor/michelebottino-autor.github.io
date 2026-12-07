@@ -43,6 +43,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Run NEXUS diagnostics
         shell: bash
         run: |
@@ -151,8 +153,50 @@ jobs:
           path: ${{ runner.temp }}/nexus-site
           retention-days: 7
 
-  release:
+  archive:
     needs: audit
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout exact tested source
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Download maintenance evidence
+        uses: actions/download-artifact@v4
+        with:
+          name: nexus-maintenance
+          path: "${{ runner.temp }}/nexus-evidence"
+      - name: Reconstruct tested source and preserve checkpoint
+        shell: bash
+        run: |
+          set -euo pipefail
+          evidence="$RUNNER_TEMP/nexus-evidence"
+          test -f "$evidence/nexus-repair.patch"
+          if test -s "$evidence/nexus-repair.patch"; then
+            git apply --check "$evidence/nexus-repair.patch"
+            git apply "$evidence/nexus-repair.patch"
+          fi
+          node scripts/nexus.cjs check > "$RUNNER_TEMP/recheck.json"
+          cmp "$RUNNER_TEMP/recheck.json" "$evidence/nexus-after.json"
+          git diff --check
+          git config user.name "MB NEXUS"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          if ! git diff --cached --quiet; then
+            git commit -m "NEXUS tested repair for run $GITHUB_RUN_ID"
+          fi
+          mkdir -p .github/nexus-history
+          cp "$evidence/nexus-after.json" ".github/nexus-history/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.json"
+          git add .github/nexus-history
+          git commit -m "NEXUS validated checkpoint $GITHUB_RUN_ID attempt $GITHUB_RUN_ATTEMPT"
+          git push origin "HEAD:refs/heads/nexus/releases/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          echo "Checkpoint: nexus/releases/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_STEP_SUMMARY"
+
+  release:
+    needs: [audit, archive]
     if: github.ref == 'refs/heads/main' && vars.NEXUS_PUBLISH_ENABLED == 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
     runs-on: ubuntu-latest
     permissions:
