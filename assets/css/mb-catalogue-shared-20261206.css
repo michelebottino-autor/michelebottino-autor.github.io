@@ -113,6 +113,7 @@ body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-unified-catalog>a
 @media(min-width:1200px){body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-unified-catalog{grid-template-columns:repeat(5,minmax(0,1fr))!important}}
 @media(max-width:720px){body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-catalogue-masthead{padding:24px 18px 150px!important}body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-catalogue-masthead::before{inset:auto 0 0;width:100%;height:160px;background:linear-gradient(180deg,#f3eee5,rgba(243,238,229,0) 55%),url('/images/catalogue-library-20261206.jpg') center 62%/cover no-repeat}body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-catalogue-masthead h1,body.mb-home-editorial.mb-catalogue-premium main#contenuto .mb-catalogue-context{max-width:100%!important}}
 
-/* Upcoming publication: neutral series band, reserved red badge for latest released work. */
-body.mb-catalogue-premium article[data-publication-state="forthcoming"] .mb-forthcoming-cover-band{position:absolute;left:0;right:0;top:6.4%;height:6.6%;display:flex;align-items:center;justify-content:center;background:#24221e;color:#f3f1ec;font:700 clamp(6px,1vw,12px)/1 Georgia,serif;letter-spacing:.10em;text-align:center;z-index:1;border-block:1px solid #6b6358;box-sizing:border-box}
-body.mb-catalogue-premium .mb-forthcoming-status{color:#5d554b!important;background:#eeeae2;border:1px solid #d5cec2;padding:8px 10px;margin:6px 12px;font-size:.76rem;line-height:1.4}
+
+/* Forthcoming card uses the same content rows as every published card. */
+body.mb-catalogue-premium .mb-forthcoming-status,body.mb-catalogue-premium .mb-forthcoming-note{margin:0!important;padding:4px 0!important;font-size:.76rem;line-height:1.45;color:#655c51!important}
+body.mb-catalogue-premium article[data-publication-state="forthcoming"] .mb-catalogue-latest{top:6.4%!important;left:0!important;right:0!important;max-width:none!important;border-radius:0!important;min-height:6.6%;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
