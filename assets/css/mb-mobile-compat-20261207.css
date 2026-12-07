@@ -1,0 +1,21 @@
+/* Conservative cross-platform compatibility layer. Preserve local layouts. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:0}
+main,article,section,aside,figure{min-width:0}
+main :where(img,video,iframe){max-width:100%}
+main :where(p,li,figcaption){overflow-wrap:break-word}
+:where(input,textarea,select){max-width:100%;box-sizing:border-box}
+:where(button,a,summary){touch-action:manipulation}
+@media(max-width:760px){
+body header.mb-editorial-header .mb-editorial-masthead>a{white-space:normal!important;overflow-wrap:break-word}
+body header.mb-editorial-header nav.mb-editorial-primary>a{min-height:44px;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+body header.mb-editorial-header .mb-editorial-top{flex-wrap:wrap}
+body footer.mb-final-footer nav>a{min-height:44px;display:flex;align-items:center}
+main :where(pre){max-width:100%;overflow-x:auto}
+main :where(input[type=text],input[type=email],input[type=search],input[type=tel],textarea,select){font-size:16px}
+}
+@supports(padding:env(safe-area-inset-left)){
+body header.mb-editorial-header{padding-left:max(18px,env(safe-area-inset-left))!important;padding-right:max(18px,env(safe-area-inset-right))!important}
+body footer.mb-final-footer{padding-bottom:max(24px,env(safe-area-inset-bottom))!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
