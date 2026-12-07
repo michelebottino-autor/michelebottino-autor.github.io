@@ -1,2 +1,5 @@
 .mb-complete-menu:not(.mb-dropdown){flex-wrap:wrap!important;gap:8px 14px!important}.mb-complete-menu a{white-space:normal!important}.mb-complete-menu a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}@media(max-width:700px){.mb-complete-menu:not(.mb-desktop):not(.mb-dropdown){flex-wrap:wrap!important;gap:6px 12px!important}.mb-complete-menu a{max-width:100%}}
 .mb-extra-menu{display:flex;justify-content:center;align-items:center;padding:12px 18px;border-block:1px solid #c8bfb2;background:#f4efe6;font:600 .85rem/1.5 Arial,sans-serif}.mb-extra-menu a{color:#191a18;text-decoration:none}.mb-extra-menu a:hover{color:#a12c23;text-decoration:underline}
+
+/* Accessible action contrast */
+body.mb-books-editorial main#contenuto .unified-book .unified-info .unified-links a.unified-primary,body.mb-school-editorial.school-catalog-unified main#contenuto #courses .course-body a.cta{color:#fff!important;-webkit-text-fill-color:#fff!important;background:#a12c23!important}
