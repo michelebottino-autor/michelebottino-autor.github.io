@@ -1,0 +1,16 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const base='https://michelebottino.it';
+const catalogs={it:'articoli/index.html',en:'en/articles/index.html',de:'de/artikel/index.html',es:'es/articulos/index.html'};
+const attr=(t,k)=>t?.match(new RegExp('(?:^|\\s)'+k+'=["\\x27]([^"\\x27]*)["\\x27]','i'))?.[1]||null;
+const plain=s=>s.replace(/<[^>]*>/g,'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&nbsp;/g,' ').trim();
+const read=f=>fs.readFileSync(path.join(root,f),'utf8');
+const errors=[],warnings=[],works={};
+function local(u){if(!u||!u.startsWith('/')||u.startsWith('//'))return null;const p=new URL(u,base).pathname;return p.slice(1)+(p.endsWith('/')?'index.html':'');}
+function inspect(u){const f=local(u);if(!f||!fs.existsSync(path.join(root,f)))return null;const h=read(f),tags=[...h.matchAll(/<(?:meta|link)\b[^>]*>/gi)].map(x=>x[0]);return {canonical:attr(tags.find(t=>attr(t,'rel')==='canonical'),'href'),noindex:tags.some(t=>['robots','googlebot'].includes(attr(t,'name'))&&/noindex/i.test(attr(t,'content')||'')),published:attr(tags.find(t=>attr(t,'property')==='article:published_time'),'content')};}
+function link(b,cls){return attr([...b.matchAll(/<a\b[^>]*>/gi)].map(x=>x[0]).find(t=>(attr(t,'class')||'').split(/\s+/).includes(cls)),'href');}
+for(const [lang,file] of Object.entries(catalogs)){const seen=new Set;for(const m of read(file).matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/gi)){const id=attr(m[1],'data-publication-id');if(!id)continue;if(!/^MB-\d{3}$/.test(id)||seen.has(id)){errors.push(lang+': invalid or duplicate '+id);continue;}seen.add(id);const b=m[2],title=plain(b.match(/<h[23]\b[^>]*class="[^"]*mb-balanced-title[^"]*"[^>]*>([\s\S]*?)<\/h[23]>/i)?.[1]||'');const url=link(b,'mb-balanced-open'),story=link(b,'mb-balanced-story'),cover=attr(b.match(/<img\b[^>]*>/i)?.[0],'src'),status=attr(m[1],'data-publication-status');const meta=inspect(url);if(!title)errors.push(lang+' '+id+': missing title');if(!meta){if(status==='in-review'&&!url)warnings.push(lang+' '+id+': intentionally pending review');else errors.push(lang+' '+id+': missing investigation');}if(story&&!inspect(story))errors.push(lang+' '+id+': missing story');if(!local(cover)||!fs.existsSync(path.join(root,local(cover))))errors.push(lang+' '+id+': missing cover');if(meta&&!meta.noindex&&meta.canonical!==base+url)errors.push(lang+' '+id+': canonical mismatch');(works[id]??={})[lang]={title,url,story,cover,catalogStatus:status,indexable:meta?!meta.noindex:null,published:meta?.published||null};}}
+const entries=Object.entries(works).sort(([a],[b])=>a.localeCompare(b)).map(([id,editions])=>{for(const l of Object.keys(catalogs))if(!editions[l])warnings.push(id+': absent '+l);return {id,editions};});
+const report={schema:1,source:'Existing HTML catalogs; derived read-only inventory',works:entries,counts:Object.fromEntries(Object.keys(catalogs).map(l=>[l,entries.filter(w=>w.editions[l]).length])),errors,warnings};
+console.log(JSON.stringify(report,null,2));if(errors.length)process.exitCode=1;
