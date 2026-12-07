@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "mode": "check",
+  "before": {
+    "works": 17,
+    "editions": {
+      "it": 17,
+      "en": 16,
+      "de": 16,
+      "es": 16
+    },
+    "sitemap": 395,
+    "feeds": {
+      "it": {
+        "entries": 17,
+        "missing": [],
+        "unexpected": []
+      },
+      "en": {
+        "entries": 15,
+        "missing": [],
+        "unexpected": []
+      },
+      "de": {
+        "entries": 15,
+        "missing": [],
+        "unexpected": []
+      },
+      "es": {
+        "entries": 15,
+        "missing": [],
+        "unexpected": []
+      }
+    },
+    "errors": [],
+    "warnings": [
+      "en MB-014: intentionally pending review",
+      "de MB-014: intentionally pending review",
+      "es MB-014: intentionally pending review",
+      "MB-017: absent en",
+      "MB-017: absent de",
+      "MB-017: absent es"
+    ],
+    "seoIssues": {
+      "duplicateTitleGroups": 0,
+      "duplicateDescriptionGroups": 0,
+      "missingAlternates": 0,
+      "nonreciprocal": 0
+    }
+  }
+}
