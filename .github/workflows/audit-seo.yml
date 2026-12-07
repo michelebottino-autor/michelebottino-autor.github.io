@@ -195,8 +195,73 @@ jobs:
           git push origin "HEAD:refs/heads/nexus/releases/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
           echo "Checkpoint: nexus/releases/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" >> "$GITHUB_STEP_SUMMARY"
 
-  release:
+  recovery-test:
     needs: [audit, archive]
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archived release
+        uses: actions/checkout@v4
+        with:
+          ref: nexus/releases/${{ github.run_id }}-${{ github.run_attempt }}
+          persist-credentials: false
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Revalidate recovered source
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/nexus.cjs check > "$RUNNER_TEMP/recovered.json"
+          cmp "$RUNNER_TEMP/recovered.json" ".github/nexus-history/$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.json"
+          python scripts/audit_site.py
+          node .github/scripts/test-adc-public-search.cjs
+          node .github/scripts/check-adc-gallery-assets.mjs
+          node --check analytics-consenso.js
+          node --check sw.js
+          node --check pwa-init.js
+          python -m json.tool manifest.webmanifest > /dev/null
+          test -z "$(git status --porcelain --untracked-files=no)"
+          echo "Recovered and validated $(git rev-parse HEAD)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Download original validated Pages artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          path: ${{ runner.temp }}/original-package
+      - name: Verify recovered files byte for byte
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, os, pathlib, subprocess, tarfile
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          excluded = {'.github', '.gitignore', 'AGENTS.md', 'scripts', 'tests', 'supabase'}
+          expected = {}
+          for name in filter(None, subprocess.check_output(['git','ls-files','-z']).decode().split('\0')):
+              p = pathlib.Path(name)
+              if p.parts[0] in excluded or p.parts[0].startswith('.'):
+                  continue
+              expected[name] = hashlib.file_digest(p.open('rb'), 'sha256').hexdigest()
+          actual = {}
+          with tarfile.open(root/'original-package'/'artifact.tar') as archive:
+              for item in archive:
+                  if item.isdir():
+                      continue
+                  if not item.isfile():
+                      raise SystemExit('Unexpected archive entry')
+                  name = item.name.removeprefix('./')
+                  if name in actual:
+                      raise SystemExit('Duplicate archive entry')
+                  with archive.extractfile(item) as stream:
+                      actual[name] = hashlib.file_digest(stream, 'sha256').hexdigest()
+          if expected != actual:
+              raise SystemExit('Recovered package differs: ' + str(sorted(set(expected)^set(actual))[:20]))
+          print('Byte-identical recovered package:', len(actual), 'files')
+          PY
+
+  release:
+    needs: [audit, archive, recovery-test]
     if: github.ref == 'refs/heads/main' && vars.NEXUS_PUBLISH_ENABLED == 'true' && (github.event_name != 'workflow_dispatch' || inputs.publish)
     runs-on: ubuntu-latest
     permissions:
