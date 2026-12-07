@@ -17,6 +17,11 @@ on:
       - 'adc/chiese/schede/maria-santissima-annunziata/galleria/**'
       - '.github/scripts/check-adc-gallery-assets.mjs'
       - 'scripts/audit_site.py'
+      - 'scripts/nexus*.cjs'
+      - 'articoli/feed.xml'
+      - 'en/articles/feed.xml'
+      - 'de/artikel/feed.xml'
+      - 'es/articulos/feed.xml'
       - 'analytics-consenso.js'
       - 'sw.js'
       - 'pwa-init.js'
@@ -32,6 +37,18 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Run NEXUS diagnostics
+        shell: bash
+        run: |
+          set -o pipefail
+          node scripts/nexus.cjs check | tee nexus-report.json
+      - name: Save NEXUS report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-report
+          path: nexus-report.json
+          if-no-files-found: warn
       - name: Configure Python
         uses: actions/setup-python@v5
         with:
