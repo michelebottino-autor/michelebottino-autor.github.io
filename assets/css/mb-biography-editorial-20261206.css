@@ -49,3 +49,10 @@ body.mb-bio-editorial main#contenuto .info-grid .info-box .section-link{margin-t
 body.mb-bio-editorial main :is(.prose section,.section>.wrap){padding-block:20px!important}
 @media(min-width:1000px){body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box{display:grid!important;grid-template-columns:minmax(200px,1fr) minmax(0,2.3fr);column-gap:32px;align-items:start}body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box>h2{grid-column:1;grid-row:1/span 12;margin:0!important}body.mb-bio-editorial main#contenuto>section.container[aria-labelledby]>.content-box>p{grid-column:2}}
 @media(max-width:720px){body.mb-bio-editorial main#contenuto>section.container{padding:20px 0!important}body.mb-bio-editorial main#contenuto .mockup-hero__visual img{max-height:250px!important}}
+
+/* English biography portrait and consistent responsive introductory layout. */
+body.mb-bio-editorial main#main>.mb-bio-intro{display:grid!important;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)!important;align-items:center!important;gap:clamp(20px,4vw,48px)!important}
+body.mb-bio-editorial main#main>.mb-bio-intro>.wrap{width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+body.mb-bio-editorial main#main>.mb-bio-intro>.mb-bio-portrait{background:transparent!important;display:flex;justify-content:center;align-items:end}
+body.mb-bio-editorial main#main>.mb-bio-intro>.mb-bio-portrait img{width:auto!important;max-width:100%!important;max-height:340px!important}
+@media(max-width:720px){body.mb-bio-editorial main#main>.mb-bio-intro{grid-template-columns:minmax(0,1fr)!important}body.mb-bio-editorial main#main>.mb-bio-intro>.mb-bio-portrait img{max-height:250px!important}}
