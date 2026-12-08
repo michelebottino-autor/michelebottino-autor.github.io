@@ -87,11 +87,18 @@ def build():
             raise ValueError(f"Incomplete article card: {c}")
         url = urljoin(BASE, c["href"])
         u = urlsplit(url)
-        if u.netloc != urlsplit(BASE).netloc or not u.path.startswith("/articoli/") or u.query or u.fragment or url in seen:
+        if u.netloc != urlsplit(BASE).netloc or u.query or u.fragment or url in seen:
             raise ValueError(f"Invalid or duplicate article URL: {url}")
+        if u.path.startswith("/articoli/"):
+            section = ROOT / "articoli"
+            path = (ROOT / u.path.lstrip("/") / "index.html").resolve()
+        elif u.path.startswith("/pubblicazioni-ricerca/") and u.path.endswith(".html"):
+            section = ROOT / "pubblicazioni-ricerca"
+            path = (ROOT / u.path.lstrip("/")).resolve()
+        else:
+            raise ValueError(f"Invalid article URL: {url}")
         seen.add(url)
-        path = (ROOT / u.path.lstrip("/") / "index.html").resolve()
-        if not path.is_relative_to(ROOT / "articoli") or not path.is_file():
+        if not path.is_relative_to(section) or not path.is_file():
             raise ValueError(f"Missing article: {url}")
         item = ET.SubElement(channel, "item")
         ET.SubElement(item, "title").text = c["title"]
