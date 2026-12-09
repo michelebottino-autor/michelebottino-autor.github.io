@@ -113,3 +113,37 @@
   };
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* mb-public-analytics-v1: aggregate, consent-limited GA4 snapshot; no tracking. */
+(function(){
+  'use strict';
+  if(/^\/adc(?:\/|$)/.test(location.pathname))return;
+  async function init(){
+    const footer=document.querySelector('footer.mb-final-footer');
+    if(!footer||document.getElementById('mb-public-analytics'))return;
+    try{
+      const response=await fetch('/assets/data/mb-public-analytics.json',{cache:'no-cache'});
+      if(!response.ok)return;
+      const d=await response.json();
+      if(d.schema!==1||!Number.isSafeInteger(d.views?.author)||!Number.isSafeInteger(d.views?.adc)||!Number.isSafeInteger(d.views?.total)||d.views.author+d.views.adc!==d.views.total||!/^\d{4}-\d{2}-\d{2}$/.test(d.through))return;
+      const fmt=new Intl.NumberFormat('it-IT');
+      const date=d.through.split('-').reverse().join('/');
+      const section=document.createElement('section');
+      section.id='mb-public-analytics';
+      section.setAttribute('aria-label','Visualizzazioni registrate');
+      section.style.cssText='max-width:1320px;margin:16px auto 0;padding:12px 0;border-top:1px solid #827a70;display:flex;flex-wrap:wrap;gap:8px 24px;font:400 .86rem/1.5 Arial,sans-serif;color:inherit';
+      const metric=(label,value)=>{const span=document.createElement('span');const b=document.createElement('strong');b.textContent=fmt.format(value);span.append(label+' ',b);return span};
+      section.append(metric('Visualizzazioni sito autore:',d.views.author),metric('Archivio ADC:',d.views.adc),metric('Totale:',d.views.total));
+      const note=document.createElement('small');note.style.cssText='display:block;flex-basis:100%;font-size:.76rem;opacity:.85';note.textContent='GA4 · dal 10/10/2026 al '+date+' · rilevazioni con consenso, inclusi eventuali accessi tecnici.';
+      section.append(note);
+      const signature=footer.querySelector('.aegis-footer-signature');if(signature)signature.before(section);else footer.append(section);
+      const path=location.pathname.replace(/\/index\.html$/,'/');
+      if(/^\/(?:articoli|pubblicazioni-ricerca)\/.+/.test(path)&&Number.isSafeInteger(d.pages?.[path])){
+        const main=document.querySelector('main');const h=main?.querySelector('h1');
+        if(h){const p=document.createElement('p');p.className='mb-public-page-views';p.style.cssText='font:400 .82rem/1.5 Arial,sans-serif;margin:8px 0;color:inherit';p.textContent='Visualizzazioni registrate: '+fmt.format(d.pages[path])+' · al '+date;h.after(p)}
+      }
+    }catch(_){/* Do not invent counts if the source cannot be read. */}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
