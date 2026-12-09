@@ -147,3 +147,36 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+
+/* mb-christmas-2026: temporary seasonal presentation, no tracking or external assets. */
+(function(){
+  'use strict';
+  const date=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  if(date<'2026-12-09'||date>='2027-01-07'||/^\/adc(?:\/|$)/.test(location.pathname))return;
+  function decorate(){
+    if(document.getElementById('mb-christmas-2026'))return;
+    const header=document.querySelector('header.shell,header');
+    if(!header)return;
+    const lang=(document.documentElement.lang||'it').toLowerCase().split('-')[0];
+    const messages={
+      it:['Buone feste','Un augurio di serenità e di pace a tutti i lettori.'],
+      en:['Season’s greetings','Wishing all readers peace and serenity.'],
+      de:['Frohe Festtage','Allen Leserinnen und Lesern wünsche ich Frieden und besinnliche Feiertage.'],
+      es:['Felices fiestas','Un deseo de serenidad y paz para todos los lectores.']
+    };
+    const [title,body]=messages[lang]||messages.it;
+    const banner=document.createElement('div');
+    banner.id='mb-christmas-2026';
+    banner.style.cssText='box-sizing:border-box;max-width:100%;margin:12px 0;padding:12px 16px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 16px;text-align:center;border:1px solid #bca371;border-top:3px solid #a68b55;background:#243a32;color:#fff4d8;font:400 .9rem/1.5 Georgia,serif';
+    const ornament=document.createElement('span');ornament.setAttribute('aria-hidden','true');ornament.style.cssText='color:#e6c77e;letter-spacing:.3em;font-size:1.15rem';ornament.textContent='✦ ❄ ✦';
+    const greeting=document.createElement('strong');greeting.textContent=title;greeting.style.cssText='color:#fff4d8;font-size:1.15rem;letter-spacing:.02em';
+    banner.append(ornament,greeting);
+    if(/^\/(?:(?:en|de|es)\/)?(?:index\.html)?$/.test(location.pathname)){
+      const message=document.createElement('span');message.textContent=body;message.style.cssText='flex-basis:100%;color:#fff4d8';banner.append(message);
+    }
+    const nav=header.querySelector('nav.mb-complete-menu,nav');
+    if(nav)nav.after(banner);else header.append(banner);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',decorate,{once:true});else decorate();
+})();
