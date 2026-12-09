@@ -132,10 +132,10 @@
       const section=document.createElement('section');
       section.id='mb-public-analytics';
       section.setAttribute('aria-label','Visualizzazioni registrate');
-      section.style.cssText='max-width:1320px;margin:16px auto 0;padding:12px 0;border-top:1px solid #827a70;display:flex;flex-wrap:wrap;gap:8px 24px;font:400 .86rem/1.5 Arial,sans-serif;color:inherit';
-      const metric=(label,value)=>{const span=document.createElement('span');const b=document.createElement('strong');b.textContent=fmt.format(value);span.append(label+' ',b);return span};
-      section.append(metric('Visualizzazioni sito autore:',d.views.author),metric('Archivio ADC:',d.views.adc),metric('Totale:',d.views.total));
-      const note=document.createElement('small');note.style.cssText='display:block;flex-basis:100%;font-size:.76rem;opacity:.85';note.textContent='GA4 · dal 10/10/2026 al '+date+' · rilevazioni con consenso, inclusi eventuali accessi tecnici.';
+      section.style.cssText='max-width:1320px;margin:16px auto 0;padding:16px 0;border-top:1px solid #827a70;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;text-align:center;font:400 .86rem/1.5 Arial,sans-serif;color:inherit';
+      const metric=(label,value,total=false)=>{const box=document.createElement('div');box.style.cssText=total?'grid-column:1/-1;padding-bottom:12px;border-bottom:1px solid #827a70':'min-width:0';const title=document.createElement('span');title.style.cssText='display:block;font-size:.78rem;line-height:1.4';title.textContent=label;const number=document.createElement('strong');number.style.cssText='display:block;font-size:'+(total?'2rem':'1.35rem')+';line-height:1.25;font-variant-numeric:tabular-nums';number.textContent=String(value).replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.');box.append(title,number);return box};
+      section.append(metric('Visualizzazioni complessive',d.views.total,true),metric('Sito autore',d.views.author),metric('Archivio ADC',d.views.adc));
+      const note=document.createElement('small');note.style.cssText='grid-column:1/-1;font-size:.76rem;opacity:.85';note.textContent='GA4 · 10/10/2026 – '+date+' · rilevazioni con consenso; possibili accessi tecnici.';
       section.append(note);
       const signature=footer.querySelector('.aegis-footer-signature');if(signature)signature.before(section);else footer.append(section);
       const path=location.pathname.replace(/\/index\.html$/,'/');
