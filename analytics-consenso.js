@@ -67,7 +67,7 @@ window.MB_ANALYTICS_ID = "G-5MVH0PN6E5";
     document.body.appendChild(d);
   }
   function preferenceControl(){
-    const b=document.createElement('button');b.type='button';b.textContent='Statistiche';
+    const b=document.createElement('button');b.type='button';b.textContent='Preferenze statistiche';
     b.setAttribute('aria-label','Preferenze statistiche: modifica il consenso');
     b.style.cssText='position:static!important;inset:auto!important;display:inline-flex!important;align-items:center;min-height:44px;background:#fffaf1;color:#29251f;border:1px solid #aa9275;border-radius:4px;padding:8px 12px;margin:12px 16px;font:12px system-ui,sans-serif;cursor:pointer;max-width:100%;box-shadow:none';b.className='mb-preferences-control';
     b.addEventListener('click',()=>{if(window.__mbAnalyticsLoaded){safeSet('');window['ga-disable-'+id]=true;location.reload();return;}safeSet('');const d=document.getElementById('mb-consent');if(d)d.remove();banner();});
