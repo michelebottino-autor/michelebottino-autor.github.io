@@ -1,2 +1,46 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Michele Bottino — L’uomo e il suo tempo</title><link>https://michelebottino.it/saggi/</link><description>Collana saggistica di Michele Bottino.</description><language>it-IT</language><atom:link href="https://michelebottino.it/saggi/feed.xml" rel="self" type="application/rss+xml"/><item><title>La necessità di scrivere — La letteratura come forma di conoscenza</title><link>https://michelebottino.it/saggi/necessita-di-scrivere/</link><guid isPermaLink="true">https://michelebottino.it/saggi/necessita-di-scrivere/</guid><description>Una riflessione sulla scrittura, sulla costruzione narrativa e sulla letteratura come esperienza di conoscenza.</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Saggi</category><enclosure url="https://michelebottino.it/saggi/necessita-di-scrivere/la-necessita-di-scrivere.pdf" length="132592" type="application/pdf"/></item><item><title>Il potere senza volto — Le forme invisibili dell’autorità contemporanea</title><link>https://michelebottino.it/saggi/potere-senza-volto/</link><guid isPermaLink="true">https://michelebottino.it/saggi/potere-senza-volto/</guid><description>Una riflessione sulla dispersione della responsabilità, sulle procedure e sulle forme contemporanee dell’autorità.</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Saggi</category><enclosure url="https://michelebottino.it/saggi/potere-senza-volto/il-potere-senza-volto.pdf" length="134432" type="application/pdf"/></item><item><title>L’illusione della libertà — L’individuo nella società del condizionamento</title><link>https://michelebottino.it/saggi/illusione-della-liberta/</link><guid isPermaLink="true">https://michelebottino.it/saggi/illusione-della-liberta/</guid><description>Una riflessione sulla formazione dei desideri, il prezzo dell’appartenenza e le condizioni concrete dell’autonomia personale.</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Saggi</category><enclosure url="https://michelebottino.it/saggi/illusione-della-liberta/l-illusione-della-liberta.pdf" length="128958" type="application/pdf"/></item><item><title>La verità e il documento — I limiti della conoscenza storica</title><link>https://michelebottino.it/saggi/verita-e-documento/</link><guid isPermaLink="true">https://michelebottino.it/saggi/verita-e-documento/</guid><description>Una riflessione sul valore delle testimonianze, sui limiti delle fonti e sulla responsabilità di chi racconta il passato.</description><pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate><category>Saggi</category><enclosure url="https://michelebottino.it/saggi/verita-e-documento/la-verita-e-il-documento.pdf" length="152884" type="application/pdf"/></item></channel></rss>
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Michele Bottino — L’uomo e il suo tempo</title>
+    <link>https://michelebottino.it/saggi/</link>
+    <description>Collana saggistica di Michele Bottino.</description>
+    <language>it-IT</language>
+    <atom:link href="https://michelebottino.it/saggi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La necessità di scrivere — La letteratura come forma di conoscenza</title>
+      <link>https://michelebottino.it/saggi/necessita-di-scrivere/</link>
+      <guid isPermaLink="true">https://michelebottino.it/saggi/necessita-di-scrivere/</guid>
+      <description>Una riflessione sulla scrittura, sulla costruzione narrativa e sulla letteratura come esperienza di conoscenza.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Saggi</category>
+      <enclosure url="https://michelebottino.it/saggi/necessita-di-scrivere/la-necessita-di-scrivere.pdf" length="132592" type="application/pdf" />
+    </item>
+    <item>
+      <title>Il potere senza volto — Le forme invisibili dell’autorità contemporanea</title>
+      <link>https://michelebottino.it/saggi/potere-senza-volto/</link>
+      <guid isPermaLink="true">https://michelebottino.it/saggi/potere-senza-volto/</guid>
+      <description>Una riflessione sulla dispersione della responsabilità, sulle procedure e sulle forme contemporanee dell’autorità.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Saggi</category>
+      <enclosure url="https://michelebottino.it/saggi/potere-senza-volto/il-potere-senza-volto.pdf" length="148972" type="application/pdf" />
+    </item>
+    <item>
+      <title>L’illusione della libertà — L’individuo nella società del condizionamento</title>
+      <link>https://michelebottino.it/saggi/illusione-della-liberta/</link>
+      <guid isPermaLink="true">https://michelebottino.it/saggi/illusione-della-liberta/</guid>
+      <description>Una riflessione sulla formazione dei desideri, il prezzo dell’appartenenza e le condizioni concrete dell’autonomia personale.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Saggi</category>
+      <enclosure url="https://michelebottino.it/saggi/illusione-della-liberta/l-illusione-della-liberta.pdf" length="150822" type="application/pdf" />
+    </item>
+    <item>
+      <title>La verità e il documento — I limiti della conoscenza storica</title>
+      <link>https://michelebottino.it/saggi/verita-e-documento/</link>
+      <guid isPermaLink="true">https://michelebottino.it/saggi/verita-e-documento/</guid>
+      <description>Una riflessione sul valore delle testimonianze, sui limiti delle fonti e sulla responsabilità di chi racconta il passato.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Saggi</category>
+      <enclosure url="https://michelebottino.it/saggi/verita-e-documento/la-verita-e-il-documento.pdf" length="170710" type="application/pdf" />
+    </item>
+  </channel>
+</rss>
