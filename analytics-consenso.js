@@ -99,8 +99,9 @@ window.MB_ANALYTICS_ID = "G-5MVH0PN6E5";
       link.rel='manifest';link.href='/manifest.webmanifest';
       document.head.appendChild(link);
     }
-    if('serviceWorker' in navigator && location.protocol==='https:'){
-      window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}),{once:true});
+    if('serviceWorker' in navigator && location.protocol==='https:' && !/^\/adc(?:\/|$)/.test(location.pathname)){
+      const register=()=>{if(!window.__mbServiceWorkerRegistration){window.__mbServiceWorkerRegistration=navigator.serviceWorker.register('/sw.js').catch(()=>{delete window.__mbServiceWorkerRegistration})}return window.__mbServiceWorkerRegistration};
+      if(document.readyState==='complete')register();else window.addEventListener('load',register,{once:true});
     }
   }
   function normalizeFooterAccessibleName(){
