@@ -1,5 +1,6 @@
 /* App installabile Michele Bottino: rete prioritaria, archivio pubblico offline. ADC ha un'app separata. */
-const CACHE='mb-static-v30-20261207-responsive';
+const CACHE='mb-static-v31-20261209-navigation';
+const freshAssets=new Set(['/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
 const CORE=['/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
 const MAX_PAGES=35;
 const MAX_ASSETS=100;
@@ -36,7 +37,7 @@ self.addEventListener('fetch',event=>{
   if(req.mode==='navigate'){
     event.respondWith((async()=>{
       try{
-        const response=await fetch(req);
+        const response=await fetch(req,{cache:'no-cache'});
         if(response.ok&&response.type==='basic'&&publicPage(url)){
           const cache=await caches.open(CACHE);
           const key=url.pathname;
@@ -56,7 +57,7 @@ self.addEventListener('fetch',event=>{
     return;
   }
   if(!staticAsset(url)||url.pathname.startsWith('/contatti/'))return;
-  event.respondWith(fetch(req).then(response=>{
+  event.respondWith(fetch(req,freshAssets.has(url.pathname)?{cache:'no-cache'}:{}).then(response=>{
     if(response.ok&&response.type==='basic'){
       const copy=response.clone();
       event.waitUntil(caches.open(CACHE).then(async cache=>{
