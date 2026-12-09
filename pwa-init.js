@@ -228,7 +228,7 @@
       section.append(grid);
     }
     const all=link(labels[5],'/opere/');all.className='mb-gift-all';section.append(all,el('small',labels[6]));
-    if(home){const shell=main.querySelector('.shell');(shell||main).prepend(section)}else if(catalog){main.prepend(section)}else{main.append(section)}
+    if(home){const shelf=main.querySelector('#opere .shelf');if(shelf){shelf.replaceWith(section)}else{const shell=main.querySelector('.shell');(shell||main).prepend(section)}}else if(catalog){main.prepend(section)}else{main.append(section)}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
