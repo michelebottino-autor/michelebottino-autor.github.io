@@ -1,7 +1,7 @@
 /* App installabile Michele Bottino: rete prioritaria, archivio pubblico offline. ADC ha un'app separata. */
-const CACHE='mb-static-v31-20261209-navigation';
-const freshAssets=new Set(['/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
-const CORE=['/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
+const CACHE='mb-static-v32-20261209-shared';
+const freshAssets=new Set(['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
+const CORE=['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
 const MAX_PAGES=35;
 const MAX_ASSETS=100;
 const suspendedPaths=new Set(["/articoli/erba/","/articoli/yara/","/articoli/montagnareale/","/articoli/contessa-carini/","/articoli/jack-lo-squartatore/","/en/articoli/erba/","/en/articoli/yara/","/en/articoli/montagnareale/","/en/articoli/contessa-carini/","/en/articoli/jack-lo-squartatore/","/de/articoli/erba/","/de/articoli/yara/","/de/articoli/montagnareale/","/de/articoli/contessa-carini/","/de/articoli/jack-lo-squartatore/","/es/articoli/erba/","/es/articoli/yara/","/es/articoli/montagnareale/","/es/articoli/contessa-carini/","/es/articoli/jack-lo-squartatore/"]);
@@ -29,7 +29,7 @@ self.addEventListener('fetch',event=>{
   if(req.method!=='GET')return;
   const url=new URL(req.url);
   if(url.origin!==self.location.origin)return;
-  if(url.pathname.startsWith('/adc/'))return;
+  if(url.pathname==='/adc'||url.pathname.startsWith('/adc/'))return;
   if(req.mode==='navigate'&&isSuspended(url)){
     event.respondWith(fetch(req,{cache:'reload'}).catch(()=>caches.match('/offline.html').then(r=>r||Response.error())));
     return;
@@ -67,5 +67,5 @@ self.addEventListener('fetch',event=>{
       }));
     }
     return response;
-  }).catch(()=>caches.match(req)));
+  }).catch(async()=>{const cache=await caches.open(CACHE);return (await cache.match(req))||Response.error()}));
 });
