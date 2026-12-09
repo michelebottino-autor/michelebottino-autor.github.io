@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   // Non collegare l'Archivio ADC alla PWA del sito personale.
-  if(location.pathname.startsWith('/adc/')){
+  if(/^\/adc(?:\/|$)/.test(location.pathname)){
     if(!document.querySelector('script[data-adc-app-init]')){
       const app=document.createElement('script');
       app.src='/adc/app-init.js';app.defer=true;app.dataset.adcAppInit='true';
@@ -46,7 +46,7 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addInstallLink,{once:true});
   else addInstallLink();
   if('serviceWorker' in navigator&&location.protocol==='https:'){
-    const register=()=>navigator.serviceWorker.register('/sw.js').catch(err=>console.warn('PWA service worker:',err));
+    const register=()=>{if(!window.__mbServiceWorkerRegistration){window.__mbServiceWorkerRegistration=navigator.serviceWorker.register('/sw.js').catch(err=>{delete window.__mbServiceWorkerRegistration;console.warn('PWA service worker:',err)})}return window.__mbServiceWorkerRegistration};
     if(document.readyState==='complete')register();
     else window.addEventListener('load',register,{once:true});
   }
