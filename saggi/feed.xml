@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
   <channel>
     <title>Michele Bottino — L’uomo e il suo tempo</title>
@@ -6,6 +6,15 @@
     <description>Collana saggistica di Michele Bottino.</description>
     <language>it-IT</language>
     <atom:link href="https://michelebottino.it/saggi/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La verità della finzione — La conoscenza dell&#x27;uomo attraverso il romanzo</title>
+      <link>https://michelebottino.it/saggi/verita-della-finzione/</link>
+      <guid isPermaLink="true">https://michelebottino.it/saggi/verita-della-finzione/</guid>
+      <description>Una riflessione sulla conoscenza attraverso la lettura, sulla credibilità narrativa e sui limiti della finzione.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Saggi</category>
+      <enclosure url="https://michelebottino.it/saggi/verita-della-finzione/la-verita-della-finzione.pdf" length="153206" type="application/pdf" />
+    </item>
     <item>
       <title>La necessità di scrivere — La letteratura come forma di conoscenza</title>
       <link>https://michelebottino.it/saggi/necessita-di-scrivere/</link>
