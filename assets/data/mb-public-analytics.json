@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "source": "Google Analytics 4 — rilevazioni con consenso",
+  "start": "2026-10-10",
+  "through": "2026-12-08",
+  "views": {
+    "total": 2865,
+    "author": 1622,
+    "adc": 1243
+  },
+  "pages": {
+    "/articoli/": 347,
+    "/articoli/denise/": 23,
+    "/articoli/angela-celentano/": 22,
+    "/articoli/contessa-carini/": 22,
+    "/articoli/erba/": 16,
+    "/articoli/garlasco/": 15,
+    "/articoli/cristina-golinucci/": 15,
+    "/articoli/riposto-noemi-impellizzeri/": 14,
+    "/articoli/avetrana/": 8,
+    "/articoli/orlandi/": 7,
+    "/articoli/jack-lo-squartatore/storia-dei-fatti/": 9,
+    "/articoli/montagnareale/": 3,
+    "/articoli/cogne/": 5,
+    "/articoli/mostro-di-firenze/": 2,
+    "/articoli/yara/": 2,
+    "/articoli/cristina-golinucci/narrazione/": 2,
+    "/articoli/jack-lo-squartatore/": 3,
+    "/articoli/cogne/narrazione/": 1,
+    "/articoli/contessa-carini/storia-dei-fatti/": 2,
+    "/articoli/montagnareale/narrazione/": 1,
+    "/articoli/riposto-noemi-impellizzeri/narrazione/": 1
+  }
+}
