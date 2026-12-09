@@ -23,7 +23,7 @@ window.MB_ANALYTICS_ID = "G-5MVH0PN6E5";
   /* Eventi aggregati di usabilità: nessun testo libero, URL completo o identificativo personale. */
   function trackUsage(eventName,detail){
     if(safeGet()!=='yes'||!window.__mbAnalyticsLoaded||typeof window.gtag!=='function')return;
-    const allowed=['adc_search','adc_navigation','adc_widget','site_navigation'];
+    const allowed=['adc_search','adc_navigation','adc_widget','site_navigation','essay_action'];
     if(!allowed.includes(eventName))return;
     window.gtag('event',eventName,{section:detail.section||'site',action_type:detail.action||'open',destination:detail.destination||'other'});
   }
@@ -36,10 +36,16 @@ window.MB_ANALYTICS_ID = "G-5MVH0PN6E5";
     if(path.startsWith('/adc/'))return 'adc_other';
     if(path.startsWith('/articoli/'))return 'articles';
     if(path.startsWith('/opere/'))return 'books';
+    if(path.startsWith('/saggi/'))return 'essays';
     return 'author_site';
   }
   function usageTracking(){
     document.addEventListener('click',e=>{
+      const essay=e.target.closest('[data-essay-action]');
+      if(essay&&location.pathname.startsWith('/saggi/')){
+        const action=essay.dataset.essayAction,destination=essay.dataset.essayDestination;
+        if(['download','share','citation','discussion'].includes(action)&&['pdf','whatsapp','facebook','linkedin','email','copy_link','native','copy_citation','contact'].includes(destination))trackUsage('essay_action',{section:'essays',action,destination});
+      }
       const a=e.target.closest('a[href]');
       if(!a)return;
       let dest;try{dest=new URL(a.href,location.href)}catch(err){return}

@@ -232,3 +232,6 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Saggi: accesso alla collana italiana nelle navigazioni esistenti, escluso ADC. */
+(function(){'use strict';if(/^\/adc(?:\/|$)/.test(location.pathname))return;function addEssayNav(){const lang=(document.documentElement.lang||'it').split('-')[0];const label=({it:'Saggi',en:'Essays (IT)',de:'Essays (IT)',es:'Ensayos (IT)'})[lang]||'Saggi';const bookPaths=['/opere/','/en/books/','/de/werke/','/es/obras/'];document.querySelectorAll('nav.mb-complete-menu').forEach(nav=>{if(nav.querySelector('a[href="/saggi/"]'))return;const existing=[...nav.querySelectorAll('a[href]')].find(a=>{try{return bookPaths.includes(new URL(a.href,location.href).pathname)}catch(e){return false}});if(!existing)return;const a=document.createElement('a');a.href='/saggi/';a.hreflang='it';a.textContent=label;if(location.pathname.startsWith('/saggi/'))a.setAttribute('aria-current','page');existing.after(a)})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',addEssayNav,{once:true});else addEssayNav()})();
