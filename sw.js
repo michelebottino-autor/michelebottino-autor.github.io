@@ -1,5 +1,5 @@
 /* App installabile Michele Bottino: rete prioritaria, archivio pubblico offline. ADC ha un'app separata. */
-const CACHE='mb-static-v32-20261209-shared';
+const CACHE='mb-static-v33-20261210-contrast';
 const freshAssets=new Set(['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
 const CORE=['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
 const MAX_PAGES=35;
