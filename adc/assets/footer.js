@@ -19,7 +19,7 @@
  </div>
  <details class="adc-lux-footer-more"><summary>Altri collegamenti e informazioni legali</summary>
   <div class="adc-lux-footer-extra">
-   <a href="/adc/storia-per-tutti/">Storia di Calatabiano</a><a href="/adc/mediateca/">Mediateca</a><a href="/adc/materiali-patrimonio/">Patrimonio documentale</a><a href="/metodo/">Metodo di ricerca</a><a href="/">Sito dell'autore</a><a href="/privacy/">Privacy</a><a href="/accessibilita/">Accessibilità</a><a href="/cookie/">Cookie e statistiche</a><a href="/disclaimer/">Disclaimer</a><a href="/installa/">Installa il sito</a><a href="https://dark-aronte.github.io/aegis-system/" rel="noopener noreferrer">Integrità digitale · ARONTE AEGIS</a>
+   <a href="/adc/storia-per-tutti/">Storia di Calatabiano</a><a href="/adc/mediateca/">Mediateca</a><a href="/adc/materiali-patrimonio/">Patrimonio documentale</a><a href="/metodo/">Metodo di ricerca</a><a href="/">Sito dell'autore</a><a href="/privacy/">Privacy</a><a href="/accessibilita/">Accessibilità</a><a href="/cookie/">Cookie e statistiche</a><a href="/disclaimer/">Disclaimer</a><a href="/installa/">Installa il sito</a><span>Integrità digitale · ARONTE AEGIS</span>
 <section class="adc-footer-tutela" id="tutela-persone-fonti" aria-labelledby="adc-footer-tutela-title"><h2 id="adc-footer-tutela-title">Fonti, rettifiche e tutela</h2><p>L’Archivio distingue i fatti documentati dalle interpretazioni e dalle questioni aperte. Per segnalare errori, problemi di attribuzione o diritti di riproduzione consulta la <a href="/rettifiche-e-diritti/">pagina dedicata alle rettifiche</a>. Il canale riservato non è ancora attivo: non inserire dati personali nei commenti pubblici.</p></section>
   </div>
  </details>
