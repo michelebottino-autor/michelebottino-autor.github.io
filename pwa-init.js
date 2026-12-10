@@ -135,7 +135,7 @@
       section.style.cssText='max-width:1320px;margin:16px auto 0;padding:16px 0;border-top:1px solid #827a70;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 8px;text-align:center;font:400 .86rem/1.5 Arial,sans-serif;color:inherit';
       const metric=(label,value,total=false)=>{const box=document.createElement('div');box.style.cssText=total?'grid-column:1/-1;padding-bottom:12px;border-bottom:1px solid #827a70':'min-width:0';const title=document.createElement('span');title.style.cssText='display:block;font-size:.78rem;line-height:1.4';title.textContent=label;const number=document.createElement('strong');number.style.cssText='display:block;font-size:'+(total?'2rem':'1.35rem')+';line-height:1.25;font-variant-numeric:tabular-nums';number.textContent=String(value).replace(/\B(?=(\d{3})+(?!\d))/g,'.');box.append(title,number);return box};
       section.append(metric('Visualizzazioni complessive',d.views.total,true),metric('Sito autore',d.views.author),metric('Archivio ADC',d.views.adc));
-      const note=document.createElement('small');note.style.cssText='grid-column:1/-1;font-size:.76rem;opacity:.85';note.textContent='Dati aggiornati al '+date+' · visualizzazioni registrate con consenso.';
+      const note=document.createElement('small');note.style.cssText='grid-column:1/-1;font-size:.76rem;color:inherit;opacity:1';note.textContent='Dati aggiornati al '+date+' · visualizzazioni registrate con consenso.';
       section.append(note);
       const signature=footer.querySelector('.aegis-footer-signature');if(signature)signature.before(section);else footer.append(section);
       const path=location.pathname.replace(/\/index\.html$/,'/');
@@ -168,7 +168,7 @@
     const [title,body]=messages[lang]||messages.it;
     const banner=document.createElement('div');
     banner.id='mb-christmas-2026';
-    banner.style.cssText='box-sizing:border-box;max-width:100%;margin:8px 0;padding:7px 10px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;text-align:center;border-bottom:1px solid #bcae91;background:transparent;color:#65553d;font:400 .85rem/1.4 Georgia,serif';
+    banner.style.cssText='box-sizing:border-box;max-width:100%;margin:8px 0;padding:7px 10px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;text-align:center;border-bottom:1px solid #bcae91;background:#f7f4ec;color:#65553d;font:400 .85rem/1.4 Georgia,serif';
     const ornament=document.createElement('span');ornament.setAttribute('aria-hidden','true');ornament.style.cssText='color:#92774b;letter-spacing:.12em;font-size:.85rem';ornament.textContent='✦';
     const greeting=document.createElement('strong');greeting.textContent=title;greeting.style.cssText='color:#65553d;font-size:.9rem;letter-spacing:.02em';
     banner.append(ornament,greeting);
