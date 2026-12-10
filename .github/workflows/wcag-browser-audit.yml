@@ -4,6 +4,13 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'pwa-init.js'
+      - 'sw.js'
+      - 'mobile-platform.css'
+      - 'site-uniform.css'
+      - 'saggi/**'
+      - 'contatti/**'
+      - 'analytics-consenso.js'
       - 'adc/index.html'
       - 'adc/assets/**'
       - 'adc/elena/**'
@@ -19,6 +26,13 @@ on:
   pull_request:
     paths:
       - 'index.html'
+      - 'pwa-init.js'
+      - 'sw.js'
+      - 'mobile-platform.css'
+      - 'site-uniform.css'
+      - 'saggi/**'
+      - 'contatti/**'
+      - 'analytics-consenso.js'
       - 'adc/index.html'
       - 'adc/custode/**'
       - 'adc/elena/**'
