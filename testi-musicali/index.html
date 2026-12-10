@@ -285,7 +285,7 @@ async function updateVisitCounter() {
   const el = document.getElementById("visit-count");
   if (!el) return;
   // Evita di incrementare il contatore da anteprime, copie e domini non ufficiali.
-  const officialHost = "michelebottino-autor.github.io";
+  const officialHost = "michelebottino.it";
   if (location.protocol !== "https:" || location.hostname.toLowerCase() !== officialHost) {
     el.textContent = "disponibile online";
     el.title = "Il contatore registra soltanto gli accessi al dominio ufficiale";
