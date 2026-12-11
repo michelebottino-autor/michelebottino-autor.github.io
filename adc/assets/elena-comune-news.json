@@ -1,12 +1,17 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-12-10T22:30:47+00:00",
+  "checked_at": "2026-12-11T23:20:32+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
     {
+      "date": "2026-12-11",
+      "title": "Avviso pubblico per il trasferimento del mercato settimanale del lunedì in piazza Mercato, per la ricollocazione degli operatori già titolari di concessione e per l'assegnazione dei posteggi disponibili",
+      "url": "https://comune.calatabiano.ct.it/it/news/avviso-pubblico-per-il-trasferimento-del-mercato-settimanale-del-lunedi-in-piazza-mercato-per-la-ricollocazione-degli-operatori-gia-titolari-di-concessione-e-per-l-assegnazione-dei-posteggi-disponibili"
+    },
+    {
       "date": "2026-12-03",
-      "title": "avviso e domanda di partecipazione per la Visita guidata per anziani a Caltagirone – 16 dicembre 2026",
+      "title": "Avviso e domanda di partecipazione per la Visita guidata per anziani a Caltagirone – 16 dicembre 2026",
       "url": "https://comune.calatabiano.ct.it/it/news/avviso-e-domanda-di-partecipazione-per-la-visita-guidata-per-anziani-a-caltagirone-16-dicembre-2026"
     },
     {
@@ -58,11 +63,6 @@
       "date": "2026-09-29",
       "title": "Avvio del servizio di refezione scolastica e attivazione applicativo Telemoney – A.S. 2026/2027.",
       "url": "https://comune.calatabiano.ct.it/it/news/avvio-del-servizio-di-refezione-scolastica-e-attivazione-applicativo-telemoney-a-s-2026-2027"
-    },
-    {
-      "date": "2026-09-25",
-      "title": "Servizio di pulizia e disotturazione delle caditoie, dei griglioni stradali e delle bocche di lupo",
-      "url": "https://comune.calatabiano.ct.it/it/news/servizio-pulizia-e-disostruzione-caditoie-stradali"
     }
   ]
 }
