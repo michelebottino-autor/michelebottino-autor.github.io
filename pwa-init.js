@@ -200,7 +200,7 @@
     ['Per tutta la mia vita','pertuttalamiavita_copertina.jpg','vita/','1729078532',3],
     ['Calatabiano Sacra','calatabianosacra_copertina.jpg','calatabiano-sacra/','B0FYXD5VNC',3],
     ['Intrighi Invisibili','michele-bottino_intrighi-invisibili_copertina.jpg','intrighi/','B0CB227J2C',4],
-    ['Oniro','oniro_copertina.jpg','oniro/','B0FCF8JFP6',4],
+    ['Oniro','oniro-kindle-2026.jpg','oniro/','B0FCF8JFP6',4],
     ['EUROPA: Anatomia di un crimine','europa_copertina.jpg','europa/','B0FFBG3KDR',4],
     ['L’Uomo Consapevole','uomo-consapevole_copertina.webp','uomo-consapevole/','B0FDBL9XGT',4]
   ];
