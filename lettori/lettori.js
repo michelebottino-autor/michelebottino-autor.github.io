@@ -19,7 +19,7 @@ function render(){
 async function load(){
  $('reader-refresh').disabled=true;status.textContent='Aggiornamento dell’elenco…';
  try{const response=await fetch('/articoli/feed.xml',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);const doc=new DOMParser().parseFromString(await response.text(),'application/xml');if(doc.querySelector('parsererror'))throw Error('RSS non valido');const seen=new Set(),next=[];
- for(const item of doc.querySelectorAll('channel > item')){const get=t=>item.querySelector(t)?.textContent.trim()||'';const u=new URL(get('link'),location.origin);if(u.origin!==location.origin||!/^\/articoli\/[^/]+\/$/.test(u.pathname)||u.search||u.hash||seen.has(u.href)||!get('title'))continue;seen.add(u.href);next.push({url:u.href,title:get('title'),desc:get('description'),category:get('category')});}
+ for(const item of doc.querySelectorAll('channel > item')){const get=t=>item.querySelector(t)?.textContent.trim()||'';const u=new URL(get('link'),location.origin);if(u.origin!==location.origin||!(/^\/articoli\/[^/]+\/$/.test(u.pathname)||u.pathname==='/pubblicazioni-ricerca/linchiesta-documentaria.html')||u.search||u.hash||seen.has(u.href)||!get('title'))continue;seen.add(u.href);next.push({url:u.href,title:get('title'),desc:get('description'),category:get('category')});}
  if(!next.length)throw Error('Feed vuoto');articles=next;fallback.hidden=true;tools.hidden=false;render();
  }catch{if(articles.length){render();status.textContent+=' · Impossibile aggiornare; è mostrato l’ultimo elenco disponibile.';}else{tools.hidden=true;fallback.hidden=false;status.textContent='Il feed non è disponibile. Puoi usare l’elenco dei collegamenti.';}}finally{$('reader-refresh').disabled=false;}
 }
