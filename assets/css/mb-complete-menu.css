@@ -30,3 +30,7 @@ body header.mb-editorial-header .mb-editorial-masthead>a{font:500 clamp(2.4rem,6
 body header.mb-editorial-header .mb-editorial-masthead p{font:italic 1rem/1.5 Georgia,serif!important;color:#383631!important;margin:8px 0 0!important}
 body header.mb-editorial-header nav.mb-editorial-primary{border-bottom:1px solid #c8bfb2!important}
 @media(max-width:760px){body header.mb-editorial-header .mb-editorial-masthead>a{font-size:clamp(2rem,7.8vw,3rem)!important}}
+
+/* Audit 2026-12-15: compact navigation for pages with seven primary links. */
+body nav.mb-complete-menu:not(.mb-dropdown):has(>a:nth-child(7):last-child){grid-template-columns:repeat(7,minmax(0,1fr))!important}
+@media(max-width:760px){body nav.mb-complete-menu:not(.mb-dropdown):not(.mb-desktop):has(>a:nth-child(7):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important}}
