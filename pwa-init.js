@@ -194,15 +194,14 @@
     de:['Zu Weihnachten eine Geschichte schenken','Ein Buch ist ein Geschenk, das weiterlebt.','Zum Buch','Amazon · Taschenbuch','Amazon · Kindle','Alle Werke','Ausgaben und Verfügbarkeit beim Händler.'],
     es:['Esta Navidad, regala una historia','Un libro es un regalo que perdura.','Descubre el libro','Amazon · Papel','Amazon · Kindle','Todas las obras','Ediciones y disponibilidad en la tienda.']
   }[lang]||['A Natale, regala una storia','Un libro è un dono che continua a vivere nel tempo.','Scopri il libro','Amazon · Cartaceo','Amazon · Kindle','Tutte le opere','Edizioni e disponibilità sul sito del venditore.'];
+  const localCatalog=({en:'/en/books/',de:'/de/werke/',es:'/es/obras/'})[lang]||'/opere/';
   const books=[
+    ['L’ultimo proprietario','l-ultimo-proprietario-k01.webp','l-ultimo-proprietario/','B0HW1H4JJ2',4,'B0HVYLS754'],
+    ['Oniro','oniro-kindle-2026.jpg','oniro/','B0FCF8JFP6',4,'B0HW4HP5C7'],
     ['Stige','stige_copertina.jpg','stige/','B0G4PRRY69',3],
     ['Il deposito delle anime','ildepositodelleanime_copertina.jpg','deposito/','1729307965',3],
     ['Per tutta la mia vita','pertuttalamiavita_copertina.jpg','vita/','1729078532',3],
     ['Calatabiano Sacra','calatabianosacra_copertina.jpg','calatabiano-sacra/','B0FYXD5VNC',3],
-    ['Intrighi Invisibili','michele-bottino_intrighi-invisibili_copertina.jpg','intrighi/','B0CB227J2C',4],
-    ['Oniro','oniro-kindle-2026.jpg','oniro/','B0FCF8JFP6',4],
-    ['EUROPA: Anatomia di un crimine','europa_copertina.jpg','europa/','B0FFBG3KDR',4],
-    ['L’Uomo Consapevole','uomo-consapevole_copertina.webp','uomo-consapevole/','B0FDBL9XGT',4]
   ];
   function el(tag,txt){const e=document.createElement(tag);if(txt)e.textContent=txt;return e}
   function link(label,url,external=false){const a=el('a',label);a.href=url;if(external){a.target='_blank';a.rel='noopener noreferrer'}return a}
@@ -213,21 +212,28 @@
     const catalog=/^\/opere\/(?:index\.html)?$/.test(location.pathname);
     const article=/^\/(?:articoli\/.+|pubblicazioni-ricerca\/.+\.html)$/.test(location.pathname);
     if(!home&&!catalog&&!article)return;
-    const style=el('style');style.textContent='#mb-gift-books{box-sizing:border-box;max-width:1392px;margin:24px auto;padding:clamp(16px,3vw,30px);background:transparent;color:#252622;border:1px solid #d5cec0;border-top:2px solid #9a3029;text-align:center;overflow-wrap:anywhere}#mb-gift-books h2{color:#252622;font:500 clamp(1.5rem,3vw,2.4rem)/1.2 Georgia,serif;margin:8px 0}#mb-gift-books p{color:#55564e;margin:8px auto 16px;max-width:72ch}#mb-gift-books .mb-gift-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:20px 0}#mb-gift-books .mb-gift-card{min-width:0;padding:12px;background:transparent;border:0;border-bottom:1px solid #d5cec0;border-radius:0;display:flex;flex-direction:column;align-items:center;gap:8px}#mb-gift-books img{display:block;width:100%;height:clamp(120px,22vw,220px);object-fit:contain;filter:none}#mb-gift-books h3{color:#252622;font:600 1rem/1.35 Georgia,serif;margin:0}#mb-gift-books a{color:#34352e;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;font:600 .84rem/1.3 Arial,sans-serif;padding:6px;max-width:100%;box-sizing:border-box}#mb-gift-books a.mb-gift-buy,#mb-gift-books a.mb-gift-all{background:transparent;color:#872c25;border:1px solid #9a3029;border-radius:2px;text-decoration:none;padding:9px 12px}#mb-gift-books a:focus-visible{outline:3px solid #9a3029;outline-offset:3px}#mb-gift-books small{display:block;margin:10px auto;color:#55564e;font-size:.76rem}#mb-gift-books .mb-gift-card a.mb-gift-buy{margin-top:auto}@media(max-width:720px){#mb-gift-books .mb-gift-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#mb-gift-books .mb-gift-card{padding:9px}#mb-gift-books img{height:160px}}';
+    const style=el('style');style.textContent='#mb-gift-books{box-sizing:border-box;max-width:1392px;margin:24px auto;padding:clamp(16px,3vw,30px);background:transparent;color:#252622;border:1px solid #d5cec0;border-top:2px solid #9a3029;text-align:center;overflow-wrap:anywhere}#mb-gift-books h2{color:#252622;font:500 clamp(1.5rem,3vw,2.4rem)/1.2 Georgia,serif;margin:8px 0}#mb-gift-books p{color:#55564e;margin:8px auto 16px;max-width:72ch}#mb-gift-books .mb-gift-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0}#mb-gift-books .mb-gift-card{min-width:0;padding:12px;background:transparent;border:0;border-bottom:1px solid #d5cec0;border-radius:0;display:flex;flex-direction:column;align-items:center;gap:8px}#mb-gift-books img{display:block;width:100%;height:clamp(120px,22vw,220px);object-fit:contain;filter:none}#mb-gift-books h3{color:#252622;font:600 1rem/1.35 Georgia,serif;margin:0}#mb-gift-books a{color:#34352e;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;justify-content:center;min-height:44px;font:600 .84rem/1.3 Arial,sans-serif;padding:6px;max-width:100%;box-sizing:border-box}#mb-gift-books a.mb-gift-buy,#mb-gift-books a.mb-gift-all{background:transparent;color:#872c25;border:1px solid #9a3029;border-radius:2px;text-decoration:none;padding:9px 12px}#mb-gift-books a:focus-visible{outline:3px solid #9a3029;outline-offset:3px}#mb-gift-books small{display:block;margin:10px auto;color:#55564e;font-size:.76rem}#mb-gift-books .mb-gift-card a.mb-gift-buy{margin-top:auto}@media(max-width:720px){#mb-gift-books .mb-gift-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#mb-gift-books .mb-gift-card{padding:9px}#mb-gift-books img{height:160px}}';
     document.head.append(style);
     const section=el('section');section.id='mb-gift-books';section.setAttribute('aria-labelledby','mb-gift-title');
     const title=el('h2',labels[0]);title.id='mb-gift-title';section.append(title,el('p',labels[1]));
     if(home){
       const grid=el('div');grid.className='mb-gift-grid';
-      for(const [name,img,detail,asin,format] of (catalog?books:books.slice(0,4))){
+      for(const [name,img,detail,asin,format,hard] of books){
         const card=el('div');card.className='mb-gift-card';
         const cover=el('img');cover.src='/images/opere/'+img;cover.alt=name;cover.loading='lazy';cover.decoding='async';
         const buy=link(labels[format],'https://www.amazon.it/dp/'+asin,true);buy.className='mb-gift-buy';
-        card.append(cover,el('h3',name),link(labels[2],'/opere/'+detail),buy);grid.append(card);
+        const details=hard&&lang!=='it'?localCatalog+'#'+detail.slice(0,-1):'/opere/'+detail;
+        card.append(cover,el('h3',name),link(labels[2],details),buy);
+        if(hard){
+          const label=({en:'Hardcover',de:'Gebundene Ausgabe',es:'Tapa dura'})[lang]||'Copertina rigida';
+          const print=link('Amazon · '+label,'https://www.amazon.it/dp/'+hard,true);
+          print.className='mb-gift-buy';print.style.marginTop='0';card.append(print);
+        }
+        grid.append(card);
       }
       section.append(grid);
     }
-    const all=link(labels[5],'/opere/');all.className='mb-gift-all';section.append(all,el('small',labels[6]));
+    const all=link(labels[5],localCatalog);all.className='mb-gift-all';section.append(all,el('small',labels[6]));
     if(home){const shelf=main.querySelector('#opere .shelf');if(shelf){shelf.replaceWith(section)}else{const shell=main.querySelector('.shell');(shell||main).prepend(section)}}else if(catalog){main.prepend(section)}else{main.append(section)}
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
