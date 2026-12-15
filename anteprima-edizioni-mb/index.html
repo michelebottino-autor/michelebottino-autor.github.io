@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>Edizioni esclusive · Anteprima | Michele Bottino</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#191a18;background:#f4efe6;font:18px/1.5 Georgia,serif}header,main,footer{max-width:1030px;margin:auto;padding:20px clamp(16px,4vw,48px)}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #82766a}header a{color:inherit;text-decoration:none;font-size:23px}
+small,button,footer,label,.tag,.action{font:15px/1.45 system-ui}.tag,small{font-size:13px;font-weight:650;letter-spacing:.07em;color:#91261d}h1{font:400 clamp(38px,7vw,74px)/1 Georgia;letter-spacing:-.05em;margin:28px 0 16px}h2{font-size:30px;font-weight:400;line-height:1.15;margin:14px 0}nav{justify-content:start;gap:4px}button,.action{background:#94291f;color:white;cursor:pointer;border:none;padding:13px 18px;text-decoration:none;display:inline-block}nav button{background:transparent;color:#514c46;border-bottom:3px solid transparent;padding:12px}nav button[aria-pressed=true]{color:#94291f;border-color:#94291f}article{background:#fffaf2;border:1px solid #c8bfb2;padding:clamp(16px,4vw,36px);margin-top:24px}.spread{display:grid;grid-template-columns:1fr 1.8fr;gap:34px;align-items:center}.cover{margin:auto;box-shadow:5px 8px 14px #0002;width:min(220px,100%);aspect-ratio: .72;background:#183c37;color:#f8e6bf;padding:26px 12px;border-left:6px double #bca97f;display:flex;flex-direction:column;text-align:center;justify-content:space-between;font-size:12px;letter-spacing:.09em}.cover b{border-block:1px solid #c9b680;padding:18px 0;font:28px/1.1 Georgia;letter-spacing:0}.line{border-top:1px solid #c8bfb2;padding-top:16px;margin-top:18px}label{display:block;padding:11px 0}input{accent-color:#94291f}input[type=radio],input[type=checkbox]{width:18px;height:18px;vertical-align:middle}input[type=text]{font:18px Georgia;max-width:100%;padding:10px}footer{color:#514c46;border-top:1px solid #c8bfb2;margin-top:20px}a{color:#91261d}button:disabled{opacity:.5}#feedback{color:#91261d}button:focus-visible,a:focus-visible{outline:3px solid #996000;outline-offset:3px}@media(max-width:620px){.spread{grid-template-columns:1fr;gap:24px}.cover{width:152px;padding:18px 8px;font-size:10px}.cover b{font-size:22px}nav button{padding:10px 7px}article{margin-top:16px}h1{margin-top:18px}}
+</style></head>
+<body><header><a href="/">Michele Bottino</a><span class="tag">ANTEPRIMA · NESSUN ADDEBITO</span></header>
+<main><nav><button id="reader">Lato lettore</button><button id="owner">Gestione di prova</button></nav>
+<h1>Edizioni esclusive</h1><p>Creazioni originali di Michele Bottino, disponibili solo su questo sito in formato PDF.</p>
+<div id="view"></div><p id="feedback" role="status"></p></main>
+<footer>Dimostrazione pubblica con un documento fittizio. Nessun pagamento, messaggio o ordine reale. Le prove restano in questa scheda fino a quando ricarichi la pagina. <p><a href="/">Torna al sito dell’autore</a></p></footer>
+<script>
+const $=id=>document.getElementById(id);
+let active=true,orders=[],current=null;
+const pdf='JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvVGltZXMtUm9tYW4gL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoYW5vbnltb3VzKSAvQ3JlYXRpb25EYXRlIChEOjIwMjYxMjE1MTAyOTAwKzAxJzAwJykgL0NyZWF0b3IgKGFub255bW91cykgL0tleXdvcmRzICgpIC9Nb2REYXRlIChEOjIwMjYxMjE1MTAyOTAwKzAxJzAwJykgL1Byb2R1Y2VyIChSZXBvcnRMYWIgUERGIExpYnJhcnkgLSBcKG9wZW5zb3VyY2VcKSkgCiAgL1N1YmplY3QgKHVuc3BlY2lmaWVkKSAvVGl0bGUgKExhIHN0YW56YSB2dW90YSkgL1RyYXBwZWQgL0ZhbHNlCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9Db3VudCAxIC9LaWRzIFsgNCAwIFIgXSAvVHlwZSAvUGFnZXMKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMzQyCj4+CnN0cmVhbQpHYXJvPDkyQzNwJ1NaO1pNUi03dTVeQ1VqIzZ1RlpNSVBEUEJxVVYtQkZQWGtyZCVlOSJfMDw5Z3RcZSRUJ3MjaF42ck1rYmxGT1I/OzxgZWNuQ0wlTkJnLUllOF5aYC9pZjo+QEkrdDQ3UDo2T04nZTUxJV8tajwqaFRfbjZYIT5qXU11LFE+QFVnM0ZdSzsrUzNNV0szLjkvUmNMKyE1NXAqMj4+Wkc1VCI2Lls3WlFBUnE5PGJPWGtpRGleYTtUdGFwTlNFOW0zRzokZU9kazpCZFM8SVE8QHExNmYhKEg1OTcmb11VajJPQFNpNzBSMjFedCVqKXNAMW9nI3RnYV1cZCxqJEwmaEZWPG80LyNnJ2gudSJGM0JoPjFvZXVENVJzcm8zIi4oP3U4bTM1ZVxFIkYhW3NOWy9nLThNamJUSi9IL21INkcnQiZjaEQ/K2VZfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAwMDAwMDMxOCAwMDAwMCBuIAowMDAwMDAwNTIxIDAwMDAwIG4gCjAwMDAwMDA1ODkgMDAwMDAgbiAKMDAwMDAwMDg1NyAwMDAwMCBuIAowMDAwMDAwOTE2IDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPDdjZGM4YTJhMDdjMWNlNGE5ZThjMzA1ZDVmNjA5YzE5Pjw3Y2RjOGEyYTA3YzFjZTRhOWU4YzMwNWQ1ZjYwOWMxOT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFydHhyZWYKMTM0OAolJUVPRgo=';
+function render(admin,html){
+ $('reader').setAttribute('aria-pressed',String(!admin));$('owner').setAttribute('aria-pressed',String(admin));$('feedback').textContent='';
+ $('view').innerHTML=html
+}
+function catalog(){
+render(false,active?`<article class="spread"><div class="cover" aria-hidden="true">MICHELE BOTTINO<b>Quaderno<br>di prova</b>EDIZIONI ESCLUSIVE</div><div><small>DOCUMENTO DIMOSTRATIVO · PDF</small><h2>Quaderno di prova</h2><p>Prova il percorso di acquisto con un PDF di esempio. Il titolo e il prezzo sono fittizi.</p><div class="line"><strong>5,00 €</strong><button id="choose">Simula acquisto</button></div></div></article>`:'<article>La scheda di esempio è sospesa. Puoi riattivarla in Gestione di prova.</article>');
+if(active)$('choose').onclick=checkout
+}
+function checkout(){
+render(false,`<article><small>SIMULAZIONE · 5,00 €</small><h2>Come vuoi pagare?</h2><form id="methods"><label><input type="radio" name="method" value="PayPal" checked> PayPal</label><label><input type="radio" name="method" value="Carta"> Carta di credito, debito o ricaricabile</label><label><input type="radio" name="method" value="Bonifico"> Bonifico bancario</label><p id="note">Download del PDF dopo la conferma simulata.</p><div class="line"><button>Conferma la prova</button><button type="button" id="cancel">Annulla</button></div></form></article>`);
+$('cancel').onclick=catalog;
+const method=()=>new FormData($('methods')).get('method');
+$('methods').onchange=()=>$('note').textContent=method()==='Bonifico'?'Il PDF sarà allegato a un’email di prova per lettore@example.invalid dopo la verifica simulata. Non effettuare versamenti.':'Download del PDF dopo la conferma simulata.';
+$('methods').onsubmit=e=>{e.preventDefault();current={id:'MB-DEMO-'+(orders.length+1),method:method(),done:method()!=='Bonifico'};orders.unshift(current);receipt()}
+}
+function receipt(){
+render(false,`<article><small>${current.id} · ${current.method} · 5,00 €</small>${current.method==='Bonifico'?'<h2>In attesa di verifica</h2><p>Usa il codice dell’ordine come causale di prova. Dopo la conferma potrai controllare l’email con il PDF allegato.</p><button id="review">Vai alla verifica simulata</button>':'<h2>Pagamento simulato</h2><a class="action" download="Documento-di-prova.pdf" href="data:application/pdf;base64,'+pdf+'">Scarica PDF di prova</a>'}</article>`);
+if($('review'))$('review').onclick=manage
+}
+function manage(){
+render(true,`<article><small>PANNELLO DIMOSTRATIVO</small><h2>Catalogo</h2><div class="line">Quaderno di prova · 5,00 € <button id="toggle">${active?'Sospendi':'Riattiva'}</button></div><h2>Ordini di questa prova</h2><div id="rows"></div></article>`);
+$('toggle').onclick=()=>{active=!active;manage()};
+if(!orders.length)$('rows').textContent='Nessun ordine. Apri Lato lettore per simulare un acquisto.';
+orders.forEach(o=>{
+const row=document.createElement('div');row.className='line';row.innerHTML='<strong>'+o.id+' · '+o.method+' · 5,00 €</strong>';
+if(o.method!=='Bonifico')row.append('Pagamento simulato');
+else if(o.done){
+const a=document.createElement('a');a.textContent='Scarica email di prova con PDF';a.download=o.id+'.eml';
+const msg=['From: libreria@example.invalid','To: lettore@example.invalid','Subject: Prova '+o.id,'MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="mbdemo"','','--mbdemo','Content-Type: text/plain; charset=utf-8','','Simulazione di consegna. In allegato il PDF di prova.','','--mbdemo','Content-Type: application/pdf','Content-Disposition: attachment; filename="Prova.pdf"','Content-Transfer-Encoding: base64','',pdf.match(/.{1,76}/g).join('\r\n'),'--mbdemo--',''].join('\r\n');
+a.href='data:message/rfc822;charset=utf-8,'+encodeURIComponent(msg);row.append('Verifica simulata completata. Nessun invio.',a)
+}else{
+const f=document.createElement('form');f.innerHTML='<p>Destinatario · lettore@example.invalid</p><label>Importo accreditato in euro <input type="text" inputmode="decimal" required placeholder="0,00"></label><label><input type="checkbox" required> Ho verificato la causale e il destinatario di prova.</label><button>Conferma bonifico simulato</button><p role="status"></p>';
+f.onsubmit=e=>{e.preventDefault();if(!/^5([.,]00)?$/.test(f.elements[0].value.trim())){f.lastElementChild.textContent='Importo diverso da 5,00 €. Ordine ancora in attesa.';return}o.done=true;manage()};row.append(f)
+}
+$('rows').append(row)
+})
+}
+$('reader').onclick=catalog;$('owner').onclick=manage;catalog()
+</script></body></html>
