@@ -6,7 +6,7 @@
 header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #82766a}header a{color:inherit;text-decoration:none;font-size:23px}
 small,button,footer,label,.tag,.action{font:15px/1.45 system-ui}.tag,small{font-size:13px;font-weight:650;letter-spacing:.07em;color:#91261d}h1{font:400 clamp(38px,7vw,74px)/1 Georgia;letter-spacing:-.05em;margin:28px 0 16px}h2{font-size:30px;font-weight:400;line-height:1.15;margin:14px 0}nav{justify-content:start;gap:4px}button,.action{background:#94291f;color:white;cursor:pointer;border:none;padding:13px 18px;text-decoration:none;display:inline-block}nav button{background:transparent;color:#514c46;border-bottom:3px solid transparent;padding:12px}nav button[aria-pressed=true]{color:#94291f;border-color:#94291f}article{background:#fffaf2;border:1px solid #c8bfb2;padding:clamp(16px,4vw,36px);margin-top:24px}.spread{display:grid;grid-template-columns:1fr 1.8fr;gap:34px;align-items:center}.cover{margin:auto;box-shadow:5px 8px 14px #0002;width:min(220px,100%);aspect-ratio: .72;background:#183c37;color:#f8e6bf;padding:26px 12px;border-left:6px double #bca97f;display:flex;flex-direction:column;text-align:center;justify-content:space-between;font-size:12px;letter-spacing:.09em}.cover b{border-block:1px solid #c9b680;padding:18px 0;font:28px/1.1 Georgia;letter-spacing:0}.line{border-top:1px solid #c8bfb2;padding-top:16px;margin-top:18px}label{display:block;padding:11px 0}input{accent-color:#94291f}input[type=radio],input[type=checkbox]{width:18px;height:18px;vertical-align:middle}input[type=text]{font:18px Georgia;max-width:100%;padding:10px}footer{color:#514c46;border-top:1px solid #c8bfb2;margin-top:20px}a{color:#91261d}button:disabled{opacity:.5}#feedback{color:#91261d}button:focus-visible,a:focus-visible{outline:3px solid #996000;outline-offset:3px}@media(max-width:620px){.spread{grid-template-columns:1fr;gap:24px}.cover{width:152px;padding:18px 8px;font-size:10px}.cover b{font-size:22px}nav button{padding:10px 7px}article{margin-top:16px}h1{margin-top:18px}}
 </style></head>
-<body><header><a href="/">Michele Bottino</a><span class="tag">ANTEPRIMA · NESSUN ADDEBITO</span></header>
+<body><header><a href="/">Michele Bottino</a><span class="tag">ANTEPRIMA R08 · NESSUN ADDEBITO</span></header>
 <main><nav><button id="reader">Lato lettore</button><button id="owner">Gestione di prova</button></nav>
 <h1>Edizioni esclusive</h1><p>Creazioni originali di Michele Bottino, disponibili solo su questo sito in formato PDF.</p>
 <div id="view"></div><p id="feedback" role="status"></p></main>
@@ -24,15 +24,13 @@ render(false,active?`<article class="spread"><div class="cover" aria-hidden="tru
 if(active)$('choose').onclick=checkout
 }
 function checkout(){
-render(false,`<article><small>SIMULAZIONE · 5,00 €</small><h2>Come vuoi pagare?</h2><form id="methods"><label><input type="radio" name="method" value="PayPal" checked> PayPal</label><label><input type="radio" name="method" value="Carta"> Carta di credito, debito o ricaricabile</label><label><input type="radio" name="method" value="Bonifico"> Bonifico bancario</label><p id="note">Download del PDF dopo la conferma simulata.</p><div class="line"><button>Conferma la prova</button><button type="button" id="cancel">Annulla</button></div></form></article>`);
+render(false,`<article><small>SIMULAZIONE · 5,00 €</small><h2>Richiedi il PDF</h2><p>Lettore di prova · lettore@example.invalid</p><form id="methods"><label><input type="radio" name="method" value="PayPal" checked> Pro-forma PayPal · carta se disponibile</label><label><input type="radio" name="method" value="Bonifico"> Bonifico bancario</label><p>Il PDF viene allegato a un’email dopo la verifica manuale del pagamento. Nessuna richiesta sarà inviata.</p><div class="line"><button>Registra ordine di prova</button><button type="button" id="cancel">Annulla</button></div></form></article>`);
 $('cancel').onclick=catalog;
-const method=()=>new FormData($('methods')).get('method');
-$('methods').onchange=()=>$('note').textContent=method()==='Bonifico'?'Il PDF sarà allegato a un’email di prova per lettore@example.invalid dopo la verifica simulata. Non effettuare versamenti.':'Download del PDF dopo la conferma simulata.';
-$('methods').onsubmit=e=>{e.preventDefault();current={id:'MB-DEMO-'+(orders.length+1),method:method(),done:method()!=='Bonifico'};orders.unshift(current);receipt()}
+$('methods').onsubmit=e=>{e.preventDefault();current={id:'MB-DEMO-'+(orders.length+1),method:new FormData(e.target).get('method'),done:false};orders.unshift(current);receipt()}
 }
 function receipt(){
-render(false,`<article><small>${current.id} · ${current.method} · 5,00 €</small>${current.method==='Bonifico'?'<h2>In attesa di verifica</h2><p>Usa il codice dell’ordine come causale di prova. Dopo la conferma potrai controllare l’email con il PDF allegato.</p><button id="review">Vai alla verifica simulata</button>':'<h2>Pagamento simulato</h2><a class="action" download="Documento-di-prova.pdf" href="data:application/pdf;base64,'+pdf+'">Scarica PDF di prova</a>'}</article>`);
-if($('review'))$('review').onclick=manage
+render(false,`<article><small>${current.id} · ${current.method} · 5,00 €</small><h2>Richiesta registrata</h2><p>${current.method==='PayPal'?'L’autore prepara la pro-forma. Il pagamento è ancora da verificare.':'Il codice ordine è la causale di prova. Non effettuare versamenti.'}</p><button id="review">Vai alla gestione di prova</button></article>`);
+$('review').onclick=manage
 }
 function manage(){
 render(true,`<article><small>PANNELLO DIMOSTRATIVO</small><h2>Catalogo</h2><div class="line">Quaderno di prova · 5,00 € <button id="toggle">${active?'Sospendi':'Riattiva'}</button></div><h2>Ordini di questa prova</h2><div id="rows"></div></article>`);
@@ -40,13 +38,23 @@ $('toggle').onclick=()=>{active=!active;manage()};
 if(!orders.length)$('rows').textContent='Nessun ordine. Apri Lato lettore per simulare un acquisto.';
 orders.forEach(o=>{
 const row=document.createElement('div');row.className='line';row.innerHTML='<strong>'+o.id+' · '+o.method+' · 5,00 €</strong>';
-if(o.method!=='Bonifico')row.append('Pagamento simulato');
+const pp=o.method==='PayPal';
+if(pp&&!o.prepared){
+const form=document.createElement('form');
+form.innerHTML='<h2>Prepara la pro-forma</h2><p>Destinatario · lettore@example.invalid<br>Quaderno di prova · PDF · 1 × 5,00 €</p><p>Ordine '+o.id+'. Consegna via email dopo la conferma del pagamento. Nessuna spedizione fisica.</p><button>Simula invio della pro-forma</button>';
+form.onsubmit=e=>{e.preventDefault();o.prepared=true;manage()};row.append(form)
+}
 else if(o.done){
 const a=document.createElement('a');a.textContent='Scarica email di prova con PDF';a.download=o.id+'.eml';
 const msg=['From: libreria@example.invalid','To: lettore@example.invalid','Subject: Prova '+o.id,'MIME-Version: 1.0','Content-Type: multipart/mixed; boundary="mbdemo"','','--mbdemo','Content-Type: text/plain; charset=utf-8','','Simulazione di consegna. In allegato il PDF di prova.','','--mbdemo','Content-Type: application/pdf','Content-Disposition: attachment; filename="Prova.pdf"','Content-Transfer-Encoding: base64','',pdf.match(/.{1,76}/g).join('\r\n'),'--mbdemo--',''].join('\r\n');
 a.href='data:message/rfc822;charset=utf-8,'+encodeURIComponent(msg);row.append('Verifica simulata completata. Nessun invio.',a)
 }else{
 const f=document.createElement('form');f.innerHTML='<p>Destinatario · lettore@example.invalid</p><label>Importo accreditato in euro <input type="text" inputmode="decimal" required placeholder="0,00"></label><label><input type="checkbox" required> Ho verificato la causale e il destinatario di prova.</label><button>Conferma bonifico simulato</button><p role="status"></p>';
+if(pp){
+f.querySelector('p').textContent='Pro-forma PF-'+o.id+' · Transazione fittizia TX-'+o.id+' · lettore@example.invalid';
+f.querySelector('button').textContent='Conferma pagamento simulato';
+f.querySelector('label').firstChild.textContent='Importo lordo pagato in euro ';
+}
 f.onsubmit=e=>{e.preventDefault();if(!/^5([.,]00)?$/.test(f.elements[0].value.trim())){f.lastElementChild.textContent='Importo diverso da 5,00 €. Ordine ancora in attesa.';return}o.done=true;manage()};row.append(f)
 }
 $('rows').append(row)
