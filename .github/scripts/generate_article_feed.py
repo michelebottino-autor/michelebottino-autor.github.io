@@ -29,7 +29,7 @@ class Archive(HTMLParser):
             return
         if tag == "h3" and "title" not in self.card:
             self.field = "title"
-        elif tag == "p" and "desc" not in self.card:
+        elif tag == "p" and "desc" not in self.card and "mb-editorial-date" not in cls:
             self.field = "desc"
         elif tag == "span" and "category-pill" in cls:
             self.field = "category"
