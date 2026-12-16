@@ -1,9 +1,14 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-12-15T01:27:24+00:00",
+  "checked_at": "2026-12-16T02:15:01+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
+    {
+      "date": "2026-12-15",
+      "title": "Convocazione seduta del Consiglio Comunale in sessione ordinaria del giorno 22/12/2026 ore 17:30",
+      "url": "https://comune.calatabiano.ct.it/it/news/convocazione-seduta-del-consiglio-comunale-in-sessione-ordinaria-del-giorno-22-12-2026-ore-17-30"
+    },
     {
       "date": "2026-12-11",
       "title": "Avviso pubblico per il trasferimento del mercato settimanale del lunedì in piazza Mercato, per la ricollocazione degli operatori già titolari di concessione e per l'assegnazione dei posteggi disponibili",
@@ -58,11 +63,6 @@
       "date": "2026-10-09",
       "title": "AVVISO Riapertura termini iscrizione alla consulta Giovanile",
       "url": "https://comune.calatabiano.ct.it/it/news/avviso-iscrizione-alla-consulta-giovanile"
-    },
-    {
-      "date": "2026-09-29",
-      "title": "Avvio del servizio di refezione scolastica e attivazione applicativo Telemoney – A.S. 2026/2027.",
-      "url": "https://comune.calatabiano.ct.it/it/news/avvio-del-servizio-di-refezione-scolastica-e-attivazione-applicativo-telemoney-a-s-2026-2027"
     }
   ]
 }
