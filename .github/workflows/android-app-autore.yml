@@ -9,7 +9,7 @@ concurrency:
   group: android-app-autore-debug-${{ github.ref }}
   cancel-in-progress: true
 permissions:
-  contents: read
+  contents: write
 jobs:
   build-debug-apk:
     runs-on: ubuntu-latest
@@ -55,3 +55,11 @@ jobs:
           path: app-autore/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
+      - name: Pubblica APK a indirizzo stabile (Release)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: ${{ github.workspace }}
+        run: |
+          cp app-autore/android/app/build/outputs/apk/debug/app-debug.apk MicheleBottino.apk
+          gh release view app-autore >/dev/null 2>&1 || gh release create app-autore --title "App Michele Bottino — Android" --notes "App Android ufficiale del sito autore michelebottino.it. Scarica MicheleBottino.apk e installalo sul tuo dispositivo Android."
+          gh release upload app-autore MicheleBottino.apk --clobber
