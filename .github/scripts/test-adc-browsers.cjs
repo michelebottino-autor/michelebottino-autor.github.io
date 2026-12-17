@@ -68,23 +68,10 @@ async function verifyRecordings(context) {
     await page.goto(origin + '/adc/');
     const consent = page.locator('#mb-consent [data-choice="no"]');
     if (await consent.isVisible()) await consent.click();
-    const guideLink = page.locator('main .adc-elena-listen a[href$="#elena-audioguida"]');
-    const homeIntro = page.locator('main .adc-elena-listen audio');
-    assert.equal(await homeIntro.getAttribute('src'), '/adc/audio/elena-presentazione-adc.mp3?v=20261126-v11');
-    const introResponse = await page.request.head(new URL(await homeIntro.getAttribute('src'), origin).href);
-    assert(introResponse.ok() && /audio/i.test(introResponse.headers()['content-type']));
-    await guideLink.click();
-    assert.equal(new URL(page.url()).pathname, '/adc/' + guide);
-
+    assert.equal(await page.locator('audio, .elena-voice-sample').count(),0);
+    await page.goto(origin + '/adc/' + guide);
     const section = page.locator('#elena-audioguida');
-    const audio = section.locator('audio[controls]');
-    await audio.waitFor({ state: 'visible' });
-    assert.equal(await audio.count(), 1, 'Una sola traccia continua');
-    const source = await audio.getAttribute('src');
-    assert.match(source, /ascolto-elena-r18-20261126\.mp3$/);
-    const recording = await page.request.head(new URL(source, page.url()).href);
-    assert(recording.ok() && /audio/i.test(recording.headers()['content-type']), source);
-    assert(Number(recording.headers()['content-length']) > 0, 'Traccia audio vuota');
+    assert.equal(await section.locator('audio').count(),0);
     const transcript = section.locator('details.adc-audio-transcript');
     assert.equal(await transcript.count(), 1);
     if (!(await transcript.evaluate(el => el.open))) await transcript.locator('summary').click();
@@ -92,13 +79,13 @@ async function verifyRecordings(context) {
     assert((await transcript.innerText()).length > 1000, 'Trascrizione troppo breve');
 
     await page.goto(origin + '/adc/elena/');
-    assert.equal(await page.locator('main .adc-elena-listen audio').getAttribute('src'), '/adc/audio/elena-voce-ufficiale-tramonto.mp3?v=20261126');
+    assert.equal(await page.locator('audio, .elena-voice-sample').count(),0);
     await page.locator('#elena-query').fill('Chi possedeva il castello di Calatabiano nel 1213?');
     await page.locator('#elena-form button[type="submit"]').click();
-    const answer = page.locator('.elena-dialogue-answer audio');
+    const answer = page.locator('.elena-dialogue-answer');
     await answer.waitFor();
-    assert.match(await answer.getAttribute('src'), /elena-serena-risposta-E-026-A01-A03\.mp3\?v=20261126$/);
-    assert((await page.request.get(new URL(await answer.getAttribute('src'), origin).href)).ok());
+    assert((await answer.innerText()).includes('1213'));
+    assert.equal(await answer.locator('audio').count(),0);
   } finally {
     await page.close();
   }
@@ -122,17 +109,11 @@ async function verifyChurchGuides(context) {
     for (const link of links) {
       assert((await page.goto(link)).ok(), link);
       const guide = page.locator('#elena-audioguida');
-      const player = guide.locator('audio[controls]');
-      await player.waitFor({ state: 'visible' });
-      const src = await player.getAttribute('src');
-      const response = await page.request.head(new URL(src, link).href);
-      assert(response.ok() && /audio/i.test(response.headers()['content-type']), src);
+      assert.equal(await guide.locator('audio').count(),0);
       assert(await guide.evaluate(section => section.getBoundingClientRect().right <= innerWidth + 1), link);
-      if (src.endsWith('audioguida-elena.mp3')) {
-        const transcript = guide.locator('details');
-        await transcript.locator('summary').click();
-        assert(await transcript.locator('p').first().isVisible(), link);
-      }
+      const transcript = guide.locator('details');
+      if (!(await transcript.evaluate(el => el.open))) await transcript.locator('summary').click();
+      assert(await transcript.locator('p').first().isVisible(), link);
     }
   } finally {
     await page.close();
@@ -289,9 +270,9 @@ async function run() {
     try { await verifyControls(basic); }
     catch (error) { failures.push('Menu, ricerca ed Elena: ' + error.message); }
     try { await verifyRecordings(basic); }
-    catch (error) { failures.push('Voce di Elena e audioguida: ' + error.message); }
+    catch (error) { failures.push('Elena in modalità testuale: ' + error.message); }
     try { await verifyChurchGuides(basic); }
-    catch (error) { failures.push('Audioguide delle chiese: ' + error.message); }
+    catch (error) { failures.push('Racconti delle chiese: ' + error.message); }
     try { await verifyPublishedPassages(basic); }
     catch (error) { failures.push('Passaggi pubblicati di Elena: ' + error.message); }
     try { await verifyDesktopHome(basic); }
