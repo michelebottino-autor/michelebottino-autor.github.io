@@ -215,3 +215,22 @@ html.mb-r17-root body.mb-r17-book main a[href^="https://www.amazon."][style*="ba
 }
 html.mb-r17-root body.mb-r17 footer.mb-r17-footer .mb-preferences-control,
 html.mb-r17-root body.mb-r17 footer.mb-r17-footer .mb-preferences-control *{color:#29251f!important;-webkit-text-fill-color:#29251f!important}
+
+/* Menu multilingue a larghezze telefoniche ridotte.
+   Sei tracce consentono tre voci leggibili per riga e due nell'ultima. */
+@media(max-width:420px){
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav{
+  grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ }
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a{
+  grid-column:span 2!important;grid-row:auto!important;
+ }
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a:nth-last-child(-n+2){grid-column:span 3!important}
+}
+@media(max-width:350px){
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav{
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a,
+ html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a:nth-last-child(-n+2){grid-column:auto!important}
+}
