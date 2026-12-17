@@ -1,9 +1,1 @@
-{
-  "appId": "it.michelebottino.adc",
-  "appName": "Archivio ADC",
-  "webDir": "www",
-  "server": {
-    "androidScheme": "https"
-  },
-  "plugins": {}
-}
+{"appId":"it.michelebottino.adc","appName":"ADC Calatabiano","plugins":{},"server":{"androidScheme":"https","url":"https://michelebottino.it/adc/"},"webDir":"www"}
