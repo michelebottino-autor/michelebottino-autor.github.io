@@ -46,3 +46,15 @@ body footer.mb-final-footer{padding-bottom:max(24px,env(safe-area-inset-bottom))
   body footer.mb-final-footer .aegis-footer-signature small{display:block;color:#f4efe6!important;font-size:.72rem;line-height:1.4}
   body footer.mb-final-footer .mb-preferences-control{margin:12px 0 0!important;min-height:44px;font-size:.82rem!important}
 }
+
+/* Correzioni responsive 2026-12-17 (audit 17/12, osservazione 2):
+   aree tocco della barra superiore nelle pagine con testata shell.
+   I link utility «Contatti» e «Area lettori» misuravano ~18 px di
+   altezza: su mobile salgono ad almeno 40 px con padding verticale,
+   senza cambiare testo, colori ne' aspetto desktop (regole solo
+   sotto i 760 px). Il selettore lingua della stessa barra misura
+   gia' 44 px: la regola ne conserva il minimo esistente di 44 px. */
+@media(max-width:760px){
+  body header.shell .top .utility>a{display:inline-flex;align-items:center;min-height:40px;padding:7px 4px;box-sizing:border-box}
+  body header.shell .top .language-selector a{min-height:44px}
+}
