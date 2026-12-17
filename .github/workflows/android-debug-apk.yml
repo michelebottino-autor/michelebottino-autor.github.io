@@ -27,6 +27,7 @@ jobs:
           if [ -n "$KEYSTORE_B64" ]; then
             mkdir -p "$HOME/.android"
             echo "$KEYSTORE_B64" | base64 -d > "$HOME/.android/debug.keystore"
+            echo "$KEYSTORE_B64" | base64 -d > "$GITHUB_WORKSPACE/app-android/debug-stable.p12"
             echo "Keystore stabile installato."
           else
             echo "Secret assente: firma debug temporanea del runner."
@@ -48,17 +49,40 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Genera progetto Android
         run: npx cap add android
+      - name: Impone la firma stabile nel progetto Android
+        run: |
+          cat >> android/app/build.gradle <<'GRADLEEOF'
+          android {
+              signingConfigs {
+                  debug {
+                      storeFile file(System.getenv("MB_KEYSTORE_PATH"))
+                      storePassword "android"
+                      keyAlias "androiddebugkey"
+                      keyPassword "android"
+                  }
+              }
+          }
+          GRADLEEOF
+          echo "Configurazione di firma stabile aggiunta a build.gradle."
       - name: Genera icone app da assets/icon.png (icona ufficiale approvata)
         run: npx @capacitor/assets generate --iconBackgroundColor '#b4552d' --iconBackgroundColorDark '#b4552d'
       - name: Sincronizza contenuti
         run: npx cap sync android
       - name: Crea APK debug
+        env:
+          MB_KEYSTORE_PATH: ${{ github.workspace }}/app-android/debug-stable.p12
         run: |
           chmod +x android/gradlew
           cd android
           ./gradlew assembleDebug --no-daemon
       - name: Verifica APK generato
         run: test -s android/app/build/outputs/apk/debug/app-debug.apk
+      - name: Verifica certificato di firma dell'APK
+        run: |
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$APKSIGNER" verify --print-certs android/app/build/outputs/apk/debug/app-debug.apk | tee /tmp/certs.txt
+          grep -q "ADC Calatabiano" /tmp/certs.txt || { echo "ERRORE: l'APK non risulta firmato con il certificato stabile atteso."; exit 1; }
+          echo "Certificato di firma stabile confermato."
       - name: Conserva APK scaricabile
         uses: actions/upload-artifact@v4
         with:
