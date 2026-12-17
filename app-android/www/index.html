@@ -2,44 +2,344 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#b4552d">
 <title>ADC Calatabiano</title>
 <style>
-:root{color-scheme:dark}
+:root{
+  color-scheme:light;
+  --terracotta:#b4552d;
+  --terracotta-dark:#71331d;
+  --terracotta-deep:#512416;
+  --stone:#f4e8d8;
+  --stone-2:#eadbc6;
+  --paper:#fffaf2;
+  --ink:#342117;
+  --muted:#745846;
+  --line:rgba(113,51,29,.22);
+  --shadow:0 22px 55px rgba(81,36,22,.18);
+}
 *{box-sizing:border-box}
-body{margin:0;min-height:100dvh;background:#83391b;color:#faf1e3;font:16px/1.55 system-ui,sans-serif}
-header,main,footer{max-width:700px;padding:20px;margin:auto}
-header{padding-top:max(24px,env(safe-area-inset-top))}
-header p{letter-spacing:.14em;font-size:.8rem;color:#f0cf9f;margin:0}
-h1{font:700 clamp(2rem,7vw,3rem)/1.18 Georgia,serif;margin:10px 0;color:#fdf6ea}
-.intro{color:#f3ddc2}
-main{display:grid;gap:12px}
-.item{display:block;padding:20px;border:1px solid #d99a5b;background:#9c4522;color:#fff;border-radius:13px;text-decoration:none}
-.item strong,.item small{display:block}
-.item small{color:#f0d9bd;margin-top:5px}
-a:focus-visible{outline:3px solid #f2c078;outline-offset:3px}
-footer{color:#eed9c0;font-size:.88rem;padding-bottom:max(20px,env(safe-area-inset-bottom))}
-footer a{color:#f2c078}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  min-height:100dvh;
+  color:var(--ink);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:
+    radial-gradient(circle at 92% -6%,rgba(180,85,45,.22),transparent 34%),
+    radial-gradient(circle at -10% 32%,rgba(113,51,29,.13),transparent 38%),
+    linear-gradient(180deg,#f8efe1 0%,var(--stone) 48%,#e9d6bd 100%);
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  opacity:.18;
+  background-image:radial-gradient(rgba(113,51,29,.24) .65px,transparent .7px);
+  background-size:22px 22px;
+  mask-image:linear-gradient(to bottom,black,transparent 58%);
+}
+a{color:inherit;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--terracotta);outline-offset:3px}
+.app-shell{
+  position:relative;
+  width:min(100%,780px);
+  margin:0 auto;
+  padding:calc(22px + env(safe-area-inset-top)) 20px calc(118px + env(safe-area-inset-bottom));
+}
+.topbar{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  padding:4px 0 24px;
+}
+.brand-mark{
+  flex:0 0 62px;
+  width:62px;
+  height:62px;
+  display:grid;
+  place-items:center;
+  border:1px solid rgba(255,250,242,.28);
+  border-radius:50%;
+  color:#fff7e9;
+  background:linear-gradient(145deg,#c96638,var(--terracotta-dark));
+  box-shadow:inset 0 0 0 5px rgba(81,36,22,.18),0 12px 28px rgba(81,36,22,.22);
+}
+.brand-mark svg{width:34px;height:34px}
+.eyebrow{
+  margin:0 0 3px;
+  color:var(--terracotta);
+  font-size:.72rem;
+  font-weight:850;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+h1,h2{font-family:Georgia,"Times New Roman",serif}
+h1{
+  margin:0;
+  font-size:clamp(2rem,8.4vw,3.45rem);
+  line-height:1.02;
+  font-weight:700;
+  letter-spacing:-.025em;
+}
+.qualifica{
+  margin:6px 0 0;
+  color:var(--muted);
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(1rem,4vw,1.22rem);
+  font-style:italic;
+}
+.featured{
+  overflow:hidden;
+  border:1px solid rgba(113,51,29,.18);
+  border-radius:28px;
+  background:linear-gradient(145deg,var(--paper),#f3e2ca);
+  box-shadow:var(--shadow);
+}
+.featured-media{
+  position:relative;
+  min-height:286px;
+  display:grid;
+  place-items:center;
+  padding:30px;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 42%,rgba(255,250,242,.26),transparent 42%),
+    linear-gradient(145deg,#c05f31,var(--terracotta-dark));
+}
+.featured-media::before,
+.featured-media::after{
+  content:"";
+  position:absolute;
+  border:1px solid rgba(255,250,242,.16);
+  border-radius:50%;
+}
+.featured-media::before{width:340px;height:340px}
+.featured-media::after{width:470px;height:470px}
+.featured-media img{
+  position:relative;
+  z-index:1;
+  width:min(218px,62vw);
+  height:min(218px,62vw);
+  display:block;
+  object-fit:cover;
+  border-radius:25%;
+  box-shadow:0 22px 44px rgba(45,20,10,.3);
+}
+.featured-body{padding:22px}
+.section-label{
+  margin:0 0 8px;
+  color:var(--terracotta);
+  font-size:.72rem;
+  font-weight:850;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+}
+.featured h2{
+  margin:0;
+  font-size:clamp(1.85rem,7vw,2.75rem);
+  line-height:1.08;
+}
+.button{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:52px;
+  margin-top:19px;
+  padding:13px 20px;
+  border-radius:999px;
+  color:#fffaf2;
+  background:linear-gradient(135deg,#c96638,var(--terracotta-dark));
+  box-shadow:0 12px 28px rgba(113,51,29,.24);
+  font-weight:850;
+  text-decoration:none;
+}
+.button svg{width:19px;height:19px}
+.section-head{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  margin:30px 2px 14px;
+}
+.section-head h2{margin:0;font-size:1.55rem}
+.section-head span{color:var(--terracotta);font-size:1.2rem;line-height:1}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+}
+.tile{
+  min-height:148px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:20px;
+  padding:19px;
+  border:1px solid rgba(113,51,29,.16);
+  border-radius:23px;
+  background:linear-gradient(145deg,rgba(255,250,242,.9),rgba(244,232,216,.72));
+  box-shadow:0 14px 32px rgba(81,36,22,.1);
+  text-decoration:none;
+  transition:transform .18s ease,border-color .18s ease,background .18s ease;
+}
+.tile:active{transform:scale(.982);border-color:rgba(180,85,45,.5)}
+.tile-icon{
+  width:52px;
+  height:52px;
+  display:grid;
+  place-items:center;
+  border-radius:17px;
+  color:var(--terracotta-dark);
+  background:rgba(180,85,45,.11);
+  border:1px solid rgba(180,85,45,.18);
+}
+.tile-icon svg{width:29px;height:29px}
+.tile strong{
+  display:block;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1.22rem;
+  line-height:1.15;
+}
+.tile small{
+  display:block;
+  margin-top:5px;
+  color:var(--terracotta);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:1rem;
+  line-height:1;
+}
+.note{
+  display:flex;
+  gap:11px;
+  align-items:flex-start;
+  margin:22px 2px 0;
+  padding:15px 16px;
+  border:1px solid rgba(113,51,29,.15);
+  border-radius:18px;
+  color:var(--muted);
+  background:rgba(255,250,242,.55);
+  font-size:.93rem;
+  line-height:1.45;
+}
+.note svg{flex:0 0 20px;width:20px;height:20px;color:var(--terracotta);margin-top:1px}
+.bottom-nav{
+  position:fixed;
+  z-index:10;
+  left:50%;
+  bottom:0;
+  transform:translateX(-50%);
+  width:min(100%,780px);
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  padding:9px 10px calc(9px + env(safe-area-inset-bottom));
+  border-top:1px solid rgba(113,51,29,.18);
+  background:rgba(255,250,242,.92);
+  box-shadow:0 -12px 32px rgba(81,36,22,.09);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+}
+.bottom-nav a{
+  min-height:58px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  border-radius:16px;
+  color:#7a5c49;
+  font-size:.74rem;
+  font-weight:750;
+  text-decoration:none;
+}
+.bottom-nav svg{width:24px;height:24px}
+.bottom-nav a.active{color:var(--terracotta-dark);background:rgba(180,85,45,.12)}
+@media (min-width:620px){
+  .app-shell{padding-left:28px;padding-right:28px}
+  .featured{display:grid;grid-template-columns:44% 56%;min-height:330px}
+  .featured-media{min-height:330px}
+  .featured-body{align-self:center;padding:30px}
+  .tile{min-height:158px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tile{transition:none}
+}
 </style>
-<link rel="stylesheet" href="/aegis/footer.css">
 </head>
 <body>
-<header>
-<p>ARCHIVIO DOCUMENTALE CALATABIANO</p>
-<h1>ADC Calatabiano</h1>
-<p class="intro">Fonti storiche e percorsi di ricerca. Questa è la schermata locale dell'app: con una connessione attiva, l'app apre direttamente la sezione ADC del sito. Se stai leggendo questa pagina, probabilmente la connessione manca o è instabile — riprova tra poco, oppure apri una delle sezioni dell'Archivio qui sotto.</p>
-</header>
-<main aria-label="Sezioni dell'Archivio">
-<a class="item" href="https://michelebottino.it/adc/" target="_blank" rel="noopener noreferrer"><strong>Archivio</strong><small>Ingresso e dossier</small></a>
-<a class="item" href="https://michelebottino.it/adc/fonti/" target="_blank" rel="noopener noreferrer"><strong>Fonti e documenti</strong><small>Testimonianze, riferimenti e verifiche</small></a>
-<a class="item" href="https://michelebottino.it/adc/atlante/" target="_blank" rel="noopener noreferrer"><strong>Atlante</strong><small>Luoghi e territorio</small></a>
-<a class="item" href="https://michelebottino.it/adc/cerca/" target="_blank" rel="noopener noreferrer"><strong>Ricerca documentaria</strong><small>Cerca nei percorsi ADC</small></a>
-</main>
-<footer>
-<p>App ufficiale dell'Archivio Documentale Calatabiano · ADC Calatabiano.</p>
-<p><a href="https://michelebottino.it/adc/installa/" target="_blank" rel="noopener noreferrer">Installa l'app web ADC su Android, iOS, tablet o PC</a></p>
-<div class="aegis-footer-signature"><a href="https://dark-aronte.github.io/aegis-system/" target="_blank" rel="noopener noreferrer" aria-label="ARONTE AEGIS: informazioni sul sistema di verifica dell’integrità"><img src="/aegis/aegis.svg" width="33" height="33" alt="" loading="lazy"><span><strong>INTEGRITÀ DIGITALE · ARONTE AEGIS</strong><small>Tecnologia sviluppata da Dark Aronte</small></span></a></div>
-</footer>
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 8h28M13 8v4h22V8M16 12v24M24 12v24M32 12v24M11 36h26M9 42h30"/><path d="M16 18v4M24 18v4M32 18v4M16 27v4M24 27v4M32 27v4"/></svg>
+    </div>
+    <div>
+      <h1>ADC Calatabiano</h1>
+      <p class="qualifica">Archivio Documentale Calatabiano</p>
+    </div>
+  </header>
+
+  <main>
+    <article class="featured" aria-labelledby="featured-title">
+      <div class="featured-media">
+        <img src="https://michelebottino.it/adc/icons/adc-512.png" alt="Icona dell'Archivio Documentale Calatabiano" fetchpriority="high">
+      </div>
+      <div class="featured-body">
+        <p class="section-label">In evidenza</p>
+        <h2 id="featured-title">L'Archivio</h2>
+        <a class="button" href="https://michelebottino.it/adc/">
+          Entra nell'Archivio
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </article>
+
+    <div class="section-head"><h2>Sezioni</h2><span aria-hidden="true">◆</span></div>
+    <nav class="grid" aria-label="Sezioni dell'Archivio">
+      <a class="tile" href="https://michelebottino.it/adc/atlante/">
+        <span class="tile-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 7 5 11v30l10-4 18 4 10-4V7l-10 4z"/><path d="M15 7v30M33 11v30"/><circle cx="24" cy="22" r="4"/><path d="M24 26v7"/></svg></span>
+        <span><strong>Atlante</strong><small>→</small></span>
+      </a>
+      <a class="tile" href="https://michelebottino.it/adc/fonti/">
+        <span class="tile-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6h22a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H14"/><path d="M14 6a4 4 0 0 0-4 4v28a4 4 0 0 0 4 4"/><path d="M18 15h15M18 22h15M18 29h9"/><circle cx="34" cy="33" r="4"/><path d="M32.5 33h3M34 31.5v3"/></svg></span>
+        <span><strong>Fonti</strong><small>→</small></span>
+      </a>
+      <a class="tile" href="https://michelebottino.it/adc/cerca/">
+        <span class="tile-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="21" cy="21" r="12"/><path d="M30.5 30.5 42 42"/><path d="M16 21h10M21 16v10"/></svg></span>
+        <span><strong>Cerca</strong><small>→</small></span>
+      </a>
+      <a class="tile" href="https://michelebottino.it/adc/installa/">
+        <span class="tile-icon"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="13" y="4" width="22" height="40" rx="3"/><path d="M24 12v15M17.5 20.5 24 27l6.5-6.5"/><path d="M17 36h14"/></svg></span>
+        <span><strong>Installa</strong><small>→</small></span>
+      </a>
+    </nav>
+
+    <p class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span>Serve la connessione per aprire le sezioni.</span>
+    </p>
+  </main>
+</div>
+
+<nav class="bottom-nav" aria-label="Navigazione dell'app">
+  <a class="active" href="index.html" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10.5 9-7 9 7"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+    Home
+  </a>
+  <a href="https://michelebottino.it/adc/atlante/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 3 6v14l5-2 8 2 5-2V4l-5 2z"/><path d="M8 4v14M16 6v14"/></svg>
+    Atlante
+  </a>
+  <a href="https://michelebottino.it/adc/fonti/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h12A2.5 2.5 0 0 1 21.5 6v14.5H7"/><path d="M7 3.5A2.5 2.5 0 0 0 4.5 6v14.5H7"/><path d="M9 8h8M9 12h8"/></svg>
+    Fonti
+  </a>
+  <a href="https://michelebottino.it/adc/cerca/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    Cerca
+  </a>
+</nav>
 </body>
 </html>
