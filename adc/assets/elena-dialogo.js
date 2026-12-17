@@ -527,14 +527,8 @@
     if(initial && initial.length<=160)run(initial);
   }
   function officialRecording(r, document) {
-    if (!(r.kind==='documentary' && r.id==='E-026-A01-A03' && r.text==="Nel marzo 1213 Costanza, insieme al figlio Enrico, confermò alla Chiesa di Catania il castello di Calatabiano con le sue pertinenze. Il privilegio ricorda che il castello era stato acquisito al fisco regio dopo la vicenda del conte Pagano de Parisio e successivamente affidato al conte Arnaldo. Il testo menziona un pagamento di 15.000 tarì ad Arnaldo o al suo procuratore. Si tratta di un privilegio di concessione e conferma, non del contratto originale di compravendita.")) return null;
-    const audio = document.createElement('audio');
-    audio.className = 'elena-recorded-answer';
-    audio.controls = true;
-    audio.preload = 'none';
-    audio.src = '/adc/audio/elena-serena-risposta-E-026-A01-A03.mp3?v=20261126';
-    audio.setAttribute('aria-label', 'Ascolta la risposta con la voce ufficiale di Elena');
-    return audio;
+    // Componente vocale sospesa temporaneamente.
+    return null;
   }
 
   return {normalize,tokens,rank,reply,officialRecording,findPassages,serviceAnswer,knowledgeAnswer,publishedPassageFor,researchStatus,contextualQuery,safeUrl,findPublicPages,mount};
