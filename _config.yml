@@ -6,6 +6,7 @@ exclude:
   - tests
   - supabase
   - AGENTS.md
+  - adc/audit-privacy-inventory.js
   - "*.md"
   - "*/*.md"
   - "*/*/*.md"
