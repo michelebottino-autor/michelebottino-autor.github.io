@@ -9,7 +9,7 @@ concurrency:
   group: android-adc-debug-${{ github.ref }}
   cancel-in-progress: true
 permissions:
-  contents: read
+  contents: write
 jobs:
   build-debug-apk:
     runs-on: ubuntu-latest
@@ -55,3 +55,11 @@ jobs:
           path: app-android/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
+      - name: Pubblica APK a indirizzo stabile (Release)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        working-directory: ${{ github.workspace }}
+        run: |
+          cp app-android/android/app/build/outputs/apk/debug/app-debug.apk ADCCalatabiano.apk
+          gh release view app-adc >/dev/null 2>&1 || gh release create app-adc --title "App ADC Calatabiano — Android" --notes "App Android ufficiale dell'Archivio ADC Calatabiano. Scarica ADCCalatabiano.apk e installalo sul tuo dispositivo Android."
+          gh release upload app-adc ADCCalatabiano.apk --clobber
