@@ -3,7 +3,6 @@
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
 const path=require('node:path');
-const crypto=require('node:crypto');
 const root=path.resolve(__dirname,'../..');
 const targets=['adc/assets/elena-presenza.js','adc/elena/index.html','adc/assets/elena-dialogo.js'];
 for(const file of targets){
@@ -15,21 +14,8 @@ for(const file of targets){
  }
  assert.deepEqual(visible,[],file+' contiene testo pubblico Paola: '+visible.join('; '));
 }
-const widget=fs.readFileSync(path.join(root,'adc/assets/elena-presenza.js'),'utf8');
-assert(widget.includes('Ascolta un campione della voce'),'Pulsante del campione vocale Elena assente');
-assert(widget.includes('Ferma il campione'),'Comando di arresto del campione vocale assente');
-assert.doesNotMatch(widget,/speechSynthesis|elena-paola-.*\.mp3/,'Il campione ufficiale non deve essere sostituito');
-const sample='/adc/audio/elena-voce-ufficiale-tramonto.mp3';
-for(const target of ['adc/assets/elena-presenza.js','adc/elena/index.html']){
- assert(fs.readFileSync(path.join(root,target),'utf8').includes(sample),target+' non usa il campione ufficiale');
+for(const target of [...targets,'adc/index.html','adc/monasteri/terre-e-acque/index.html']){
+ const source=fs.readFileSync(path.join(root,target),'utf8');
+ assert.doesNotMatch(source,/<audio\b|new Audio\s*\(|speechSynthesis|\.mp3\b/i,target+' contiene riproduzione vocale');
 }
-assert.ok(fs.existsSync(path.join(root,sample)),'File della voce ufficiale mancante');
-const officialAudio=fs.readFileSync(path.join(root,sample));
-assert.equal(crypto.createHash('sha256').update(officialAudio).digest('hex'),
- 'fd781427039f940dd1e79dba95d77a6cf9aba37410312dc542d2fe1e307997f6',
- 'Il campione ufficiale deve coincidere con la registrazione approvata');
-const welcome='/adc/audio/elena-presentazione-adc.mp3';
-const home=fs.readFileSync(path.join(root,'adc/index.html'),'utf8');
-assert.match(home, /<audio[^>]+src="\/adc\/audio\/elena-presentazione-adc\.mp3\?v=20261126-v11"/);
-assert.ok(fs.existsSync(path.join(root,welcome)),'Presentazione audio ADC mancante');
-console.log('ELENA_IDENTITA_OK: interfaccia pubblica Elena e campione ufficiale.');
+console.log('ELENA_IDENTITA_OK: identità pubblica e modalità testuale.');
