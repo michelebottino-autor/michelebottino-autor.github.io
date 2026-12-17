@@ -1,7 +1,7 @@
 /* App installabile Michele Bottino: rete prioritaria, archivio pubblico offline. ADC ha un'app separata. */
-const CACHE='mb-static-v33-20261210-contrast';
-const freshAssets=new Set(['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
-const CORE=['/assets/data/mb-public-analytics.json','/analytics-consenso.js','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
+const CACHE='mb-static-v34-20261217-author-identity';
+const freshAssets=new Set(['/assets/css/mb-author-identity-20261217.css','/assets/data/mb-public-analytics.json','/analytics-consenso.js','/pwa-init.js','/app-shell.js','/app-shell.css','/mobile-platform.css','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css']);
+const CORE=['/assets/css/mb-author-identity-20261217.css','/assets/data/mb-public-analytics.json','/analytics-consenso.js','/assets/css/mb-mobile-compat-20261207.css','/assets/css/mb-complete-menu.css','/assets/css/mb-final-footer.css','/','/offline.html','/site-uniform.css','/mobile-platform.css','/pwa-init.js','/app-shell.js','/app-shell.css','/assets/css/mb-global-responsive-2026.css','/manifest.webmanifest','/installa/','/installa/install.js','/opere/','/articoli/','/segui/','/lettori/','/lettori/lettori.css','/lettori/lettori.js','/articoli/archivio.css','/ricerca/','/analisi-documentaria/','/icons/mb-192.png','/icons/mb-512.png','/images/verifica-fonti-michele-bottino.png'];
 const MAX_PAGES=35;
 const MAX_ASSETS=100;
 const suspendedPaths=new Set(["/articoli/erba/","/articoli/yara/","/articoli/montagnareale/","/articoli/contessa-carini/","/articoli/jack-lo-squartatore/","/en/articoli/erba/","/en/articoli/yara/","/en/articoli/montagnareale/","/en/articoli/contessa-carini/","/en/articoli/jack-lo-squartatore/","/de/articoli/erba/","/de/articoli/yara/","/de/articoli/montagnareale/","/de/articoli/contessa-carini/","/de/articoli/jack-lo-squartatore/","/es/articoli/erba/","/es/articoli/yara/","/es/articoli/montagnareale/","/es/articoli/contessa-carini/","/es/articoli/jack-lo-squartatore/"]);
@@ -69,3 +69,4 @@ self.addEventListener('fetch',event=>{
     return response;
   }).catch(async()=>{const cache=await caches.open(CACHE);return (await cache.match(req))||Response.error()}));
 });
+
