@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-16T23:59:48+00:00",
+  "checked_at": "2026-12-17T12:55:11+00:00",
   "meaning": "Controllo tecnico URL; non attesta validita' giuridica, aggiornamento degli orari o correttezza dei recapiti.",
   "entries": [
     {
@@ -101,7 +101,7 @@
     {
       "id": "directory:events",
       "url": "https://comune.calatabiano.ct.it/it/eventi",
-      "status": "raggiungibile"
+      "status": "errore_http"
     },
     {
       "id": "directory:faq",
