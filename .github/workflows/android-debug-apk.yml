@@ -1,4 +1,4 @@
-name: Android APK di prova
+name: App ADC Calatabiano — APK debug
 on:
   workflow_dispatch:
   push:
@@ -6,7 +6,7 @@ on:
       - 'app-android/**'
       - '.github/workflows/android-debug-apk.yml'
 concurrency:
-  group: android-debug-${{ github.ref }}
+  group: android-adc-debug-${{ github.ref }}
   cancel-in-progress: true
 permissions:
   contents: read
@@ -37,6 +37,8 @@ jobs:
         run: npm install --no-audit --no-fund
       - name: Genera progetto Android
         run: npx cap add android
+      - name: Genera icone app da assets/icon.png (icona ufficiale approvata)
+        run: npx @capacitor/assets generate --iconBackgroundColor '#b4552d' --iconBackgroundColorDark '#b4552d'
       - name: Sincronizza contenuti
         run: npx cap sync android
       - name: Crea APK debug
@@ -46,10 +48,10 @@ jobs:
           ./gradlew assembleDebug --no-daemon
       - name: Verifica APK generato
         run: test -s android/app/build/outputs/apk/debug/app-debug.apk
-      - name: Conserva APK di prova
+      - name: Conserva APK scaricabile
         uses: actions/upload-artifact@v4
         with:
-          name: michele-bottino-android-debug
+          name: ADC-Calatabiano-App-debug
           path: app-android/android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 14
