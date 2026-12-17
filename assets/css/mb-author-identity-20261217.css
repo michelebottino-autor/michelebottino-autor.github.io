@@ -234,3 +234,6 @@ html.mb-r17-root body.mb-r17 footer.mb-r17-footer .mb-preferences-control *{colo
  html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a,
  html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav>a:nth-last-child(-n+2){grid-column:auto!important}
 }
+
+/* Riferimenti documentari leggibili anche a 320 pixel. */
+@media(max-width:350px){html.mb-r17-root body.mb-r17 main .mb-source-reference{white-space:normal!important;overflow-wrap:anywhere!important;max-width:100%!important}}
