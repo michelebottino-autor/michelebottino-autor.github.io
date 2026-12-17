@@ -1,0 +1,19 @@
+# michelebottino.it — GitHub Pages
+# File di lavoro interni: restano nel repository
+# ma non vengono pubblicati sul sito.
+exclude:
+  - scripts
+  - tests
+  - supabase
+  - AGENTS.md
+  - "*.md"
+  - "*/*.md"
+  - "*/*/*.md"
+  - "*/*/*/*.md"
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
