@@ -20,6 +20,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Firma stabile (keystore da secret)
+        env:
+          KEYSTORE_B64: ${{ secrets.MB_ADC_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            mkdir -p "$HOME/.android"
+            echo "$KEYSTORE_B64" | base64 -d > "$HOME/.android/debug.keystore"
+            echo "Keystore stabile installato."
+          else
+            echo "Secret assente: firma debug temporanea del runner."
+          fi
       - name: Node.js 22
         uses: actions/setup-node@v4
         with:
