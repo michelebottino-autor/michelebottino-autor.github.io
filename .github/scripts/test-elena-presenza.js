@@ -41,7 +41,7 @@ async function run(query, resources={}){
   const document={querySelector(){return null;},createElement(tag){return tag==='aside'?widget:new Element(tag);},body:{append(){}},head:{append(){},appendChild(){}},addEventListener(){}};
   const window={ElenaADCDialogo:engine,location:{pathname:'/adc/'},scrollY:0,addEventListener(){},matchMedia(){return {matches:false};},requestAnimationFrame(fn){fn();}};
   const data={'/adc/assets/elena-indice.json':index,'/adc/assets/elena-risposte-approvate.json':approved,...resources};
-  class FakeAudio {constructor(){this.paused=true;this.currentTime=0;} addEventListener(){} pause(){this.paused=true;} play(){this.paused=false;return Promise.resolve();}}
+  class FakeAudio {constructor(){throw Error('Riproduzione vocale sospesa');}}
   const context={document,window,Audio:FakeAudio,location:{pathname:'/adc/'},fetch:async url=>{requests.push(url);return {ok:Object.hasOwn(data,url),json:async()=>data[url]};},Promise,Error,Array,String};
   vm.runInNewContext(source,context,{filename:'elena-presenza.js'});
   input.value=query;
@@ -71,7 +71,8 @@ async function run(query, resources={}){
   console.log('PASS: dati reali → indice → link Processo 334, senza risposta inventata.');
 
   const official=await run(approved.answers[0].question);
-  assert(official.recording?.src.endsWith('/elena-serena-risposta-E-026-A01-A03.mp3?v=20261126'));
+  assert.equal(official.recording,undefined,'Nessuna registrazione durante la sospensione');
+  assert(official.text.includes(approved.answers[0].answer),'Risposta documentaria conservata');
 
   const changed=structuredClone(approved);
   changed.answers[0].answer+=' Testo modificato.';
