@@ -1,9 +1,14 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-12-18T12:35:08+00:00",
+  "checked_at": "2026-12-18T21:54:09+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
+    {
+      "date": "2026-12-18",
+      "title": "DIVIETO uso di petardi, botti, e fuochi d'artificio di qualsiasi tipologia benchè di libera vendita, dal 19 Dicembre al 6 Gennaio",
+      "url": "https://comune.calatabiano.ct.it/it/news/divieto-di-uso-di-petardi-botti-e-fuochi-d-artificio-pirotecnici-di-qualsiasi-tipologia-benche-di-libera-vendita-al-fine-di-prevenire-e-di-eliminare-gravi-pericoli-che-minacciano-l-incolumita-pubblica-e-la-sicurezza-urbana-dal-19-dicembre-2026-a"
+    },
     {
       "date": "2026-12-15",
       "title": "Convocazione seduta del Consiglio Comunale in sessione ordinaria del giorno 22/12/2026 ore 17:30",
@@ -58,11 +63,6 @@
       "date": "2026-10-23",
       "title": "Elenco dei Candidati ammessi alla candidatura",
       "url": "https://comune.calatabiano.ct.it/it/news/elenco-dei-candidati-ammessi-alla-candidatura"
-    },
-    {
-      "date": "2026-10-09",
-      "title": "AVVISO Riapertura termini iscrizione alla consulta Giovanile",
-      "url": "https://comune.calatabiano.ct.it/it/news/avviso-iscrizione-alla-consulta-giovanile"
     }
   ]
 }
