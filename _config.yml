@@ -20,6 +20,10 @@ exclude:
   - adc/ricerche
   - adc/test-privacy-inventory.js
   - adc/test-rights-links.js
+  # Pagina Processo 334 offline fino a valutazione scientifica
+  # (decisione di Michele, 19/12/2026): il sorgente resta nel
+  # repository, ma la pagina non viene pubblicata sul sito.
+  - adc/processo-334
   - "*.md"
   - "*/*.md"
   - "*/*/*.md"
