@@ -24,6 +24,10 @@ exclude:
   # (decisione di Michele, 19/12/2026): il sorgente resta nel
   # repository, ma la pagina non viene pubblicata sul sito.
   - adc/processo-334
+  # Copia della stessa pagina nel pacchetto app Android (decisione
+  # di Michele, 19/12/2026): il file resta nel repository per la
+  # build dell app, ma non viene piu servito dal sito.
+  - app-android/www/processo-334.html
   - "*.md"
   - "*/*.md"
   - "*/*/*.md"
