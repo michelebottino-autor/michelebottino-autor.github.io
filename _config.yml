@@ -7,6 +7,19 @@ exclude:
   - supabase
   - AGENTS.md
   - adc/audit-privacy-inventory.js
+  # Blocco A1 (19/12/2026) - file interni ADC: restano nel repository,
+  # non vengono piu serviti dal sito. Prima dell esclusione e stato
+  # verificato che nessuna pagina live li carica. NON escludere invece:
+  # adc/memorie/config.json, adc/memorie/registro.json,
+  # adc/contatore-config.json, adc/presenza-config.json e
+  # adc/verifica-riproduzioni-184-334/corrispondenze.csv,
+  # perche caricati o linkati da pagine live.
+  - adc/governance
+  - adc/memorie/backend
+  - adc/ricerca
+  - adc/ricerche
+  - adc/test-privacy-inventory.js
+  - adc/test-rights-links.js
   - "*.md"
   - "*/*.md"
   - "*/*/*.md"
