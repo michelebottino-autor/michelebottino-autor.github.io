@@ -3,7 +3,6 @@ Allow: /
 
 # Esclude dai crawler i file tecnici e di lavoro. Non è un controllo di accesso.
 Disallow: /supabase/
-Disallow: /adc/REGISTRO_REVISIONE_EDITORIALE.md
 Disallow: /catalogo/LOCALIZATION.md
 Disallow: /catalogo/QUALITY_STANDARD.md
 Disallow: /corso/REPRODUCIBILITY.md
