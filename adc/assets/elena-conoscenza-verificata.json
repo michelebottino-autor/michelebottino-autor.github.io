@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "2026-12-20",
-  "description": "Archivio pubblico ADC di unità di conoscenza redazionalmente validate; nessuna generazione automatica. Ampliata il 2026-12-20 con 24 voci approvate dall'editore (domande anticipate su archivio, chiese, atlante, economia, regole editoriali, app).",
+  "description": "Archivio pubblico ADC di unità di conoscenza redazionalmente validate; nessuna generazione automatica. Ampliata il 2026-12-20 con 24 voci approvate dall'editore (domande anticipate su archivio, chiese, atlante, economia, regole editoriali, app). Secondo ampliamento 2026-12-20: +13 voci (fatti pubblicati ADC promossi a conoscenza verificata).",
   "entries": [
     {
       "id": "ADC-KB-1213-CASTELLO",
@@ -996,6 +996,488 @@
         {
           "title": "ADC — Installa l'applicazione",
           "url": "/adc/installa/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-NOME-ORIGINI",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Origini del nome Calatabiano",
+      "question_intents": [
+        "etimologia",
+        "nome"
+      ],
+      "must_match_any": [
+        "calatabiano",
+        "nome"
+      ],
+      "must_match_subject": [
+        "calatabiano"
+      ],
+      "keywords": [
+        "qal'a",
+        "arabo",
+        "biano",
+        "significa",
+        "da dove viene",
+        "1151",
+        "calatabien"
+      ],
+      "answer": "La prima parte del nome Calatabiano è generalmente ricondotta all'arabo qalʿa, «rocca» o «fortezza». La seconda parte resta incerta: «Biano» è una spiegazione tradizionale, non un personaggio storico identificato. La forma Calatabien compare nella citazione latina di un atto di Eugenio III del dicembre 1151; le edizioni successive riportano Calatabianum (1201) e castrum Calatabiani (1213). Il nome, da solo, non dimostra chi costruì il castello.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "La trascrizione completa dell'edizione del 1151 e il manoscritto non sono stati confrontati direttamente dall'ADC; i rinvii sono a Starrabba (doc. XII) tramite Mellusi, con conferma bibliografica di Imperia.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Percorsi: il nome di Calatabiano",
+          "url": "/adc/percorsi.html#nome-calatabiano",
+          "source_type": "adc_page"
+        },
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-PONTE-ALCANTARA",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Il ponte sull'Alcantara nelle fonti medievali",
+      "question_intents": [
+        "ponte",
+        "viabilita"
+      ],
+      "must_match_any": [
+        "ponte"
+      ],
+      "must_match_subject": [
+        "alcantara",
+        "fiume"
+      ],
+      "keywords": [
+        "idrisi",
+        "idris",
+        "romano",
+        "medievale",
+        "attraversamento",
+        "taormina"
+      ],
+      "answer": "Nel XII secolo al-Idrīsī descrive un ponte su un fiume nella regione di Taormina. Il collegamento preciso con il ponte sull'Alcantara presso Calatabiano è proposto dalla nota di un'edizione moderna: non è un'identificazione esplicita del passo medievale. Anche la datazione romana del manufatto richiede ulteriori verifiche archeologiche.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "La presenza di un ponte nella descrizione e la sua identificazione topografica sono testimonianze di livello diverso; il dossier ADC le distingue.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Il ponte sull'Alcantara nelle fonti medievali",
+          "url": "/adc/ponte-alcantara-medievale/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-GULLIA-PANAGIA",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "I mulini di Gullia, Panagia e Miga non sono attestati a Calatabiano",
+      "question_intents": [
+        "mulini medievali",
+        "esclusione"
+      ],
+      "must_match_any": [
+        "gullia",
+        "panagia",
+        "miga"
+      ],
+      "must_match_subject": [
+        "mulino",
+        "acqua"
+      ],
+      "keywords": [
+        "maniace",
+        "san filippo",
+        "dimenna",
+        "monasteri",
+        "1101",
+        "1217",
+        "1225",
+        "pergamene"
+      ],
+      "answer": "Le pergamene dei monasteri di San Filippo di Demenna e Santa Maria di Maniace ricordano diritti d'acqua e mulini — la facoltà di costruire mulini sul Panagia (1101), l'acqua del mulino di Gullia (1217), la controversia per il mulino Miga (1225) — ma riguardano il territorio di Maniace e la valle del Simeto, non Calatabiano: nel 1408 il feudo di Gullia è descritto «in territorio Maniachii». Il Panagia non può essere identificato automaticamente con l'Alcantara. L'Archivio presenta questi atti nel dossier sulle acque medievali proprio per evitare attribuzioni indebite.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Le notizie provengono dall'inventario-regesto dell'Archivio di Stato di Palermo (2022) e dall'edizione di Cusa (1868): sono regesti ed edizioni, non la collazione delle pergamene originali.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Acque, mulini e confini monastici (1101–1245)",
+          "url": "/adc/acque-mulini-confini/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-GRAVINA-INVENTARIO",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "L'inventario Gravina Cruillas e la baronia di Calatabiano",
+      "question_intents": [
+        "inventario",
+        "baronia"
+      ],
+      "must_match_any": [
+        "gravina",
+        "cruillas"
+      ],
+      "must_match_subject": [
+        "baronia",
+        "calatabiano"
+      ],
+      "keywords": [
+        "inventario",
+        "palagonia",
+        "voci 33",
+        "1423",
+        "1698",
+        "assento"
+      ],
+      "answer": "L'inventario dell'Archivio di Stato di Palermo, fondo Gravina Cruillas – Fidecommissaria del principe di Palagonia, descrive tre unità sull'assento della baronia e terra di Calatabiano: voce 33 (1423–1518), voce 34 (1511–1573) e voce 35 (1573–1698). Altre voci riguardano giurisdizione, affitti e il feudo di Bardella.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Sono dati di uno strumento di corredo archivistico, non la lettura integrale dei registri: le voci 33–35 non sono tre proprietà o tre persone, e senza consultare le carte non si possono ricavare nomi dei proprietari, successioni feudali o atti specifici.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Archivio Gravina Cruillas",
+          "url": "/adc/archivio-gravina-cruillas/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-DECIME-1308",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Santa Maria e San Giorgio nelle Rationes decimarum (1308–1310)",
+      "question_intents": [
+        "decime",
+        "chiese medievali"
+      ],
+      "must_match_any": [
+        "1308",
+        "1309",
+        "1310",
+        "decime",
+        "rationes"
+      ],
+      "must_match_subject": [
+        "santa maria",
+        "san giorgio",
+        "calatabiano"
+      ],
+      "keywords": [
+        "sella",
+        "presbitero michele",
+        "presbitero tommaso",
+        "cappellano"
+      ],
+      "answer": "Le Rationes decimarum, nell'edizione di Sella, attestano per Calatabiano: un cappellano (p. 53, n. 536), il presbitero Michele per Santa Maria e San Giorgio (p. 59, n. 670) e il presbitero Tommaso per Santa Maria (p. 67, n. 897). Sono le attestazioni medievali da cui parte lo studio sulle due chiese.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Le pagine a stampa di Sella (1944) e gli originali vaticani devono ancora essere ricollazionati; una numerazione preliminare (n. 525) non è confermata. Le attestazioni non provano una localizzazione precisa né la continuità con gli edifici attuali.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-DIPLOMA-1201",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Il diploma del 1201",
+      "question_intents": [
+        "diploma",
+        "castello"
+      ],
+      "must_match_any": [
+        "1201"
+      ],
+      "must_match_subject": [
+        "castello",
+        "calatabiano"
+      ],
+      "keywords": [
+        "federico",
+        "messina",
+        "pergamena 547",
+        "starrabba"
+      ],
+      "answer": "Per il 1201 il repertorio dell'Archivio segnala un diploma relativo al castello di Calatabiano e alla Chiesa di Messina, collegato nella bibliografia a Federico II (Archivio Ducal Medinaceli, pergamena 547; Starrabba, documento XLIII).",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Questa identificazione bibliografica non equivale alla collazione della pergamena originale.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-CONTROVERSIA-1267",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "La controversia del 1267 sul possesso del castello",
+      "question_intents": [
+        "controversia",
+        "castello"
+      ],
+      "must_match_any": [
+        "1267"
+      ],
+      "must_match_subject": [
+        "castello",
+        "calatabiano"
+      ],
+      "keywords": [
+        "possesso",
+        "pergamena 1019",
+        "starrabba"
+      ],
+      "answer": "Per il 1267 gli studi richiamati dall'Archivio segnalano una controversia relativa al possesso del castello di Calatabiano. Il riferimento documentario pubblicato è l'Archivio Ducal Medinaceli, pergamena 1019 (Starrabba, documento LXXVI).",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "La pergamena originale non è stata ancora collazionata.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-RESTITUZIONE-1282",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "La restituzione del 1282",
+      "question_intents": [
+        "restituzione",
+        "castello"
+      ],
+      "must_match_any": [
+        "1282"
+      ],
+      "must_match_subject": [
+        "castello",
+        "calatabiano"
+      ],
+      "keywords": [
+        "scriptum restitutionis",
+        "medinaceli",
+        "pergamena 1034"
+      ],
+      "answer": "Per il 1282 il repertorio dell'Archivio richiama uno scriptum restitutionis relativo al castello di Calatabiano, noto attraverso gli studi sull'Archivio Ducal Medinaceli (pergamena 1034).",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Non disponiamo di una lettura certificata del facsimile; altri atti di restituzione dello stesso anno non vanno automaticamente attribuiti al castello.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-CROCE-1502",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "La commissione della croce dipinta del 1502",
+      "question_intents": [
+        "croce dipinta",
+        "commissione"
+      ],
+      "must_match_any": [
+        "1502",
+        "croce"
+      ],
+      "must_match_subject": [
+        "san filippo",
+        "calatabiano"
+      ],
+      "keywords": [
+        "salvo d'antonio",
+        "matteo di villa",
+        "arciprete",
+        "24 ottobre",
+        "lignea"
+      ],
+      "answer": "Il 24 ottobre 1502 l'arciprete Matteo di Villa commissionò a Salvo d'Antonio una croce lignea dipinta destinata alla chiesa di San Filippo Siriaco di Calatabiano. La croce è oggi conservata all'Annunziata; al Santissimo Crocifisso si trova una copia.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "La collocazione originaria, quella successiva e l'esistenza di copie vanno distinte: per attribuzione e dettagli documentari occorre consultare il dossier ADC e i suoi rinvii.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Il Crocifisso del 1502",
+          "url": "/adc/crocifisso-1502/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-ZUCCHERO-1537",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Francesco Mirulla e l'arbitrio degli zuccheri del 1537",
+      "question_intents": [
+        "zucchero",
+        "commercio"
+      ],
+      "must_match_any": [
+        "1537"
+      ],
+      "must_match_subject": [
+        "zuccheri",
+        "calatabiano"
+      ],
+      "keywords": [
+        "francesco mirulla",
+        "pietro faraone",
+        "arbitrio",
+        "stracuzzi",
+        "25 maggio"
+      ],
+      "answer": "Una nota di Rosaria Stracuzzi segnala un atto del 25 maggio 1537 nel quale Francesco Mirulla concesse a Pietro Faraone l'arbitrio degli zuccheri per Calatabiano: una testimonianza della continuità della produzione zuccheriera nel Cinquecento.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "La notizia è un riferimento storiografico con rinvio al Notarile dell'Archivio di Stato di Messina (vol. 15, ff. 330–332); l'atto manoscritto non è stato consultato direttamente.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Dossier: Calatabiano nel 1213 e nel 1537",
+          "url": "/adc/dossier-1213-1537/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-NOTAI-MEDIEVALI",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Notai per Calatabiano nel Trecento: Iacobello (1348) e Cunistabili (1356)",
+      "question_intents": [
+        "notai",
+        "trecento"
+      ],
+      "must_match_any": [
+        "notaio",
+        "notai"
+      ],
+      "must_match_subject": [
+        "calatabiano"
+      ],
+      "keywords": [
+        "iacobello",
+        "cunistabili",
+        "1348",
+        "1356",
+        "taormina",
+        "qualificato"
+      ],
+      "answer": "Nel 1348 Nicolò Iacobello è qualificato in un regesto edito come notaio di «Taormina, Calatabiano e Mascali». Nel 1356 il repertorio di Antonino Marrone registra la nomina di Nicolò di Cunistabili, proveniente da Taormina, a notaio «di Calatabiano e suo territorio», con atto emanato a Catania.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Sono regesti e repertori editi, non originali collazionati: non provano che gli atti siano stati rogati a Calatabiano, né la residenza o la durata effettiva dell'incarico.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Notai medievali",
+          "url": "/adc/notai-medievali/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-ARCIPRETE-1531",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Paolo de Renaldo, arciprete di Calatabiano nel 1531",
+      "question_intents": [
+        "arciprete",
+        "cinquecento"
+      ],
+      "must_match_any": [
+        "1531"
+      ],
+      "must_match_subject": [
+        "arciprete",
+        "calatabiano"
+      ],
+      "keywords": [
+        "paolo de renaldo",
+        "mellusi",
+        "san martino",
+        "beneficio"
+      ],
+      "answer": "Secondo la tesi di Giovan Giuseppe Mellusi, in un atto del 22 settembre 1531 Paolo de Renaldo è qualificato arciprete della terra di Calatabiano. L'atto riguarda l'affitto di un beneficio di San Martino situato a Taormina, non a Calatabiano.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "Il dato è tratto dalla tesi di Mellusi, che cita l'Archivio di Stato di Messina, Notarile, notaio Francesco Calvo senior, vol. 45, ff. 38r–v: la collocazione è confermata dall'inventario, ma le due carte originali non sono state ancora lette.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Chiese del Cinquecento",
+          "url": "/adc/chiese-cinquecento/",
+          "source_type": "adc_page"
+        }
+      ]
+    },
+    {
+      "id": "ADC-KB-CHIESE-1594",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "subject": "Due chiese sacramentali a Calatabiano nel 1594",
+      "question_intents": [
+        "chiese",
+        "relazione ecclesiastica"
+      ],
+      "must_match_any": [
+        "1594"
+      ],
+      "must_match_subject": [
+        "chiese",
+        "calatabiano"
+      ],
+      "keywords": [
+        "sacramentali",
+        "relazione",
+        "mellusi",
+        "quali erano"
+      ],
+      "answer": "Giovan Giuseppe Mellusi, illustrando la relazione ecclesiastica del 1594, indica per Calatabiano due chiese sacramentali — chiese nelle quali sacerdoti incaricati amministravano i sacramenti in nome dell'arciprete o parroco. Lo studio non ne riporta le intitolazioni.",
+      "evidence_status": "DATO_PUBBLICATO_ADC_CON_LIMITI_DICHIARATI",
+      "evidence_limitations": "È un'interpretazione pubblicata da Mellusi, non una trascrizione ADC del manoscritto (Archivio Apostolico Vaticano, Relationes dioecesium 517A); il foglio preciso resta da identificare e le due chiese non vanno identificate automaticamente con Santa Maria e San Giorgio.",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Secondo pacchetto di addestramento approvato dall'editore Michele Bottino il 2026-12-20: promozione a conoscenza verificata dei fatti già pubblicati dall'ADC e voce di esclusione su Gullia/Panagia/Miga dal dossier sulle acque medievali; limiti di prova dichiarati voce per voce.",
+      "sources": [
+        {
+          "title": "ADC — Chiese del Cinquecento",
+          "url": "/adc/chiese-cinquecento/",
           "source_type": "adc_page"
         }
       ]
