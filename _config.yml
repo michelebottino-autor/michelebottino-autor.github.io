@@ -12,8 +12,9 @@ exclude:
   # verificato che nessuna pagina live li carica. NON escludere invece:
   # adc/memorie/config.json, adc/memorie/registro.json,
   # adc/contatore-config.json, adc/presenza-config.json e
-  # adc/verifica-riproduzioni-184-334/corrispondenze.csv,
-  # perche caricati o linkati da pagine live.
+  # perche caricati o linkati da pagine live. (Il CSV delle
+  # corrispondenze era in questo elenco fino al 20/12/2026: da
+  # allora la sua cartella e esclusa per intero, vedi Blocco 2.)
   - adc/governance
   - adc/memorie/backend
   - adc/ricerca
@@ -28,6 +29,13 @@ exclude:
   # di Michele, 19/12/2026): il file resta nel repository per la
   # build dell app, ma non viene piu servito dal sito.
   - app-android/www/processo-334.html
+  # Pagine di verifica delle riproduzioni 184/334 offline
+  # (decisione di Michele, Blocco 2, 20/12/2026): affermazione
+  # di coincidenza ritirata dopo la verifica sui file; i
+  # sorgenti restano nel repository, non vengono pubblicati.
+  - adc/verifica-riproduzioni-184-334
+  - en/studies/image-provenance-184-334
+  - app-android/www/verifica-riproduzioni-184-334.html
   - "*.md"
   - "*/*.md"
   - "*/*/*.md"
