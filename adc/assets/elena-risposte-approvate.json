@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "description": "Risposte documentarie sottoposte a controllo editoriale ADC, con citazioni e limiti espliciti.",
+  "description": "Risposte documentarie sottoposte a controllo editoriale ADC, con citazioni e limiti espliciti. Ampliata il 2026-12-20 con 37 risposte canoniche dei pacchetti di addestramento Elena 1 e 2, approvate dall'editore.",
   "answers": [
     {
       "id": "E-026-A01-A03",
@@ -18,6 +18,727 @@
           "page": "47–49",
           "url": "/adc/dossier-1213-1537/",
           "source_type": "printed_edition"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A01",
+      "question": "Archivio Documentale Calatabiano — natura del progetto",
+      "answer": "L'Archivio Documentale Calatabiano (ADC) è un progetto culturale indipendente, ideato e curato da Michele Bottino, che raccoglie, studia e rende accessibili documenti, fotografie e testimonianze sulla storia di Calatabiano. La famiglia Bottino lo mette gratuitamente a disposizione della comunità: cittadini, scuole e ricercatori. L'ADC non è un archivio comunale né una fondazione giuridicamente costituita, e la consultazione del sito è gratuita.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Descrizione istituzionale pubblicata nella pagina principale dell'Archivio.",
+      "sources": [
+        {
+          "title": "ADC — Pagina principale",
+          "url": "/adc/",
+          "source_type": "adc_page",
+          "page": "pagina principale dell'Archivio"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A02",
+      "question": "Dedica dell'Archivio ad Antonino Bottino",
+      "answer": "L'Archivio è dedicato alla memoria di Antonino Bottino, storico impiegato comunale di Calatabiano e appassionato della storia del paese. Il ricordo del suo interesse per il territorio accompagna l'impegno della famiglia Bottino nella conservazione e nella diffusione della memoria locale.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Notizia pubblicata nella pagina principale dell'Archivio.",
+      "sources": [
+        {
+          "title": "ADC — Origine e dedica",
+          "url": "/adc/",
+          "source_type": "adc_page",
+          "page": "pagina principale dell'Archivio"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A03",
+      "question": "Elena — chi è e come funziona",
+      "answer": "Sono Elena, la guida dell'Archivio Documentale Calatabiano. Non sono un'intelligenza artificiale generativa: lavoro su dati approvati dalla redazione dell'Archivio — fatti verificati, indice delle pagine e risposte controllate — e ti aiuto a trovare le fonti consultabili, distinguendo ciò che è documentato da ciò che resta da verificare. Se una risposta non è nei dati approvati, te lo dico e ti indico dove cercare.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Descrizione funzionale del sistema pubblicata e verificata sul sito (sistema statico su dati approvati).",
+      "sources": [
+        {
+          "title": "ADC — La guida dell'Archivio",
+          "url": "/adc/",
+          "source_type": "adc_page",
+          "page": "pagina principale dell'Archivio"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A04",
+      "question": "Presentazioni audio delle chiese lette da Elena",
+      "answer": "Le schede delle chiese dell'Archivio hanno una presentazione audio letta da me: la trovi nel lettore in cima a ciascuna scheda, con la trascrizione completa. La riga di credito è «Testo: Archivio Documentale Calatabiano · Lettura: Elena».",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Stato verificato dal vivo sulle dieci schede delle chiese (dicembre 2026).",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A05",
+      "question": "Come contribuire all'Archivio con foto, documenti e testimonianze",
+      "answer": "Puoi contribuire alla memoria del paese con fotografie, documenti e testimonianze familiari: l'Archivio li raccoglie, li valuta e li distingue dai riscontri documentari prima di pubblicarli. Trovi le indicazioni nella pagina «Contribuisci alla memoria del paese» e puoi scrivere all'Archivio tramite i contatti del sito. Ogni materiale resta dei suoi titolari: vengono sempre indicati provenienza e diritti.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Modalità descritte nelle pagine pubbliche dell'Archivio; la valutazione editoriale precede ogni pubblicazione.",
+      "sources": [
+        {
+          "title": "ADC — Pagina principale, sezione Contribuisci",
+          "url": "/adc/",
+          "source_type": "adc_page",
+          "page": "pagina principale dell'Archivio"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A06",
+      "question": "Le chiese di Calatabiano — percorso e schede",
+      "answer": "Il percorso delle chiese dell'Archivio comprende: Maria Santissima Annunziata, la chiesa madre del borgo attuale; Gesù e Maria; la Madonna del Carmine e il Santissimo Crocifisso (San Filippo Siriaco) nella Terra Vecchia; la Madonna di Lourdes; la cappella della Madonna di Valverde; San Giuseppe in piazza Crispi e San Giuseppe di Pasteria; Maria Santissima dell'Imperio presso l'Alcantara; Sant'Antonio da Padova a San Marco; i ruderi detti di San Giorgio medievale; e la chiesa rurale di Santa Venera di Trappitello. Ogni chiesa ha una scheda con storia, documenti e presentazione audio.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Elenco e sintesi pubblicati nella pagina del percorso delle chiese.",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A07",
+      "question": "Perché si parla di due chiese madri",
+      "answer": "Il Santissimo Crocifisso, sulla collina della Terra Vecchia, è ricordato dal Comune come l'antica chiesa madre di Calatabiano. Maria Santissima Annunziata è invece la chiesa madre del borgo attuale: il pannello civico attribuisce la costruzione del suo edificio agli anni 1737–1740, mentre la data del 27 giugno 1881, riportata dalla Diocesi, riguarda l'erezione della parrocchia e non la costruzione della chiesa.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Risposta di orientamento preparata dall'ADC e pubblicata nella pagina delle chiese, con rinvio alle schede delle due chiese.",
+      "sources": [
+        {
+          "title": "ADC — Domande sulla storia delle chiese",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A08",
+      "question": "Santissimo Crocifisso e San Filippo Siriaco — stesso edificio; la croce dipinta del 1502",
+      "answer": "Nella Terra Vecchia, Santissimo Crocifisso e San Filippo Siriaco sono due nomi dello stesso edificio, legato alla devozione per San Filippo Siriaco e alla tradizionale Calata. La croce dipinta commissionata nel 1502, in origine destinata a quel luogo di culto, è oggi conservata all'Annunziata; al Santissimo Crocifisso si trova una copia.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Risposta di orientamento ADC pubblicata nella pagina delle chiese.",
+      "sources": [
+        {
+          "title": "ADC — Domande sulla storia delle chiese",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A09",
+      "question": "La campana della Madonna del Carmine",
+      "answer": "Una guida storica comunale riferisce che la campana della Madonna del Carmine fu trasferita al campanile della Chiesa Madre. La stessa guida propone il 1510 come data della chiesa sulla base della campana, mentre una compilazione carmelitana colloca la fondazione del convento nel 1518. Sono notizie di natura diversa: non abbiamo ancora una lettura diretta dell'iscrizione della campana né un atto che confermi la fondazione dell'edificio.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Risposta di orientamento ADC pubblicata nella pagina delle chiese; distinzione esplicita tra guida, compilazione e riscontro diretto mancante.",
+      "sources": [
+        {
+          "title": "ADC — Domande sulla storia delle chiese",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A10",
+      "question": "La data 1484 sulla chiesa del Santissimo Crocifisso",
+      "answer": "Il 1484 è riportato nelle descrizioni storiche dell'edificio, anche in una scheda comunale, ma la lettura dell'iscrizione e il suo rapporto con la costruzione o un rifacimento richiedono ancora un riscontro epigrafico completo. Non è quindi prudente attribuire con certezza la fondazione o la committenza soltanto a quella data.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Risposta di orientamento ADC pubblicata nella pagina delle chiese, con rinvio al dossier sull'epigrafe.",
+      "sources": [
+        {
+          "title": "ADC — Domande sulla storia delle chiese",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A11",
+      "question": "Proprietà delle chiese sul Monte Castello",
+      "answer": "La Diocesi di Acireale elenca sia il Santissimo Crocifisso sia la Madonna del Carmine fra le chiese del territorio della parrocchia Maria Santissima Annunziata. L'inclusione in un elenco parrocchiale, tuttavia, non è una visura della proprietà né definisce da sola gli obblighi di manutenzione: titolarità e responsabilità vanno accertate sui relativi atti. Queste chiese non vanno confuse con il castello medievale, per il quale esiste una documentazione amministrativa distinta.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Risposta di orientamento ADC pubblicata nella pagina delle chiese.",
+      "sources": [
+        {
+          "title": "ADC — Domande sulla storia delle chiese",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A12",
+      "question": "San Giuseppe di Pasteria — parrocchia 1942, distruzione 1943, ricostruzione",
+      "answer": "La chiesa di San Giuseppe di Pasteria, di origine ottocentesca, divenne parrocchia nel 1942; fu distrutta nel 1943 e poi ricostruita. La sua scheda raccoglie le tappe documentate dell'edificio e della comunità di Pasteria.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sintesi pubblicata nella pagina del percorso delle chiese; dettagli nella scheda della chiesa.",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A13",
+      "question": "Sant'Antonio da Padova a San Marco e la residenza dei Gravina",
+      "answer": "La chiesa di Sant'Antonio da Padova, nella zona di San Marco verso la costa, fu edificata nel 1697 ed è annessa alla residenza dei Gravina. La scheda dell'Archivio ne raccoglie la storia e le fonti.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sintesi pubblicata nella pagina del percorso delle chiese.",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A14",
+      "question": "Le chiese medievali Santa Maria e San Giorgio — identificazioni non certe",
+      "answer": "Nei secoli medievali Calatabiano aveva luoghi di culto dedicati a Santa Maria e a San Giorgio. Di Santa Maria restano testimonianze del Trecento, ma la sua posizione non è stata individuata. Nella Terra Vecchia, vicino al sentiero presso il Santissimo Crocifisso, restano le tracce di un edificio con abside che alcuni studiosi hanno identificato con San Giorgio: la denominazione non è certa, e l'Archivio la presenta come identificazione tradizionale, non come dato acquisito.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sintesi pubblicata nella pagina delle chiese e nello studio sulle chiese medievali.",
+      "sources": [
+        {
+          "title": "ADC — Le chiese dell'antica Terra Vecchia",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A15",
+      "question": "Che cos'è la Terra Vecchia",
+      "answer": "La Terra Vecchia è l'antico abitato di Calatabiano sulla collina, presso il castello: vi si trovano il Santissimo Crocifisso, i ruderi della Madonna del Carmine e le tracce degli edifici medievali. Il borgo attuale si è sviluppato più in basso, intorno alla chiesa madre dell'Annunziata. L'Archivio le dedica schede e una sezione della mappa dell'Atlante.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sintesi dalle pagine pubbliche dell'Archivio (chiese, atlante).",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        },
+        {
+          "title": "ADC — Atlante, mappa",
+          "url": "/adc/atlante/mappa/",
+          "source_type": "adc_page",
+          "page": "mappa dell'Atlante ADC"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A16",
+      "question": "Il castello di Calatabiano — documentazione ADC e visite",
+      "answer": "L'Archivio documenta la storia del castello con schede, fotografie e fonti: nel marzo 1213, ad esempio, Costanza e il figlio Enrico confermarono il castello alla Chiesa di Catania. Per orari, biglietti e modalità di visita occorre invece rivolgersi al Comune di Calatabiano e al gestore del sito: l'Archivio è un progetto di ricerca e non gestisce le visite.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La parte storica rinvia al privilegio del 1213 (risposta approvata E-026); la parte pratica è un rinvio, perché l'ADC non gestisce il monumento.",
+      "sources": [
+        {
+          "title": "ADC — Atlante, mappa (punto Castello)",
+          "url": "/adc/atlante/mappa/",
+          "source_type": "adc_page",
+          "page": "mappa dell'Atlante ADC"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A17",
+      "question": "La mappa dell'Atlante ADC — luoghi, audio e solidità delle posizioni",
+      "answer": "La mappa dell'Atlante è l'indice geografico dell'Archivio: da ogni luogo si arriva alla sua scheda, alle fotografie, alle fonti e — per le chiese — alla presentazione audio. Oggi mostra il castello e otto chiese posizionate. Posizioni da OpenStreetMap, verificate con le schede dell'Archivio; geometria semplificata per la lettura sul web. Per ogni luogo sono dichiarate fonte e solidità della posizione.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Formulazione approvata dall'editore per le pagine pubbliche (dicembre 2026); stato della mappa verificato dal vivo.",
+      "sources": [
+        {
+          "title": "ADC — Atlante, mappa",
+          "url": "/adc/atlante/mappa/",
+          "source_type": "adc_page",
+          "page": "mappa dell'Atlante ADC"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A18",
+      "question": "Perché Lourdes e Valverde non sono ancora sulla mappa",
+      "answer": "Le chiese della Madonna di Lourdes e della Madonna di Valverde hanno le loro schede nel percorso delle chiese, ma non sono ancora sulla mappa: la loro posizione è in corso di verifica sul posto, e l'Archivio pubblica un punto solo quando la posizione è fissata con riscontro diretto. Nel frattempo le schede restano consultabili dall'elenco delle chiese.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Criterio editoriale dell'Archivio: nessuna posizione pubblicata senza verifica diretta.",
+      "sources": [
+        {
+          "title": "ADC — Le chiese di Calatabiano",
+          "url": "/adc/chiese/",
+          "source_type": "adc_page",
+          "page": "pagina del percorso delle chiese"
+        },
+        {
+          "title": "ADC — Atlante, mappa",
+          "url": "/adc/atlante/mappa/",
+          "source_type": "adc_page",
+          "page": "mappa dell'Atlante ADC"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A19",
+      "question": "La mappa borbonica n. 113 del Territorio di Caltabiano",
+      "answer": "La carta n. 113 della raccolta Mortillaro, «Territorio di Caltabiano», è un disegno del Catasto borbonico attribuito a Vincenzo Musumeci (1837–1853), conservato al CRICD (inventario «mappa113»). È fittamente annotata con nomi di contrade e fondi, ma nella riproduzione pubblica le diciture interne non sono leggibili: per leggerle serve la riproduzione ad alta risoluzione dell'ente conservatore. La scheda dell'Archivio spiega la carta, i suoi contenuti e i limiti della riproduzione disponibile.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Dati di scheda CRICD verificati; limite di leggibilità verificato sulla riproduzione pubblica e sulle letture potenziate (dicembre 2026).",
+      "sources": [
+        {
+          "title": "ADC — Scheda della mappa Mortillaro 113",
+          "url": "/adc/atlante/mortillaro-113/",
+          "source_type": "adc_page",
+          "page": "scheda della mappa Mortillaro 113"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A20",
+      "question": "Dove si trovavano i mulini di Calatabiano",
+      "answer": "Nessun documento finora consultato indica l'ubicazione di un mulino di Calatabiano: non del Mulino Vecchio, non del Mulino Riso Timpanella, non di un mulino in via Garibaldi. I nomi sopravvivono nella viabilità e nelle contrade, ma un toponimo non è la prova di un edificio. L'Archivio prosegue la ricerca su atti notarili, catasti e cartografia storica, e pubblica solo ubicazioni documentate.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Esito della ricerca ADC sui mulini storici (dicembre 2026): nessuna ubicazione documentata; distinzione tra toponimo e documento mantenuta in tutte le risposte.",
+      "sources": [
+        {
+          "title": "ADC — Economia storica di Calatabiano",
+          "url": "/adc/economia-storica/",
+          "source_type": "adc_page",
+          "page": "pagina di economia storica"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A21",
+      "question": "Il trappeto zuccheriero dei Mirulla",
+      "answer": "Nel 1473 il trappeto per la lavorazione della canna da zucchero di Calatabiano — un complesso con tre macine — risulta gestito da Tommaso e Antonino Mirulla per il barone Giovanni Cruylles, con un contratto di quattro anni a 250 onze l'anno (studio di Antonino Morreale su documenti dell'Archivio di Stato di Palermo). Le fonti non indicano il luogo dell'impianto né la forza che muoveva le macine: l'acqua è documentata per irrigare le canne, la legna per cuocerle.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Fonte storiografica verificata sul testo (Morreale 2020); luogo e forza motrice dichiarati non documentati.",
+      "sources": [
+        {
+          "title": "ADC — Economia storica di Calatabiano",
+          "url": "/adc/economia-storica/",
+          "source_type": "adc_page",
+          "page": "pagina di economia storica"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A22",
+      "question": "Ricerca in corso di valutazione — contenuti non pubblicati",
+      "answer": "Alcune ricerche documentarie dell'Archivio sono in corso di valutazione scientifica: finché la valutazione non è conclusa, i loro contenuti non vengono pubblicati sul sito. È una scelta di rigore: l'Archivio pubblica solo ciò che è verificato, con fonti e grado di certezza dichiarati. Quando la valutazione sarà conclusa, gli esiti saranno presentati nelle pagine dell'Archivio.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Regola editoriale ADC in vigore: nessun contenuto di ricerca non valutata viene pubblicato o anticipato.",
+      "sources": [
+        {
+          "title": "ADC — Pagina principale",
+          "url": "/adc/",
+          "source_type": "adc_page",
+          "page": "pagina principale dell'Archivio"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A23",
+      "question": "Coordinate e dati tecnici dei luoghi",
+      "answer": "L'Archivio non pubblica coordinate né dati tecnici dei luoghi: sulle pagine pubbliche trovi contenuti editoriali e, nella mappa, posizioni da OpenStreetMap verificate con le schede dell'Archivio, con geometria semplificata per la lettura sul web. Per ogni luogo sono dichiarate fonte e solidità della posizione.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Regola editoriale ADC in vigore per tutte le pagine pubbliche (dicembre 2026), con la formulazione approvata.",
+      "sources": [
+        {
+          "title": "ADC — Atlante, mappa",
+          "url": "/adc/atlante/mappa/",
+          "source_type": "adc_page",
+          "page": "mappa dell'Atlante ADC"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A24",
+      "question": "L'applicazione ADC Calatabiano",
+      "answer": "Esiste un'applicazione dell'Archivio, «ADC Calatabiano», che rende consultabili anche senza connessione le pagine dell'Archivio. Si scarica dalla pagina «Installa» del sito dell'Archivio, con le istruzioni per l'installazione sul telefono Android.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Applicazione reale verificata (dicembre 2026); la pagina Installa riporta versione e dimensioni aggiornate.",
+      "sources": [
+        {
+          "title": "ADC — Installa l'applicazione",
+          "url": "/adc/installa/",
+          "source_type": "adc_page",
+          "page": "pagina Installa"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A25",
+      "question": "Origini del nome Calatabiano",
+      "answer": "La prima parte del nome Calatabiano è generalmente ricondotta all'arabo qalʿa, «rocca» o «fortezza». La seconda parte resta incerta: «Biano» è una spiegazione tradizionale, non un personaggio storico identificato. La forma Calatabien compare nella citazione latina di un atto di Eugenio III del dicembre 1151; le edizioni successive riportano Calatabianum (1201) e castrum Calatabiani (1213). Il nome, da solo, non dimostra chi costruì il castello.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La trascrizione completa dell'edizione del 1151 e il manoscritto non sono stati confrontati direttamente dall'ADC; i rinvii sono a Starrabba (doc. XII) tramite Mellusi, con conferma bibliografica di Imperia.",
+      "sources": [
+        {
+          "title": "ADC — Percorsi: il nome di Calatabiano",
+          "url": "/adc/percorsi.html#nome-calatabiano",
+          "source_type": "adc_page",
+          "page": "sezione sul nome di Calatabiano"
+        },
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page",
+          "page": "repertorio delle fonti"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A26",
+      "question": "Il ponte sull'Alcantara nelle fonti medievali",
+      "answer": "Nel XII secolo al-Idrīsī descrive un ponte su un fiume nella regione di Taormina. Il collegamento preciso con il ponte sull'Alcantara presso Calatabiano è proposto dalla nota di un'edizione moderna: non è un'identificazione esplicita del passo medievale. Anche la datazione romana del manufatto richiede ulteriori verifiche archeologiche.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La presenza di un ponte nella descrizione e la sua identificazione topografica sono testimonianze di livello diverso; il dossier ADC le distingue.",
+      "sources": [
+        {
+          "title": "ADC — Il ponte sull'Alcantara nelle fonti medievali",
+          "url": "/adc/ponte-alcantara-medievale/",
+          "source_type": "adc_page",
+          "page": "dossier sul ponte medievale"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A27",
+      "question": "I mulini di Gullia, Panagia e Miga non sono attestati a Calatabiano",
+      "answer": "Le pergamene dei monasteri di San Filippo di Demenna e Santa Maria di Maniace ricordano diritti d'acqua e mulini — la facoltà di costruire mulini sul Panagia (1101), l'acqua del mulino di Gullia (1217), la controversia per il mulino Miga (1225) — ma riguardano il territorio di Maniace e la valle del Simeto, non Calatabiano: nel 1408 il feudo di Gullia è descritto «in territorio Maniachii». Il Panagia non può essere identificato automaticamente con l'Alcantara. L'Archivio presenta questi atti nel dossier sulle acque medievali proprio per evitare attribuzioni indebite.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Le notizie provengono dall'inventario-regesto dell'Archivio di Stato di Palermo (2022) e dall'edizione di Cusa (1868): sono regesti ed edizioni, non la collazione delle pergamene originali.",
+      "sources": [
+        {
+          "title": "ADC — Acque, mulini e confini monastici (1101–1245)",
+          "url": "/adc/acque-mulini-confini/",
+          "source_type": "adc_page",
+          "page": "dossier Acque, mulini e confini monastici"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A28",
+      "question": "L'inventario Gravina Cruillas e la baronia di Calatabiano",
+      "answer": "L'inventario dell'Archivio di Stato di Palermo, fondo Gravina Cruillas – Fidecommissaria del principe di Palagonia, descrive tre unità sull'assento della baronia e terra di Calatabiano: voce 33 (1423–1518), voce 34 (1511–1573) e voce 35 (1573–1698). Altre voci riguardano giurisdizione, affitti e il feudo di Bardella.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sono dati di uno strumento di corredo archivistico, non la lettura integrale dei registri: le voci 33–35 non sono tre proprietà o tre persone, e senza consultare le carte non si possono ricavare nomi dei proprietari, successioni feudali o atti specifici.",
+      "sources": [
+        {
+          "title": "ADC — Archivio Gravina Cruillas",
+          "url": "/adc/archivio-gravina-cruillas/",
+          "source_type": "adc_page",
+          "page": "pagina dell'inventario Gravina Cruillas"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A29",
+      "question": "Santa Maria e San Giorgio nelle Rationes decimarum (1308–1310)",
+      "answer": "Le Rationes decimarum, nell'edizione di Sella, attestano per Calatabiano: un cappellano (p. 53, n. 536), il presbitero Michele per Santa Maria e San Giorgio (p. 59, n. 670) e il presbitero Tommaso per Santa Maria (p. 67, n. 897). Sono le attestazioni medievali da cui parte lo studio sulle due chiese.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Le pagine a stampa di Sella (1944) e gli originali vaticani devono ancora essere ricollazionati; una numerazione preliminare (n. 525) non è confermata. Le attestazioni non provano una localizzazione precisa né la continuità con gli edifici attuali.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page",
+          "page": "repertorio delle fonti"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A30",
+      "question": "Il diploma del 1201",
+      "answer": "Per il 1201 il repertorio dell'Archivio segnala un diploma relativo al castello di Calatabiano e alla Chiesa di Messina, collegato nella bibliografia a Federico II (Archivio Ducal Medinaceli, pergamena 547; Starrabba, documento XLIII).",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Questa identificazione bibliografica non equivale alla collazione della pergamena originale.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page",
+          "page": "repertorio delle fonti"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A31",
+      "question": "La controversia del 1267 sul possesso del castello",
+      "answer": "Per il 1267 gli studi richiamati dall'Archivio segnalano una controversia relativa al possesso del castello di Calatabiano. Il riferimento documentario pubblicato è l'Archivio Ducal Medinaceli, pergamena 1019 (Starrabba, documento LXXVI).",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La pergamena originale non è stata ancora collazionata.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page",
+          "page": "repertorio delle fonti"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A32",
+      "question": "La restituzione del 1282",
+      "answer": "Per il 1282 il repertorio dell'Archivio richiama uno scriptum restitutionis relativo al castello di Calatabiano, noto attraverso gli studi sull'Archivio Ducal Medinaceli (pergamena 1034).",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Non disponiamo di una lettura certificata del facsimile; altri atti di restituzione dello stesso anno non vanno automaticamente attribuiti al castello.",
+      "sources": [
+        {
+          "title": "ADC — Repertorio delle fonti",
+          "url": "/adc/fonti/",
+          "source_type": "adc_page",
+          "page": "repertorio delle fonti"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A33",
+      "question": "La commissione della croce dipinta del 1502",
+      "answer": "Il 24 ottobre 1502 l'arciprete Matteo di Villa commissionò a Salvo d'Antonio una croce lignea dipinta destinata alla chiesa di San Filippo Siriaco di Calatabiano. La croce è oggi conservata all'Annunziata; al Santissimo Crocifisso si trova una copia.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La collocazione originaria, quella successiva e l'esistenza di copie vanno distinte: per attribuzione e dettagli documentari occorre consultare il dossier ADC e i suoi rinvii.",
+      "sources": [
+        {
+          "title": "ADC — Il Crocifisso del 1502",
+          "url": "/adc/crocifisso-1502/",
+          "source_type": "adc_page",
+          "page": "dossier sul Crocifisso del 1502"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A34",
+      "question": "Francesco Mirulla e l'arbitrio degli zuccheri del 1537",
+      "answer": "Una nota di Rosaria Stracuzzi segnala un atto del 25 maggio 1537 nel quale Francesco Mirulla concesse a Pietro Faraone l'arbitrio degli zuccheri per Calatabiano: una testimonianza della continuità della produzione zuccheriera nel Cinquecento.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "La notizia è un riferimento storiografico con rinvio al Notarile dell'Archivio di Stato di Messina (vol. 15, ff. 330–332); l'atto manoscritto non è stato consultato direttamente.",
+      "sources": [
+        {
+          "title": "ADC — Dossier: Calatabiano nel 1213 e nel 1537",
+          "url": "/adc/dossier-1213-1537/",
+          "source_type": "adc_page",
+          "page": "dossier Calatabiano nel 1213 e nel 1537"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A35",
+      "question": "Notai per Calatabiano nel Trecento: Iacobello (1348) e Cunistabili (1356)",
+      "answer": "Nel 1348 Nicolò Iacobello è qualificato in un regesto edito come notaio di «Taormina, Calatabiano e Mascali». Nel 1356 il repertorio di Antonino Marrone registra la nomina di Nicolò di Cunistabili, proveniente da Taormina, a notaio «di Calatabiano e suo territorio», con atto emanato a Catania.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Sono regesti e repertori editi, non originali collazionati: non provano che gli atti siano stati rogati a Calatabiano, né la residenza o la durata effettiva dell'incarico.",
+      "sources": [
+        {
+          "title": "ADC — Notai medievali",
+          "url": "/adc/notai-medievali/",
+          "source_type": "adc_page",
+          "page": "pagina sui notai medievali"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A36",
+      "question": "Paolo de Renaldo, arciprete di Calatabiano nel 1531",
+      "answer": "Secondo la tesi di Giovan Giuseppe Mellusi, in un atto del 22 settembre 1531 Paolo de Renaldo è qualificato arciprete della terra di Calatabiano. L'atto riguarda l'affitto di un beneficio di San Martino situato a Taormina, non a Calatabiano.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "Il dato è tratto dalla tesi di Mellusi, che cita l'Archivio di Stato di Messina, Notarile, notaio Francesco Calvo senior, vol. 45, ff. 38r–v: la collocazione è confermata dall'inventario, ma le due carte originali non sono state ancora lette.",
+      "sources": [
+        {
+          "title": "ADC — Chiese del Cinquecento",
+          "url": "/adc/chiese-cinquecento/",
+          "source_type": "adc_page",
+          "page": "pagina sulle chiese del Cinquecento"
+        }
+      ]
+    },
+    {
+      "id": "ADC-2026-A37",
+      "question": "Due chiese sacramentali a Calatabiano nel 1594",
+      "answer": "Giovan Giuseppe Mellusi, illustrando la relazione ecclesiastica del 1594, indica per Calatabiano due chiese sacramentali — chiese nelle quali sacerdoti incaricati amministravano i sacramenti in nome dell'arciprete o parroco. Lo studio non ne riporta le intitolazioni.",
+      "status": "APPROVED_FOR_PUBLICATION",
+      "reviewer": "Redazione ADC — approvazione editoriale di Michele Bottino",
+      "reviewed_at": "2026-12-20",
+      "review_rationale": "Allineamento tecnico-editoriale approvato dall'editore: le voci dei pacchetti di addestramento 1 e 2 (approvati il 2026-12-20) sono ricondotte al contratto del motore documentario (risposta canonica collegata, stato di prova ammesso, sorgenti con pagina e tipo), con regole di corrispondenza a parola singola verificate per simulazione.",
+      "evidence_status": "SOURCE_IDENTIFIED",
+      "evidence_limitations": "È un'interpretazione pubblicata da Mellusi, non una trascrizione ADC del manoscritto (Archivio Apostolico Vaticano, Relationes dioecesium 517A); il foglio preciso resta da identificare e le due chiese non vanno identificate automaticamente con Santa Maria e San Giorgio.",
+      "sources": [
+        {
+          "title": "ADC — Chiese del Cinquecento",
+          "url": "/adc/chiese-cinquecento/",
+          "source_type": "adc_page",
+          "page": "pagina sulle chiese del Cinquecento"
         }
       ]
     }
