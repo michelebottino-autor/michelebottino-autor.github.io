@@ -118,7 +118,7 @@
   <url><loc>https://michelebottino.it/scrittura-investigativa/unita-9/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/scrittura-investigativa/unita-10/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/scrittura-investigativa/attestato/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://michelebottino.it/adc/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://michelebottino.it/adc/gioco/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/adc/carta/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/formazione/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
@@ -142,7 +142,8 @@
   <url><loc>https://michelebottino.it/adc/percorsi.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/adc/fonti/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/adc/cerca/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino.it/adc/atlante/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/atlante/</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/atlante/mappa/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/adc/economia-storica/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/adc/atlante/mortillaro-113/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/adc/atlante/collazione/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
@@ -374,17 +375,17 @@
   <url><loc>https://michelebottino.it/adc/castello-murature-restauri/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
 
   <!-- CHIESE DI CALATABIANO -->
-  <url><loc>https://michelebottino.it/adc/chiese/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/gesu-e-maria/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-del-carmine/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-dell-imperio/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/gesu-e-maria/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-del-carmine/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-dell-imperio/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-di-lourdes/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/adc/chiese/schede/madonna-di-valverde/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/maria-santissima-annunziata/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-centro/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-pasteria/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/sant-antonio-da-padova-san-marco/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
-  <url><loc>https://michelebottino.it/adc/chiese/schede/santissimo-crocifisso/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/maria-santissima-annunziata/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-centro/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/san-giuseppe-pasteria/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/sant-antonio-da-padova-san-marco/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
+  <url><loc>https://michelebottino.it/adc/chiese/schede/santissimo-crocifisso/</loc><lastmod>2026-12-20</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/adc/chiese/studi/medievali/</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/adc/palazzo-abbadotto/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <!-- ADC: repertorio stampa storica -->
