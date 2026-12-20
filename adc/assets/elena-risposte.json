@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-25-aggiunta-E024-con-riserva",
+  "version": "2026-12-20-allineamento-processo334",
   "source_policy": "Risposte editoriali statiche basate su dossier ADC pubblicati. Per 1348, 1356, 1531 e 1594 citare regesti e studi; per Gravina Cruillas citare solo l’inventario. Nessuna collazione originale rivendicata, nessuna generazione IA.",
   "facts": [
     {
@@ -144,9 +144,14 @@
         "processo",
         "investitura"
       ],
-      "answer": "L'ADC conserva in archivio di studio un PDF di 20 pagine associato al Processo d'investitura 334, confrontato con alcune fotografie precedenti.",
-      "limitation": "La trascrizione diplomatica integrale non è completata. Le vecchie sigle di lavoro P184_C... non dimostrano che le immagini appartengano al Processo 184.",
-      "sources": []
+      "answer": "Alcune ricerche documentarie dell'Archivio sono in corso di valutazione scientifica e i loro contenuti non sono pubblicati. Anche la pagina di studio dedicata al Processo 334 è stata ritirata in attesa della valutazione: l'Archivio pubblica solo esiti verificati, con fonti e grado di certezza dichiarati.",
+      "limitation": "Nessun contenuto delle ricerche in corso di valutazione viene anticipato nelle risposte dell'Archivio.",
+      "sources": [
+        {
+          "title": "Archivio Documentale Calatabiano — pagina principale",
+          "url": "/adc/"
+        }
+      ]
     },
     {
       "id": "nome",
