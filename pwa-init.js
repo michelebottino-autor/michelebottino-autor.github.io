@@ -75,8 +75,8 @@
       'body footer.mb-final-footer .mb-final-grid{row-gap:8px!important}'+
       'html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav.mb-mobile-collapsed{display:none!important}'+
       'html.mb-r17-root body.mb-r17 :is(header.mb-r17-header,header.mb-r17-home-header) nav.mb-r17-nav:not(.mb-mobile-collapsed){display:flex!important;flex-direction:column}'+
-      'body .mb-mobile-disclosure:has(+nav.mb-r17-nav)::after{content:"";width:24px;height:16px;background:repeating-linear-gradient(to bottom,currentColor 0 2px,transparent 2px 8px)}'+
-      'body .mb-mobile-disclosure[aria-expanded="true"]:has(+nav.mb-r17-nav)::after{background:repeating-linear-gradient(to bottom,#a12c23 0 2px,transparent 2px 8px)}'+
+      'body .mb-mobile-disclosure:has(+nav.mb-r17-nav)::after{content:"";width:24px;height:16px;background:repeating-linear-gradient(to bottom,currentColor 0 2px,transparent 2px 7px)}'+
+      'body .mb-mobile-disclosure[aria-expanded="true"]:has(+nav.mb-r17-nav)::after{background:repeating-linear-gradient(to bottom,#a12c23 0 2px,transparent 2px 7px)}'+
       '}';
     document.head.append(style);
     const lang=(document.documentElement.lang||'it').split('-')[0];
