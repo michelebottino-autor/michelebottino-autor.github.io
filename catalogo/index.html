@@ -44,4 +44,5 @@ language.addEventListener('change',()=>{const u=new URL(location.href);u.searchP
 if(!initial){try{const saved=localStorage.getItem('officina_locale');if(saved==='en'||saved==='it')language.value=saved}catch(e){}}
 function loadEnglish(){if(language.value!=='en'||english)return Promise.resolve();return fetch('./i18n/en.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('English translation unavailable');return r.json()}).then(d=>{if(!all.every(c=>d.courses&&d.courses[c.id]&&d.courses[c.id].title&&d.courses[c.id].description))throw Error('Incomplete English catalogue');english=d}).catch(()=>{english=null;language.value='it';const u=new URL(location.href);u.searchParams.set('lang','it');history.replaceState(null,'',u);languageInfo.textContent='Traduzione inglese temporaneamente non disponibile.'})}
 fetch('./corsi.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Catalogo non disponibile');return r.json()}).then(data=>{all=data.courses||[];categories=data.categories||[];loadEnglish().then(()=>{renderFilters();render()})}).catch(()=>{el.replaceChildren(node('p','',current().loading))});
-</script><script defer src="/pwa-init.js"></script></body></html>
+</script><script defer src="/pwa-init.js"></script><script defer src="/assets/js/mb-menu-mobile.js"></script>
+</body></html>
