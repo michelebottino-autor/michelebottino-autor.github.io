@@ -1,0 +1,42 @@
+/* ============================================================
+   FONDAMENTA — definizioni uniche di colori e caratteri
+   per l'intero sito michelebottino.it (autore + Archivio ADC).
+   Bozza Fase 0, 21 dicembre 2026 — in attesa di approvazione.
+   Ogni valore è definito UNA sola volta, qui.
+   ============================================================ */
+:root {
+  /* Neutri condivisi */
+  --paper: #f4efe6;        /* fondo chiaro di tutto il sito */
+  --paper-puro: #fffdf9;   /* superficie chiara (schede, riquadri) */
+  --ink: #191a18;          /* testo principale su chiaro */
+  --ink-soft: #52605a;     /* testo secondario, didascalie */
+  --line: #c8bfb2;         /* righe e bordi su chiaro */
+
+  /* Marca (sito autore e Archivio) */
+  --gold: #b99b67;         /* oro unico del sito */
+  --gold-chiaro: #efcd93;  /* oro chiaro per testi su fondo scuro */
+  --accento: #795a37;      /* accento editoriale (link e dettagli su chiaro) */
+  --night: #0c202e;        /* blu notte condiviso (testate e piedi scuri) */
+
+  /* Sito autore — specializzazione dichiarata */
+  --rosso: #a12c23;        /* accento del sito autore: risalti, pulsanti primari */
+  --rosso-testo: #8e2923;  /* rosso in veste di testo su chiaro (sopraccigli, etichette) */
+
+  /* Archivio ADC — specializzazione dichiarata */
+  --adc-green: #173c36;    /* verde dell'Archivio */
+  --adc-night: #062b2c;    /* verde notte delle sezioni immersive ADC */
+
+  /* Caratteri */
+  --serif: Georgia, "Times New Roman", serif;  /* titoli e testi editoriali */
+  --sans: Arial, Helvetica, sans-serif;        /* interfacce, etichette, dati */
+}
+
+/* Valori ritirati dalle fondamenta (restano nei vecchi fogli finché
+   le fasi successive non li assorbono; non vanno più usati):
+   ori quasi uguali  #b79b69 #c7a567 #c49b5a #c5a16a
+   carte            #f3f1ec #f4f4f0 #f5f2eb #f8f6f1 #faf8f3
+   inchiostri       #213746 #28342f #25302e #25352f (come testo base)
+   verdi ADC        #123c31 (verde) · #073333 #0b3937 (notti)
+   notti            #07162b #0b2830 (guscio) → ricondotte a --night
+   righe            #c1bfb6 → ricondotta a --line
+*/
