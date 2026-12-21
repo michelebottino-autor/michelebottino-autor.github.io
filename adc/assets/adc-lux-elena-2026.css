@@ -509,6 +509,20 @@ body.adc-inner-2026:has(.adc-lux-elena-hero) footer.adc-inner-footer nav[aria-la
 .adc-elena-listen audio { display: block; width: 100%; min-width: 0; }
 .elena-dialogue-answer .elena-recorded-answer { display: block; width: min(100%, 30rem); margin-block: .75rem; }
 
+/* Dedica: colori e fondo valgono a ogni larghezza (prima erano solo desktop). */
+body.adc-archive-home main#contenuto > #dedica-comunita{
+  border:1px solid var(--adc-lux-border);
+  border-radius:18px;
+  padding:clamp(24px,4vw,42px);
+  background:#0b3937;
+  scroll-margin-top:24px;
+}
+body.adc-archive-home main#contenuto > #dedica-comunita h2{ color:#ffe0a1; }
+body.adc-archive-home main#contenuto > #dedica-comunita p{
+  color:#f4f3e9;
+  font:400 1.0625rem/1.7 system-ui,sans-serif;
+}
+
 /* Homepage: la dedica segue le schede e mantiene una larghezza di lettura contenuta. */
 @media(min-width:761px){
   body.adc-archive-home main#contenuto > #dedica-comunita{
