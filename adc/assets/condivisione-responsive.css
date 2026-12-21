@@ -126,6 +126,7 @@
     .adc-share .adc-share-actions {
       display:grid!important;
       grid-template-columns:repeat(2,minmax(0,1fr))!important;
+      grid-auto-rows:1fr!important;
     }
     .adc-share .adc-share-actions > :is(a,button) {
       width:100%!important;

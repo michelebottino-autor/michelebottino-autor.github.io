@@ -72,7 +72,8 @@ function ready(){
     x:'<path d="M4 3h4l12 18h-4L4 3ZM20 3 4 21"/>',
     email:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/>',
     copy:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
-    quote:'<path d="M10 11H5V6h6v7l-4 5m12-7h-5V6h6v7l-4 5"/>'
+    text:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/>',
+    download:'<path d="M12 4v11"/><path d="m7.5 11 4.5 4.5L16.5 11"/><path d="M4 20h16"/>'
   };
   function setLabel(el,text){el.querySelector(".adc-share-label").textContent=text;}
   function decorate(el,key){var label=document.createElement("span");label.className="adc-share-label";label.textContent=el.textContent;el.replaceChildren(label);el.dataset.network=key;var holder=document.createElement("span");holder.className="adc-share-icon";holder.setAttribute("aria-hidden","true");holder.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">'+icons[key]+'</svg>';el.prepend(holder);return el;}
@@ -89,12 +90,12 @@ function ready(){
   anchor("Email / Gmail","mailto:?subject="+t+"&body="+enc(shareText+"\n"+url+"\n\n"+hashtags),"email");
   if(shareImage){
     var download=document.createElement("a");download.textContent="Scarica immagine";download.href=shareImage.href;
-    download.download=shareImage.pathname.split("/").pop();decorate(download,"copy");links.appendChild(download);
+    download.download=shareImage.pathname.split("/").pop();decorate(download,"download");links.appendChild(download);
     var instructions=document.createElement("p");instructions.className="adc-share-author";
     instructions.textContent=imageCredit?"Condividi il collegamento alla storia. Per riutilizzare la fotografia, rispetta la licenza indicata e conserva la didascalia; la licenza non autorizza usi commerciali o modifiche.":"Per Instagram o per un post con foto allegata, scarica l’immagine e copia il testo con gli hashtag. Su Facebook e LinkedIn l’anteprima del link dipende dalla piattaforma.";
     box.appendChild(instructions);
   }
-  var attribution=document.createElement("button");attribution.type="button";attribution.textContent="Copia testo e hashtag";attribution.addEventListener("click",function(){var message=shareText+"\n"+url+"\n\n"+hashtags;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(function(){setLabel(attribution,"Testo copiato");setTimeout(function(){setLabel(attribution,"Copia testo e hashtag")},2400)},function(){window.prompt("Copia il testo:",message)})}else window.prompt("Copia il testo:",message)});attribution.className="adc-share-copy";decorate(attribution,"quote");links.appendChild(attribution);
+  var attribution=document.createElement("button");attribution.type="button";attribution.textContent="Copia testo e hashtag";attribution.addEventListener("click",function(){var message=shareText+"\n"+url+"\n\n"+hashtags;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(message).then(function(){setLabel(attribution,"Testo copiato");setTimeout(function(){setLabel(attribution,"Copia testo e hashtag")},2400)},function(){window.prompt("Copia il testo:",message)})}else window.prompt("Copia il testo:",message)});attribution.className="adc-share-copy";decorate(attribution,"text");links.appendChild(attribution);
   var copy=document.createElement("button");copy.type="button";copy.textContent="Copia link";
   copy.addEventListener("click",function(){
     function success(){setLabel(copy,"Link copiato");setTimeout(function(){setLabel(copy,"Copia link")},2400)}
