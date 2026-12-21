@@ -118,9 +118,9 @@
 /* mb-public-analytics-v2: aggregate, consent-limited GA4 snapshot; no tracking. */
 (function(){
   'use strict';
-  if(/^\/adc(?:\/|$)/.test(location.pathname))return;
+  const isAdc=/^\/adc(?:\/|$)/.test(location.pathname);
   async function init(){
-    const footer=document.querySelector('footer.mb-final-footer');
+    const footer=isAdc?(document.querySelector('[data-adc-common-footer]')||document.querySelector('footer')):document.querySelector('footer.mb-final-footer');
     if(!footer||document.getElementById('mb-public-analytics'))return;
     try{
       const response=await fetch('/assets/data/mb-public-analytics.json',{cache:'no-cache'});
@@ -137,7 +137,7 @@
       section.append(metric('Visualizzazioni complessive',d.views.total,true),metric('Sito autore',d.views.author),metric('Archivio ADC',d.views.adc));
       const note=document.createElement('small');note.style.cssText='grid-column:1/-1;font-size:.76rem;color:inherit;opacity:1';note.textContent='Dati Google Analytics dal '+d.start.split('-').reverse().join('/')+' al '+date+' · visualizzazioni registrate con consenso sui due domini ufficiali.';
       section.append(note);
-      const signature=footer.querySelector('.aegis-footer-signature');if(signature)signature.before(section);else footer.append(section);
+      if(isAdc){footer.append(section)}else{const signature=footer.querySelector('.aegis-footer-signature');if(signature)signature.before(section);else footer.append(section)}
       const path=location.pathname.replace(/\/index\.html$/,'/');
       if(/^\/(?:articoli|pubblicazioni-ricerca|strutture-irrisolto)(?:\/|$)/.test(path)||/^\/(?:opere|media|poetica|ricerca|testi-musicali)\/$/.test(path)){
         if(!Number.isSafeInteger(d.pages?.[path])||d.pages[path]<0)return;

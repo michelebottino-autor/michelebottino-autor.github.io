@@ -183,7 +183,7 @@
   'use strict';
   if (!location.pathname.startsWith('/adc/') || location.pathname.startsWith('/adc/widget/') || location.pathname === '/adc/offline.html') return;
   if (document.querySelector('meta[http-equiv="refresh" i]')) return;
-  const scripts = ['/adc/assets/footer.js', '/adc/assets/visite.js', '/assets/js/lettori-presenti.js'];
+  const scripts = ['/adc/assets/footer.js', '/assets/js/lettori-presenti.js'];
   for (const src of scripts) {
     if (document.querySelector('script[src^="' + src + '"]')) continue;
     const script = document.createElement('script');
