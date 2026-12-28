@@ -1,9 +1,14 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-12-27T22:10:15+00:00",
+  "checked_at": "2026-12-28T16:27:27+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
+    {
+      "date": "2026-12-28",
+      "title": "Ritiro rifiuti secco",
+      "url": "https://comune.calatabiano.ct.it/it/news/ritiro-rifiuti-secco"
+    },
     {
       "date": "2026-12-18",
       "title": "DIVIETO uso di petardi, botti, e fuochi d'artificio di qualsiasi tipologia benchè di libera vendita, dal 19 Dicembre al 6 Gennaio",
@@ -58,11 +63,6 @@
       "date": "2026-10-28",
       "title": "Orari di apertura e chiusura del Cimitero comunale nei giorni della Commemorazione dei defunti",
       "url": "https://comune.calatabiano.ct.it/it/news/avviso-apertura-e-chiusura-del-cimitero-nei-giorni-della-commemorazione-dei-defunti"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "Elenco dei Candidati ammessi alla candidatura",
-      "url": "https://comune.calatabiano.ct.it/it/news/elenco-dei-candidati-ammessi-alla-candidatura"
     }
   ]
 }
