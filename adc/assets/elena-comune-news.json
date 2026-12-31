@@ -1,9 +1,14 @@
 {
   "schema": 1,
   "source": "https://comune.calatabiano.ct.it/it/news",
-  "checked_at": "2026-12-30T23:33:54+00:00",
+  "checked_at": "2026-12-31T14:24:08+00:00",
   "description": "Metadati ripresi dalla sezione Novità del Comune; non equivale a monitoraggio continuo o verifica della validità degli avvisi.",
   "entries": [
+    {
+      "date": "2026-12-31",
+      "title": "Avviso per il Piano di Utilizzo del Demanio Marittimo (PUDM)",
+      "url": "https://comune.calatabiano.ct.it/it/news/avviso-per-il-piano-di-utilizzo-del-demanio-marittimo-pudm"
+    },
     {
       "date": "2026-12-28",
       "title": "Ritiro rifiuti secco",
@@ -58,11 +63,6 @@
       "date": "2026-10-31",
       "title": "Approvazione e pubblicazione dell’elenco definitivo dei beneficiari Carta dedicata a Te anno 2026",
       "url": "https://comune.calatabiano.ct.it/it/news/approvazione-e-pubblicazione-dellelenco-definitivo-dei-beneficiari-carta-dedicata-a-te-anno-2026"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "Orari di apertura e chiusura del Cimitero comunale nei giorni della Commemorazione dei defunti",
-      "url": "https://comune.calatabiano.ct.it/it/news/avviso-apertura-e-chiusura-del-cimitero-nei-giorni-della-commemorazione-dei-defunti"
     }
   ]
 }
