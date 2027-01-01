@@ -136,11 +136,11 @@
   <url><loc>https://michelebottino.it/adc/opere-pubbliche-1860-1866/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/adc/ponte-alcantara-medievale/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/adc/programma/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://michelebottino.it/adc/storia/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://michelebottino.it/adc/storia/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://michelebottino.it/adc/terremoto-1818/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/adc/crocifisso-1502/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://michelebottino.it/adc/percorsi.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://michelebottino.it/adc/fonti/</loc><lastmod>2026-12-09</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/percorsi.html</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://michelebottino.it/adc/fonti/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/adc/cerca/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/adc/atlante/</loc><lastmod>2026-12-20</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/adc/atlante/mappa/</loc><lastmod>2026-12-20</lastmod><priority>0.7</priority></url>
@@ -168,7 +168,7 @@
   <url><loc>https://michelebottino.it/adc/archivio-gravina-cruillas/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url>
     <loc>https://michelebottino.it/scrittura-investigativa/caso-pilota/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -178,7 +178,7 @@
   </url>
   <url>
     <loc>https://michelebottino.it/scrittura-investigativa/caso-pilota/revisione/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.4</priority>
   </url>
   <url>
@@ -323,7 +323,7 @@
 
   <!-- Integrazione sezioni pubbliche gia presenti nel repository -->
   <url><loc>https://michelebottino.it/dicono-i-media/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://michelebottino.it/indagini/la-stanza-vuota/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/catalogo/standard-formativo.html</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/adc/calatabiano-1922-1943/ricostruzione-1943.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -344,13 +344,13 @@
   <url><loc>https://michelebottino.it/atlante-delle-storie/</loc><lastmod>2026-12-17</lastmod><priority>0.6</priority></url>
   <url><loc>https://michelebottino.it/rettifiche-e-diritti/</loc><lastmod>2026-12-17</lastmod><priority>0.5</priority></url>
   <url><loc>https://michelebottino.it/opere/stige/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino.it/opere/deposito/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino.it/opere/intrighi/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/deposito/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/intrighi/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/opere/oniro/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/opere/vita/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/opere/europa/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/opere/uomo-consapevole/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino.it/opere/calatabiano-sacra/</loc><lastmod>2026-12-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/opere/calatabiano-sacra/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url>
     <loc>https://michelebottino.it/adc/materiali-patrimonio/</loc>
     <lastmod>2026-12-07</lastmod>
@@ -361,7 +361,7 @@
   <url><loc>https://michelebottino.it/adc/rivolta-1879/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/adc/stampa-ricerca/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/adc/storia-per-tutti/</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://michelebottino.it/adc/dizionario-biografico/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://michelebottino.it/adc/dizionario-biografico/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
   <url><loc>https://michelebottino.it/curriculum/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/en/about/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://michelebottino.it/en/books/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
@@ -618,11 +618,11 @@
   </url>
   <url>
     <loc>https://michelebottino.it/de/forschung/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://michelebottino.it/es/investigacion/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://michelebottino.it/en/publications/</loc>
@@ -730,15 +730,15 @@
   </url>
   <url>
     <loc>https://michelebottino.it/en/curriculum/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://michelebottino.it/de/lebenslauf/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://michelebottino.it/es/curriculum/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://michelebottino.it/informazioni/</loc>
@@ -976,8 +976,9 @@
   <url><loc>https://michelebottino.it/en/archivio-vivo/laboratorio-storico/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/es/archivio-vivo/laboratorio-storico/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/de/archivio-vivo/laboratorio-storico/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/linchiesta-documentaria.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/la-storia-dei-fatti.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/linchiesta-documentaria.html</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://michelebottino.it/pubblicazioni-ricerca/la-storia-dei-fatti.html</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://michelebottino.it/pubblicazioni-ricerca/la-monografia.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://michelebottino.it/saggi/</loc><lastmod>2026-12-17</lastmod></url>
   
   
@@ -986,7 +987,7 @@
   <url><loc>https://michelebottino.it/saggi/verita-della-finzione/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/saggi/verita-e-documento/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/saggi/illusione-della-liberta/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://michelebottino.it/opere/l-ultimo-proprietario/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://michelebottino.it/opere/l-ultimo-proprietario/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://michelebottino.it/accessibilita/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://michelebottino.it/adc/chiese/santa-venera-trappitello/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://michelebottino.it/adc/monasteri/terre-e-acque/</loc><lastmod>2026-12-07</lastmod></url>
